@@ -1,5 +1,5 @@
 # Corry Theme
-WordPress theme for [corryfrydlewicz.com](https://corryfrydlewicz.com/). This theme is an ongoing base for the "next" iteration of my site theme. Once it is completed (if ever), it will be renamed based on the year of its release.
+WordPress theme for [corry.us](https://corry.us/). This theme is an ongoing base for the "next" iteration of my site theme. Once it is completed (if ever), it will be renamed based on the year of its release.
 
 This repo only includes dev files that are either placed in the Theme directory or are used with processors like Grunt to generate those files.
 

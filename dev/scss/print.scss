@@ -46,7 +46,7 @@
       &::after {
         align-self: center;
         color: #000;
-        content: ' [corryfrydlewicz.com]';
+        content: ' [corry.us]';
       }
 
     }
@@ -94,7 +94,7 @@
 
     .entry-content {
 
-      a[href^="http"]:not([href*="corryfrydlewicz.com"])::after {
+      a[href^="http"]:not([href*="corry.us"])::after {
         // Append External Link URLs in print
         color: #000;
         content: " [" attr(href) "]";
@@ -104,7 +104,7 @@
         margin: 0;
       }
 
-      a[href^="http"][href*="facebook.com"]:not([href*="corryfrydlewicz.com"])::after {
+      a[href^="http"][href*="facebook.com"]:not([href*="corry.us"])::after {
         // override Facebook URLs - they're too long and fuck Meta
         content: " [https://www.facebook.com/groups/4912504758808432/?ref=share]";
       }
