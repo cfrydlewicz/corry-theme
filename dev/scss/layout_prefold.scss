@@ -304,10 +304,6 @@ a {
 
   figure {
 
-    > & {
-      display: block;  // force the box model of a tags wrapped around images to behave (not links in captions though)
-    }
-
     a[target="_blank"]:not([href*="corry.us"])::after,
     a[target="_blank"]:not([href*="corryfrydlewicz.com"])::after {
       // remove icons from linked media
