@@ -9,6 +9,7 @@
       <h1 id="sticky-title" class="page-title"><span>Tag:&nbsp;</span><strong><?php single_tag_title(); ?></strong></h1>
       <?php if ( tag_description() ) : ?>
         <?php echo tag_description(); ?>
+      <?php else : ?>
         <p>The following posts mention <?php single_tag_title(); ?>.</p>
       <?php endif; ?>
     <?php elseif ( is_search() ) : ?>
