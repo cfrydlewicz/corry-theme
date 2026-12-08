@@ -165,6 +165,15 @@ cite {
     font-size: 0.75rem;
   }
 
+  .aligncenter &,
+  .has-text-align-right & {
+    margin-left: auto;
+  }
+
+  .aligncenter & {
+    margin-right: auto;
+  }
+
 }
 cite {
   color: $c_light80;
