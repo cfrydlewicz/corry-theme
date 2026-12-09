@@ -428,9 +428,11 @@ button {
     top: calc( var(--admin-bar-height) + var(--max-header-height) + 2px ); // 2px for bezel borders
   }
 
+  /* Temporarily Disabled
   @media #{$mq_lg} {
-    //display: block; Temporarily Disabled
+    display: block; Temporarily Disabled
   }
+  */
 
 }
 
@@ -686,19 +688,6 @@ button {
     margin-right: auto;
     max-height: 76vh;
     width: auto;
-  }
-
-}
-
-.stretched-bg {
-  display: none;
-
-  @media #{$mq_lg} {
-    display: block;
-  }
-
-  img {
-    opacity: 0;  // it's just here for height sizing
   }
 
 }
