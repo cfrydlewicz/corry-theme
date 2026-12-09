@@ -26,7 +26,7 @@ body.admin-bar.logged-in {
 
   .main-columns-wrapper,
   .total-wrapper > main {
-    padding-top: calc ( var(--admin-bar-height) + var(--max-header-height) );
+    padding-top: calc( var(--admin-bar-height) + var(--max-header-height) );
   }
 
   &.wp-singular {
