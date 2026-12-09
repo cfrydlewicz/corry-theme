@@ -16,19 +16,6 @@ body.admin-bar.logged-in {
     outline-offset: 0.5em;
   }
 
-  .site-header {
-    top: var(--admin-bar-height);
-  }
-
-  .listing-page-header {
-    padding-top: calc( var(--admin-bar-height) + var(--max-header-height) + var(--gutter) );
-  }
-
-  .main-columns-wrapper,
-  .total-wrapper > main {
-    padding-top: calc( var(--admin-bar-height) + var(--max-header-height) );
-  }
-
   &.wp-singular {
 
     // Content Area
@@ -58,16 +45,6 @@ body.admin-bar.logged-in {
       }
 
     }
-
-    .thanks-for-reading {
-
-      @media only screen and (min-width: $bp_md) and (min-height: 480px + $header_height--max) {
-        top: calc( var(--max-header-height) + var(--admin-bar-height) );
-      }
-
-    }
-
-  }
 
   &.archive {
 

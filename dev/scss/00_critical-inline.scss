@@ -212,16 +212,6 @@ body {
   min-height: 100vh;
   position: relative;
 
-  > main {
-    // layouts without a sidebar
-    padding-top: $header_height + 1;
-
-    @media #{$mq_lg} {
-      padding-top: $header_height + 1;
-    }
-
-  }
-
   body.wp-singular & > footer {
     min-height: calc(100vh - #{$header_height}); // ensure footer is fat (for secondary header scripts)
   }
@@ -233,7 +223,7 @@ body {
   left: 0;
   position: fixed;
   right: 0;
-  top: 0;
+  top: var(--admin-bar-height);
   z-index: $z_header;
 
   .inner-wrapper {
@@ -582,12 +572,16 @@ body {
 
 }
 
+.main-columns-wrapper,
+.total-wrapper > main {
+  padding-top: calc( var(--admin-bar-height) + var(--min-header-height) + 2px ); // 2px for bezel borders
+}
+
 .main-columns-wrapper {
   display: flex;
   flex-direction: column;
   gap: var(--gutter);
   justify-content: space-between;
-  padding-top: $header_height + 2;  // 2px for bezel borders
 
   @media #{$mq_cols} {
     flex-direction: row;
@@ -779,7 +773,7 @@ body.shadow-on #shadow {
 }
 
 .listing-page-header {
-  padding-top: $header_height + 2 + $gutter;  // 2px for bezel borders
+  padding-top: calc( var(--admin-bar-height) + var(--min-header-height) + 2px + var(--gutter) ); // 2px for bezel borders
   width: 100%;
 
   .page-title {

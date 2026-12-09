@@ -425,7 +425,7 @@ button {
   }
 
   body.wp-singular & {
-    top: calc( var(--admin-bar-height) + var(--max-header-height) + 2px ); // 2px for bezel borders
+    top: calc( var(--admin-bar-height) + var(--min-header-height) + 2px ); // 2px for bezel borders
   }
 
   /* Temporarily Disabled
