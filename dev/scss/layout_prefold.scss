@@ -425,11 +425,11 @@ button {
   }
 
   body.wp-singular & {
-    top: $header_height + 2;  // 2px for bezel borders
+    top: calc( var(--admin-bar-height) + var(--max-header-height) + 2px ); // 2px for bezel borders
   }
 
   @media #{$mq_lg} {
-    display: block;
+    //display: block; Temporarily Disabled
   }
 
 }
@@ -711,10 +711,11 @@ button {
 
   .title-container {
     background: linear-gradient(0deg, rgba(0,0,0,0.125), rgba(0,0,0,0.75));
+    bottom: 0;
     padding-bottom: 0.25em;
     padding-top: 0.25em;
-    position: relative;
-    top: -1.75em; // overlap featured image a little
+    position: absolute;
+    width: 100%;
 
     @supports (backdrop-filter: blur(10px)) {
       backdrop-filter: blur(10px);
