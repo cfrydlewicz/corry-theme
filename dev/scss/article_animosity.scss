@@ -57,7 +57,7 @@
 
     cite {
       bottom: -1.625rem;
-      color: $c_light70;
+      color: var(--c_shade75);
       position: absolute;
       right: 5.25rem;
     }
@@ -67,8 +67,8 @@
   .wp-block-quote.tech-message {
     // messages sent "telepathically" through technology
     // based on https://codepen.io/josfabre/pen/EBMWwW
-    --tech-bg: #{$c_primary-darker};
-    --tech-fg: #{$c_white};
+    --tech-bg: var(--c_primary-darker-oklch);
+    --tech-fg: var(--c_white);
     --tech-shadow: rgba(0,0,0,0.1);
     $tech-size: 4px;
     $tech-border: 0 -1*$tech-size var(--tech-bg),
@@ -198,7 +198,7 @@
 
   .flashback {
     // Single lines and Groups of flashback copy
-    border-color: $c_light30;
+    border-color: var(--c_shade50);
     border-radius: 0.5rem;
     border-style: dotted;
     border-width: 1px;
@@ -207,7 +207,7 @@
 
   .glossary {
     // Group of game bible style world building text
-    border-color: $c_light30;
+    border-color: var(--c_shade50);
     border-radius: 1rem;
     border-style: solid;
     border-width: 1px;
@@ -242,7 +242,7 @@ body.admin-bar.logged-in .entry-content {
   .thought-bottom,
   // chaotic text without accessibility
   .chaotic-text:no[aria-hidden="true"] {
-    outline: 2px dashed $c_accent2;
+    outline: 2px dashed var(--c_accent2-oklch);
     outline-offset: 0.25rem;
   }
 
