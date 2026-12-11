@@ -12,7 +12,7 @@ body.admin-bar.logged-in {
   }
 
   .u_attn {
-    outline: 2px dashed $c_accent2;
+    outline: 2px dashed var(--c_accent2-oklch);
     outline-offset: 0.5em;
   }
 
@@ -23,13 +23,13 @@ body.admin-bar.logged-in {
 
       // Mark unlinked post images
       img:not(.emoji) {
-        outline: 2px dashed $c_secondary;
+        outline: 2px dashed var(--c_secondary-oklch);
       }
 
       // Mark images without ALT text
       img:not([alt]),
       img[alt=""] {
-        outline: 2px dashed $c_accent;
+        outline: 2px dashed var(--c_accent-oklch);
       }
 
       // Unmark behaving images
@@ -40,7 +40,7 @@ body.admin-bar.logged-in {
 
       .aside:not(.alert),  // deprecated without alert class
       .disclaimer:not(.alert) {  // deprecated without alert class
-        outline: 2px solid $c_accent;
+        outline: 2px solid var(--c_accent-oklch);
         outline-offset: 0.5em;
       }
 
@@ -52,8 +52,8 @@ body.admin-bar.logged-in {
 
 // Plug-In: FirelightWP Lightbox
 #fancybox-content {
-  background-color: $c_dark-base !important;
-  border-color: $c_dark-base !important;
+  background-color: var(--c_dark-base) !important;
+  border-color: var(--c_dark-base) !important;
   height: auto !important;
 }
 .fancybox-title-over {
@@ -62,7 +62,7 @@ body.admin-bar.logged-in {
 }
 #fancybox-title {
   font-size: var(--font-small);
-  background-color: $c_dark-base !important;
+  background-color: var(--c_dark-base) !important;
   padding: 12px 2px 4px !important;
 }
 
