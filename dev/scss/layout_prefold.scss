@@ -13,10 +13,10 @@ body {
   background-color: $c_dark-base;
   background: linear-gradient(180deg,
     $c_dark-base 0%,
-    $c_grey80 15%,
-    $c_grey50 50%,
-    $c_grey50 85%, // 85% is just above the post footer on single posts
     $c_grey20 95%);
+    var(--c_grey80) 15%,
+    var(--c_grey50) 50%,
+    var(--c_grey50) 85%, // 85% is just above the post footer on single posts
   color: $c_basetext;
 }
 
@@ -441,7 +441,7 @@ button {
 
   .post-categories {
     font-size: var(--font-small);
-    background-color: rgba($c_grey50,0.75);
+    background-color: rgba(var(--c_grey50-rgb),0.75);
     border-top-right-radius: 0.75em;
     bottom: 0;
     display: inline-block;
@@ -455,10 +455,10 @@ button {
     }
 
     @media #{$mq_mouse} {
-      background-color: rgba($c_grey50,0.625);
+      background-color: rgba(var(--c_grey50-rgb),0.625);
 
       &:hover {
-        background-color: $c_grey50;
+        background-color: var(--c_grey50);
       }
 
     }
@@ -469,7 +469,7 @@ button {
     }
 
     &:focus-within {
-      background-color: $c_grey50;
+      background-color: var(--c_grey50);
     }
 
     a {

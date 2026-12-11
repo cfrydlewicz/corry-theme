@@ -58,7 +58,7 @@
     margin-bottom: 1.5em;
 
     ul, ol {
-      border-color: $c_grey80;
+      border-color: var(--c_grey80);
       border-style: solid;
       border-width: 0;
       margin: 0.25em 2em 1em 0;
@@ -67,10 +67,10 @@
       padding-top: 0.25em;
 
       ul, ol {
-        border-color: $c_grey70;
+        border-color: var(--c_grey70);
 
         ul, ol {
-          border-color: $c_grey60;
+          border-color: var(--c_grey60);
         }
 
       }
@@ -619,7 +619,7 @@
       border-bottom-width: 0; // override
 
       tbody tr:nth-child(odd) {
-        background-color: $c_grey80;
+        background-color: var(--c_grey80);
       }
 
     }
@@ -632,9 +632,11 @@
 
       th,
       td {
+        border-width: 1px;
+        border-style: solid;
+        border-color: var(--c_grey50);
         min-width: 100px;
         padding: 0.75rem;
-        border: 1px solid $c_grey50;
         vertical-align: middle;
 
         @media #{$mq_md} {
@@ -658,7 +660,7 @@
 
   // pre-formatted
   pre {
-    border: 1px solid $c_grey50;
+    border: 1px solid var(--c_grey50);
     font-weight: 200;
     margin-bottom: 1em;
     padding: 8px;
@@ -693,7 +695,7 @@
 
 .thanks-for-reading {
   align-items: center;
-  background-color: $c_grey40;
+  background-color: var(--c_grey40);
   display: flex;
   flex-direction: column;
   flex-wrap: wrap;
