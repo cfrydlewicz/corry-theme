@@ -13,10 +13,10 @@ body {
   background-color: $c_dark-base;
   background: linear-gradient(180deg,
     $c_dark-base 0%,
-    $c_grey20 95%);
     var(--c_grey80) 15%,
     var(--c_grey50) 50%,
     var(--c_grey50) 85%, // 85% is just above the post footer on single posts
+    var(--c_grey20) 95%);
   color: $c_basetext;
 }
 
@@ -486,7 +486,7 @@ button {
 
   // Inner Elements
   .entry-header {
-    background: linear-gradient(0deg, rgba($c_grey20,0.625), rgba($c_grey80,0.625));
+    background: linear-gradient(0deg, rgba(var(--c_grey20-rgb),0.625), rgba(var(--c_grey80-rgb),0.625));
     max-height: 40vh;
     overflow: hidden;
   }

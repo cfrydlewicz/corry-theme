@@ -17,15 +17,16 @@
 
   // theme shades
   --c_dark-base:       #2e3c41;
+  --c_grey20:          #090c0d;
+  --c_grey20-rgb:      9,12,13;
   --c_grey30:          #0e1214;
   --c_grey40:          #12181a;
   --c_grey50:          #171e21;
   --c_grey50-rgb:      23,30,33;
-  --c_grey60:          mix(black, $c_dark-base, 40%);
+  --c_grey60:          #1c2427;
   --c_grey70:          #202a2e;
   --c_grey80:          #253034;
   --c_grey80-rgb:      37,48,52;
-  --c_grey90:          mix(black, $c_dark-base, 10%);
 
   // theme color uses
   --c_basetext:        #{$c_basetext};
