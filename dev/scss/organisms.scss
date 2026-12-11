@@ -17,7 +17,7 @@ input[type="search"],
 input[type="email"],
 input[type="url"],
 textarea {
-  background-color: var(--c_shade08);
+  background-color: var(--c_shade10);
   border-bottom-color: var(--c_black);
   border-left-color: #000;
   border-right-color: var(--c_black);
@@ -92,7 +92,7 @@ label {
 
 // Checkboxes
 input[type="checkbox"] {
-  background-color: var(--c_shade08);
+  background-color: var(--c_shade10);
   border-bottom-color: var(--c_black);
   border-left-color: #000;
   border-right-color: var(--c_black);
@@ -109,7 +109,7 @@ input[type="checkbox"] {
     outline-width: 0;
   }
   &:disabled {
-    border-color: var(--c_shade08);
+    border-color: var(--c_shade10);
     cursor: not-allowed;
   }
 }

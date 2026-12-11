@@ -26,7 +26,7 @@
 .bezel,
 .bezel--vertical,
 .bezel--horizontal {
-  border-bottom-color: var(--c_shade13);
+  border-bottom-color: var(--c_shade15);
   border-left-color: var(--c_shade20);
   border-right-color: rgba(255, 226, 193,0.05); // accent-lightest w/ opacity
   border-style: solid;
@@ -45,11 +45,11 @@
 @media #{$mq_md} {
 
   .bezel--horizontal--at-md {
-    border-bottom-color: var(--c_shade13);
-    border-left-color: var(--c_shade41);
-    border-right-color: var(--c_shade13);
+    border-bottom-color: var(--c_shade15);
+    border-left-color: var(--c_shade40);
+    border-right-color: var(--c_shade15);
     border-style: solid;
-    border-top-color: var(--c_shade41);
+    border-top-color: var(--c_shade40);
     border-width: 0 1px;
   }
 
@@ -58,11 +58,11 @@
 @media #{$mq_lg} {
 
   .bezel--horizontal--at-lg {
-    border-bottom-color: var(--c_shade13);
-    border-left-color: var(--c_shade41);
-    border-right-color: var(--c_shade13);
+    border-bottom-color: var(--c_shade15);
+    border-left-color: var(--c_shade40);
+    border-right-color: var(--c_shade15);
     border-style: solid;
-    border-top-color: var(--c_shade41);
+    border-top-color: var(--c_shade40);
     border-width: 0 1px;
   }
 

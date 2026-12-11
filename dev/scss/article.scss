@@ -67,7 +67,7 @@
       padding-top: 0.25em;
 
       ul, ol {
-        border-color: var(--c_shade18);
+        border-color: var(--c_shade20);
 
         ul, ol {
           border-color: var(--c_shade15);
@@ -576,7 +576,7 @@
 
     blockquote {
       background: linear-gradient(90deg,rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.375) 50%, rgba(0, 0, 0, 0) 100%);
-      border-color: var(--c_shade41);
+      border-color: var(--c_shade40);
       border-style: solid;
       border-width: 1px 0;
       padding: 0.75em;
@@ -624,7 +624,7 @@
       td {
         border-width: 1px;
         border-style: solid;
-        border-color: var(--c_shade13);
+        border-color: var(--c_shade15);
         min-width: 100px;
         padding: 0.75rem;
         vertical-align: middle;
@@ -656,7 +656,7 @@
 
   // pre-formatted
   pre {
-    border: 1px solid var(--c_shade13);
+    border: 1px solid var(--c_shade15);
     font-weight: 200;
     margin-bottom: 1em;
     padding: 8px;

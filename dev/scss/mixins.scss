@@ -1,16 +1,5 @@
 // Mixins and Variables
 
-// Functional Color Designations
-$c_basetext:     var(--c_white);
-$c_link:         var(--c_primary-oklch);
-$c_link-dark:    var(--c_primary-dim);
-$c_hover:        var(--c_accent-oklch);
-$c_hover-dark:   var(--c_accent-dim-oklch);
-$c_active:       var(--c_secondary-oklch);
-$c_active-dark:  var(--c_secondary-dim-oklch);
-$c_visited:      var(--c_primary-dim);
-
-
 // Sizing and Spacing
 $border-radius:             12px;
 $footer_height:             34px; // primary footer (lg breakpoint is only predictable height)
