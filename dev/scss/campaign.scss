@@ -3,8 +3,8 @@
 body.page-template-page_campaign-template {
   --header-overlay-color: rgba(209,225,220,1);
   background: none; // override
-  background-color: $c_white;
-  color: $c_black;
+  background-color: var(--c_white);
+  color: var(--c_black);
 
   a,
   .article-content .entry-content a,
@@ -42,7 +42,7 @@ body.page-template-page_campaign-template {
   b,
   em,
   strong {
-    color: $c_trueblack;
+    color: #000;
   }
   .has-text-color b,
   .has-text-color em,
@@ -65,7 +65,7 @@ body.page-template-page_campaign-template {
     border-radius: 0.75em;
     border-style: solid;
     border-width: 0;
-    color: $c_truewhite !important;
+    color: #fff !important;
     font-weight: 600;
     line-height: 1;
 
@@ -73,13 +73,13 @@ body.page-template-page_campaign-template {
     &:focus {
       background-color: var(--cmpn_hover);
       border-color: var(--cmpn_hover-dark);
-      color: $c_truewhite !important;
+      color: #fff !important;
     }
 
     &:active {
       background-color: var(--cmpn_active);
       border-color: var(--cmpn_active-dark);
-      color: $c_truewhite !important;
+      color: #fff !important;
     }
 
   }
@@ -202,14 +202,14 @@ body.page-template-page_campaign-template {
 
     .site-header-primary {
       background: none; // override
-      background-color: $c_truewhite;
+      background-color: #fff;
       border-width: 0;
       box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
     }
 
     .site-header-secondary {
       background: none;
-      background-color: $c_white;
+      background-color: var(--c_white);
       box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
 
       a {
@@ -350,7 +350,7 @@ body.page-template-page_campaign-template {
         &:not(:hover):not(:active):not(:focus) {
           background-color: var(--cmpn_link);
           border-color: var(--cmpn_link-dark);
-          color: $c_truewhite;
+          color: #fff;
         }
 
       }
@@ -431,27 +431,27 @@ body.page-template-page_campaign-template {
         > button:not(:hover):not(:active):not(:focus) {
           background-color: var(--cmpn_active);
           border-color: var(--cmpn_active-dark);
-          color: $c_truewhite !important;
+          color: #fff !important;
         }
 
       }
 
       > nav {
-        background-color: $c_white;
+        background-color: var(--c_white);
 
         a:not(:hover):not(:active):not(:focus) {
           border-left-color: var(--cmpn_link);
-          color: $c_black !important;
+          color: var(--c_black) !important;
         }
 
         a:hover,
         a:focus {
-          background-color: $c_truewhite;
+          background-color: #fff;
           border-left-color: var(--cmpn_hover);
         }
 
         a:active {
-          background-color: $c_truewhite;
+          background-color: #fff;
           border-left-color: var(--cmpn_active);
         }
 
@@ -548,7 +548,7 @@ body.page-template-page_campaign-template {
       padding-top: 0;
 
       .inner-wrapper {
-        background-color: $c_truewhite;
+        background-color: #fff;
         border-bottom-left-radius: 1rem;
         border-bottom-right-radius: 1rem;
         padding-bottom: 2rem;
@@ -754,9 +754,9 @@ body.page-template-page_campaign-template {
 
     input,
     textarea {
-      background-color: $c_truewhite;
-      border-color: $c_light60;
-      color: $c_black;
+      background-color: #fff;
+      border-color: var(--c_shade71);
+      color: var(--c_black);
     }
 
     textarea {
