@@ -100,21 +100,24 @@
         <div class="inner-wrapper ">
 
           <h2>Color Palette</h2>
-          <div class="flex col3">
-            <div class="color-tile flex" style="background-color: oklch(90.78% 0.153 180.5);">
-              <p title="$c_primary">$c_primary</p>
+          <div class="flex flex-layout_2-3-4">
+            <div class="color-tile flex" style="background-color: var(--c_primary-oklch);">
+              <p title="c_primary">c_primary</p>
             </div>
-            <div class="color-tile flex" style="background-color: oklch(71.2% 0.346 336.4);">
-              <p title="$c_secondary">$c_secondary</p>
+            <div class="color-tile flex" style="background-color: var(--c_secondary-oklch);">
+              <p title="c_secondary">c_secondary</p>
             </div>
-            <div class="color-tile flex" style="background-color: oklch(71.5% 0.234 40.6);">
-              <p title="$c_accent">$c_accent</p>
+            <div class="color-tile flex" style="background-color: var(--c_accent-oklch);">
+              <p title="c_accent">c_accent</p>
+            </div>
+            <div class="color-tile flex" style="background-color: var(--c_accent2-oklch);">
+              <p title="c_accent">c_accent2</p>
             </div>
           </div>
 
           <h3>Variations</h3>
 
-          <div class="flex col3">
+          <div class="flex flex-layout_2-3-4">
             <div class="color-tile flex" style="background-color: oklch(73.24% 0.15 180.5);">
               <p title="$c_primary-dim">$c_primary-dim</p>
             </div>
@@ -140,56 +143,28 @@
               <p title="$c_secondary-light">$c_secondary-light</p>
             </div>
             <div class="color-tile flex" style="background-color: oklch(89.56% 0.091 66.18);">
-              <p title="$c_accent-light">$c_accent-light</p>
+              <p title="c_accent-light">c_accent-light</p>
             </div>
-            <div class="color-tile flex" style="background-color: oklch(97.3% 0.019 180.5);">
-              <p title="$c_primary-lightest">$c_primary-lightest</p>
+            <div class="color-tile flex" style="background-color: var(--c_primary-lightest-oklch);">
+              <p title="c_primary-lightest">c_primary-lightest</p>
             </div>
-            <div class="color-tile flex" style="background-color: oklch(97.3% 0.019 336.4);">
-              <p title="$c_secondary-lightest">$c_secondary-lightest</p>
+            <div class="color-tile flex" style="background-color: var(--c_secondary-lightest-oklch);">
+              <p title="c_secondary-lightest">c_secondary-lightest</p>
             </div>
-            <div class="color-tile flex" style="background-color: oklch(93.2% 0.057 66.18);">
-              <p title="$c_accent-lightest">$c_accent-lightest</p>
+            <div class="color-tile flex" style="background-color: var(--c_accent-lightest-oklch);">
+              <p title="c_accent-lightest">c_accent-lightest</p>
             </div>
           </div>
 
           <h3>Shades</h3>
-          <div class="flex">
-            <div class="color-tile flex" style="background-color: #2e3c41">
-              <p title="$c_dark-base">$c_dark-base</p>
+          <div class="flex flex-layout_2-3-4">
+            <div class="color-tile flex" style="background-color: var(--c_dark-base)">
+              <p title="c_dark-base">c_dark-base</p>
             </div>
-            <div class="color-tile flex" style="background-color: #d6f3f0;">
-              <p title="$c_light-base">$c_light-base</p>
-            </div>
-          </div>
-
-<!-- TODO 
-          <div class="flex">
-            <div class="color-tile flex" style="background-color: mix(black, #2e3c41, 99%)">
-              <p title="$c_trueblack">$c_trueblack</p>
+            <div class="color-tile flex" style="background-color: var(--c_light-base);">
+              <p title="c_light-base">c_light-base</p>
             </div>
           </div>
-
-$c_black:     mix(black, $c_dark-base, 90%);
-$c_grey20:    mix(black, $c_dark-base, 80%);
-$c_grey30:    mix(black, $c_dark-base, 70%); // #0e1214
-$c_grey40:    mix(black, $c_dark-base, 60%);
-$c_grey50:    mix(black, $c_dark-base, 50%); // #171e21
-$c_grey60:    mix(black, $c_dark-base, 40%);
-$c_grey70:    mix(black, $c_dark-base, 30%);
-$c_grey80:    mix(black, $c_dark-base, 20%); // #253034
-$c_grey90:    mix(black, $c_dark-base, 10%);
-$c_light10:   mix(white, $c_dark-base, 10%);
-$c_light20:   mix(white, $c_dark-base, 20%);
-$c_light30:   mix(white, $c_dark-base, 30%);
-$c_light40:   mix(white, $c_dark-base, 40%);
-$c_light50:   mix(white, $c_dark-base, 50%);
-$c_light60:   mix(white, $c_dark-base, 60%);
-$c_light70:   mix(white, $c_dark-base, 70%);
-$c_light80:   mix(white, $c_dark-base, 80%);
-$c_white:     mix(white, $c_dark-base, 90%);
-$c_truewhite: mix(white, $c_dark-base, 99%);
--->
 
         </div>
       </section>
