@@ -252,7 +252,7 @@ body {
   }
 
   &-primary {
-    background: radial-gradient(ellipse at right top, $c_dark-base 0%, $c_grey80 100%);
+    background: radial-gradient(ellipse at right top, $c_dark-base 0%, var(--c_grey80) 100%);
   }
 
   &-primary .inner-wrapper {
@@ -260,7 +260,7 @@ body {
   }
 
   &-secondary {
-    background: linear-gradient(180deg, rgba($c_grey50,1), rgba($c_grey50,0.75));
+    background: linear-gradient(180deg, rgba(var(--c_grey50-rgb),1), rgba(var(--c_grey50-rgb),0.75));
     display: none; // show with JS
 
     .inner-wrapper {
@@ -361,7 +361,7 @@ body {
   }
 
   > nav {
-    background-color: $c_grey80;
+    background-color: var(--c_grey80);
     padding: 4px 0;
     z-index: $z_nav;
 

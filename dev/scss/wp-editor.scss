@@ -27,7 +27,7 @@
 .u_visually-hidden,
 .u_hidden {
   opacity: 0.6;
-  outline: 1px dashed $c_grey50;
+  outline: 1px dashed var(--c_grey50);
 }
 
 .u_attn,
