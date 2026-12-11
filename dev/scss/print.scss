@@ -23,7 +23,7 @@
     color: #000;
 
     a {
-      color: $c_primary-dark;
+      color: var(--c_primary-dark);
     }
 
   }
@@ -52,7 +52,7 @@
     }
 
     path {
-      fill: $c_primary-dark;
+      fill: var(--c_primary-dark);
     }
 
   }
