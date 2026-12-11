@@ -10,19 +10,19 @@ html {
 }
 
 body {
-  background-color: $c_dark-base;
+  background-color: var(--c_dark-base-oklch);
   background: linear-gradient(180deg,
-    $c_dark-base 0%,
-    var(--c_grey80) 15%,
-    var(--c_grey50) 50%,
-    var(--c_grey50) 85%, // 85% is just above the post footer on single posts
-    var(--c_grey20) 95%);
-  color: $c_basetext;
+    var(--c_dark-base-oklch) 0%,
+    var(--c_shade20) 15%,
+    var(--c_shade13) 50%,
+    var(--c_shade13) 85%, // 85% is just above the post footer on single posts
+    var(--c_shade05) 95%);
+  color: var(--c_basetext);
 }
 
 // bg texture
 .total-wrapper {
-  --bgtxfg: rgba(46, 60, 65, 0.25); // foreground - $c_dark-base-rgb
+  --bgtxfg: rgba(var(--c_dark-base-rgb),0.25);
   --bgtxbg: transparent; // background
   --bgtxlines: 54%; // blurriness - 52% original value
   background:
@@ -176,7 +176,7 @@ cite {
 
 }
 cite {
-  color: $c_light80;
+  color: var(--c_shade86);
   display: block;
   font-style: italic;
   margin-top: 1.25em;
@@ -205,12 +205,12 @@ cite {
 strong,
 b,
 em {
-  color: $c_truewhite;
+  color: #fff;
 
   strong,
   b,
   em {
-    color: $c_accent2;
+    color: var(--c_accent2-oklch);
     font-size: 1.05em; // tiny bump in emphasis
   }
 
@@ -218,7 +218,7 @@ em {
 h2 em,
 h3 em,
 h4 em {
-  color: $c_accent2;
+  color: var(--c_accent2-oklch);
   font-size: 1.05em; // tiny bump in emphasis
 }
 strong,
@@ -236,14 +236,14 @@ em {
 
 // de-emphasis
 del {
-  color: $c_light70;
+  color: var(--c_shade75);
 }
 sub,
 sup {
   font-size: var(--font-min);
 
   a {
-    color: $c_primary-dim;
+    color: var(--c_primary-dim-oklch);
 
     &[target="_blank"]::after {
       display: none;
@@ -280,20 +280,20 @@ span[style*="color:"] {
 
 // Links
 a {
-  color: $c_link;
+  color: var(--c_link);
   text-decoration: none;
 
   &:hover,
   &:focus {
-    color: $c_hover;
+    color: var(--c_hover);
   }
 
   &:focus {
-    outline: 1px dashed $c_link;
+    outline: 1px dashed var(--c_link);
   }
 
   &:active {
-    color: $c_active;
+    color: var(--c_active);
     cursor: wait;
   }
 
@@ -337,14 +337,14 @@ button {
   cursor: pointer;
 }
 .wp-block-button a {
-  background-color: $c_primary-dark;
-  color: $c_truewhite !important;
+  background-color: var(--c_primary-dark-oklch);
+  color: #fff !important;
   font-weight: 500;
   text-decoration: none;
 
   &:hover {
-    background-color: $c_accent-dim;
-    color: $c_truewhite;
+    background-color: var(--c_accent-dim-oklch);
+    color: #fff;
   }
 
 }
@@ -359,12 +359,12 @@ button {
 // Specific Zones
 .header-logo {
   path {
-    fill: $c_link;
+    fill: var(--c_link);
   }
   a:hover,
   a:focus {
     path {
-      fill: $c_hover;
+      fill: var(--c_hover);
     }
   }
 }
@@ -441,7 +441,7 @@ button {
 
   .post-categories {
     font-size: var(--font-small);
-    background-color: rgba(var(--c_grey50-rgb),0.75);
+    background-color: rgba(var(--c_shade13-rgb),0.75);
     border-top-right-radius: 0.75em;
     bottom: 0;
     display: inline-block;
@@ -455,10 +455,10 @@ button {
     }
 
     @media #{$mq_mouse} {
-      background-color: rgba(var(--c_grey50-rgb),0.625);
+      background-color: rgba(var(--c_shade13-rgb),0.625);
 
       &:hover {
-        background-color: var(--c_grey50);
+        background-color: var(--c_shade13);
       }
 
     }
@@ -469,7 +469,7 @@ button {
     }
 
     &:focus-within {
-      background-color: var(--c_grey50);
+      background-color: var(--c_shade13);
     }
 
     a {
@@ -486,7 +486,7 @@ button {
 
   // Inner Elements
   .entry-header {
-    background: linear-gradient(0deg, rgba(var(--c_grey20-rgb),0.625), rgba(var(--c_grey80-rgb),0.625));
+    background: linear-gradient(0deg, rgba(var(--c_shade05-rgb),0.625), rgba(var(--c_shade20-rgb),0.625));
     max-height: 40vh;
     overflow: hidden;
   }
