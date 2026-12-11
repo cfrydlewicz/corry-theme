@@ -52,8 +52,8 @@ body.admin-bar.logged-in {
 
 // Plug-In: FirelightWP Lightbox
 #fancybox-content {
-  background-color: var(--c_dark-base) !important;
-  border-color: var(--c_dark-base) !important;
+  background-color: var(--c_dark-base-oklch) !important;
+  border-color: var(--c_dark-base-oklch) !important;
   height: auto !important;
 }
 .fancybox-title-over {
@@ -62,7 +62,7 @@ body.admin-bar.logged-in {
 }
 #fancybox-title {
   font-size: var(--font-small);
-  background-color: var(--c_dark-base) !important;
+  background-color: var(--c_dark-base-oklch) !important;
   padding: 12px 2px 4px !important;
 }
 

@@ -1,7 +1,7 @@
 // Sitewide Non-Critical Styling
 
 .grainy {
-  background-color: var(--c_dark-base);
+  background-color: var(--c_dark-base-oklch);
   position: relative;
 
   &::before {
