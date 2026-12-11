@@ -17,22 +17,22 @@ input[type="search"],
 input[type="email"],
 input[type="url"],
 textarea {
-  background-color: var(--c_grey30);
-  border-bottom-color: $c_black;
-  border-left-color: $c_trueblack;
-  border-right-color: $c_black;
-  border-top-color: $c_trueblack;
+  background-color: var(--c_shade08);
+  border-bottom-color: var(--c_black);
+  border-left-color: #000;
+  border-right-color: var(--c_black);
+  border-top-color: #000;
   border-radius: $border-radius;
   border-style: solid;
   border-width: 2px;
-  color: $c_truewhite;
+  color: #fff;
   font-size: 1rem;
   padding-left: 8px;
   padding-right: 8px;
   &:focus,
   &:focus-visible {
-    background-color: $c_trueblack;
-    border-color: $c_active;
+    background-color: #000;
+    border-color: var(--c_active);
     outline-width: 0;
   }
 }
@@ -92,24 +92,24 @@ label {
 
 // Checkboxes
 input[type="checkbox"] {
-  background-color: var(--c_grey30);
-  border-bottom-color: $c_black;
-  border-left-color: $c_trueblack;
-  border-right-color: $c_black;
-  border-top-color: $c_trueblack;
+  background-color: var(--c_shade08);
+  border-bottom-color: var(--c_black);
+  border-left-color: #000;
+  border-right-color: var(--c_black);
+  border-top-color: #000;
   border-radius: $border-radius/2;
   border-style: solid;
   border-width: 2px;
-  color: $c_truewhite;
+  color: #fff;
   font-size: 1rem;
   &:focus,
   &:focus-visible {
-    background-color: $c_trueblack;
-    border-color: $c_active;
+    background-color: #000;
+    border-color: var(--c_active);
     outline-width: 0;
   }
   &:disabled {
-    border-color: var(--c_grey30);
+    border-color: var(--c_shade08);
     cursor: not-allowed;
   }
 }
@@ -132,8 +132,8 @@ input[type="checkbox"] {
 
   &.aside,
   &.disclaimer {
-    background-color: $c_dark-base;
-    border-color: $c_primary-dim;
+    background-color: var(--c_dark-base-oklch);
+    border-color: var(--c_primary-dim-oklch);
     margin-left: auto;
     width: fit-content;
 
@@ -150,12 +150,12 @@ input[type="checkbox"] {
   }
 
   &.attention {
-    background-color: $c_secondary-dark;
-    border-color: $c_secondary;
+    background-color: var(--c_secondary-dark-oklch);
+    border-color: var(--c_secondary-oklch);
     border-radius: 1em;
 
     &::before {
-      color: $c_secondary;
+      color: var(--c_secondary-oklch);
     }
 
   }
@@ -165,59 +165,59 @@ input[type="checkbox"] {
     border-radius: 0;
 
     &::before {
-      color: $c_primary;
+      color: var(--c_primary-oklch);
       font-size: 12px;
     }
 
   }
 
   &.info {
-    background-color: $c_primary-darker;
-    border-color: $c_primary;
+    background-color: var(--c_primary-darker);
+    border-color: var(--c_primary-oklch);
     border-radius: 1em;
 
     &::before {
-      color: $c_primary;
+      color: var(--c_primary-oklch);
     }
 
   }
 
   &.stop,
   &.warning {
-    background-color: $c_accent-dark;
-    border-color: $c_accent;
+    background-color: var(--c_accent-dark-oklch);
+    border-color: var(--c_accent-oklch);
     border-radius: 0;
 
     &::before {
-      color: $c_accent;
+      color: var(--c_accent-oklch);
     }
 
   }
 
   &.update {
-    background-color: $c_accent-dark;
-    border-color: $c_accent;
+    background-color: var(--c_accent-dark-oklch);
+    border-color: var(--c_accent-oklch);
     border-radius: 1em;
     border-style: dotted;
     text-align: right;
 
     strong {
-      color: $c_accent-lightest;
+      color: var(--c_accent-lightest-oklch);
     }
 
   }
 
   a {
     // better contrast for links
-    color: $c_primary-light;
+    color: var(--c_primary-light-oklch);
 
     &:visited {
-      color: $c_primary;
+      color: var(--c_primary-oklch);
     }
 
     &:hover,
     &:active {
-      color: $c_accent-light;
+      color: var(--c_accent-light-oklch);
     }
 
   }
@@ -234,15 +234,15 @@ div.alert {
 
 .disclaimer:not(.alert) {  // deprecated without alert class
   font-size: var(--font-min);
-  background-color: $c_light10;
-  border-color: $c_primary-dim;
+  background-color: var(--c_shade33);
+  border-color: var(--c_primary-dim-oklch);
   border-radius: 0;
   border-style: solid;
   border-width: 1px;
   padding: 12px;
 
   &::before {
-    color: $c_primary-dim;
+    color: var(--c_primary-dim-oklch);
     font-size: 24px;
     margin-right: 12px;
   }
@@ -260,10 +260,10 @@ div.alert {
 
 // asides (Shakespearean style)
 .aside:not(.alert) {  // deprecated without alert class
-  background-color: var(--c_grey80);
+  background-color: var(--c_shade20);
   border-bottom-left-radius: $border-radius;
   border-top-left-radius: $border-radius;
-  border-color: var(--c_grey60);
+  border-color: var(--c_shade15);
   border-style: solid;
   border-width: 1px 0 1px 8px;
   margin: 2rem calc( -1 * var(--gutter) ) 2rem auto;
