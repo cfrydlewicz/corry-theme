@@ -211,16 +211,6 @@
 
   }
 
-  table {
-
-    h5 {
-      margin-bottom: 0;
-      margin-top: 0;
-      text-transform: none;
-    }
-
-  }
-
   // Groups
   .inner-wrapper > .wp-block-group,
   section > .wp-block-group {
@@ -654,6 +644,12 @@
         text-transform: uppercase;
       }
 
+    }
+
+    h5 {
+      margin-bottom: 0;
+      margin-top: 0;
+      text-transform: none;
     }
 
   }
