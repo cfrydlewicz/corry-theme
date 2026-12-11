@@ -3,7 +3,7 @@
 // Modify the Editor Interface
 .editor-visual-editor__post-title-wrapper {
   margin-top: 0 !important;
-  border-color: $c_light-base;
+  border-color: var(--c_shade86);
   border-style: dashed;
   border-width: 0 0 1px;
 }
@@ -27,7 +27,7 @@
 .u_visually-hidden,
 .u_hidden {
   opacity: 0.6;
-  outline: 1px dashed var(--c_grey50);
+  outline: 1px dashed var(--c_shade13);
 }
 
 .u_attn,
@@ -35,13 +35,13 @@ img:not([alt]),
 img[alt=""],
 .aside:not(.alert), // deprecated without alert class
 .disclaimer:not(.alert) { // deprecated without alert class
-  outline: 2px dashed $c_accent;
+  outline: 2px dashed var(--c_accent-oklch);
   outline-offset: 0.5em;
 }
 
 // Mark unlinked post images
 img:not(.emoji) {
-  outline: 2px dashed $c_secondary;
+  outline: 2px dashed var(--c_secondary-oklch);
   outline-offset: 0.5em;
 }
 
@@ -64,19 +64,19 @@ h4 strong {
 
   // custom classes
   &.alert {
-    border: 1px solid $c_primary-dim;
+    border: 1px solid var(--c_primary-dim-oklch);
     padding: 4px 8px;
   }
 
 }
 
 blockquote.wp-block {
-  border-left: 8px solid $c_primary-dark;
+  border-left: 8px solid var(--c_primary-dark-oklch);
   padding-left: 1rem;
   position: relative; // probably redundant, but necessary
 
   &::before {
-    color: $c_primary-dark;
+    color: var(--c_primary-dark-oklch);
     content: '“';
     font-family: Georgia, serif;
     font-size: 36px;
