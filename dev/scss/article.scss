@@ -36,7 +36,7 @@
     word-wrap: break-word;
 
     &:visited:not(:hover):not(:active):not(:focus) {
-      color: $c_visited;
+      color: var(--c_visited);
     }
 
     &[href^="#"]::after {
@@ -58,7 +58,7 @@
     margin-bottom: 1.5em;
 
     ul, ol {
-      border-color: var(--c_grey80);
+      border-color: var(--c_shade20);
       border-style: solid;
       border-width: 0;
       margin: 0.25em 2em 1em 0;
@@ -67,10 +67,10 @@
       padding-top: 0.25em;
 
       ul, ol {
-        border-color: var(--c_grey70);
+        border-color: var(--c_shade18);
 
         ul, ol {
-          border-color: var(--c_grey60);
+          border-color: var(--c_shade15);
         }
 
       }
@@ -151,7 +151,7 @@
   li {
 
     &::marker {
-      color: $c_light40;
+      color: var(--c_shade58);
     }
 
   }
@@ -248,7 +248,7 @@
     }
 
     summary {
-      color: $c_link;
+      color: var(--c_link);
       cursor: pointer;
       font-size: 1.5rem;
       font-weight: 600;
@@ -270,34 +270,34 @@
     }
 
     &:not([open]):hover {
-      border-color: $c_hover;
+      border-color: var(--c_hover);
 
       summary {
-        color: $c_hover;
+        color: var(--c_hover);
       }
 
       &::after {
-        border-color: $c_hover;
+        border-color: var(--c_hover);
       }
 
     }
 
     &[open] {
-      border-color: $c_active;
+      border-color: var(--c_active);
 
       summary {
-        color: $c_active;
+        color: var(--c_active);
       }
 
       &::after {
-        border-color: $c_active;
+        border-color: var(--c_active);
         content: 'o';
       }
 
     }
 
     > *:not(summary) {
-      border-color: $c_active;
+      border-color: var(--c_active);
       border-style: dashed;
       border-width: 0 0 0 1px;
       margin-left: 0.5rem;
@@ -433,22 +433,22 @@
 
   // WP Color Palette
   .has-corry-primary-color {
-    color: $c_primary;
+    color: var(--c_primary-oklch);
   }
   .has-corry-secondary-color {
-    color: $c_secondary;
+    color: var(--c_secondary-oklch);
   }
   .has-corry-accent-color {
-    color: $c_accent;
+    color: var(--c_accent-oklch);
   }
   .has-corry-accent-2-color {
-    color: $c_accent2;
+    color: var(--c_accent2-oklch);
   }
   .has-corry-dark-base-color {
-    color: $c_dark-base;
+    color: var(--c_dark-base);
   }
   .has-corry-light-base-color {
-    color: $c_light-base;
+    color: var(--c_white);
   }
 
   // Force center alignment on mobile
@@ -508,7 +508,7 @@
     figure.wp-block-image {
 
       figcaption {
-        background: $c_black;
+        background: var(--c_black);
         line-height: 1.25;
         opacity: 0;
         padding: 1rem;
@@ -531,7 +531,7 @@
   // Quotes
   .wp-block-quote {
     background: radial-gradient(ellipse at right top, rgba(0,0,0,0.125) 0%, rgba(0,0,0,0.25) 100%);
-    border-left: 8px solid $c_primary-dark;
+    border-left: 8px solid var(--c_primary-dark-oklch);
     margin-top: 2rem;
     padding-bottom: 1.25rem;
     padding-left: 2.375rem;
@@ -544,7 +544,7 @@
     }
 
     &::before {
-      color: $c_light80;
+      color: var(--c_shade86);
       content: '“';
       font-family: Georgia, serif;
       font-size: 3rem;
@@ -576,7 +576,7 @@
 
     blockquote {
       background: linear-gradient(90deg,rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.375) 50%, rgba(0, 0, 0, 0) 100%);
-      border-color: $c_light20;
+      border-color: var(--c_shade41);
       border-style: solid;
       border-width: 1px 0;
       padding: 0.75em;
@@ -589,9 +589,9 @@
   hr {
     margin: 2em auto;
     width: 60%;
-    border-color: $c_accent;
+    border-color: var(--c_accent-oklch);
     border-image-slice: 1;
-    border-image-source: linear-gradient( 90deg, rgba($c_accent-hex,0) 0%, rgba($c_accent-hex, 1) 50%, rgba($c_accent-hex,0) 100%);
+    border-image-source: linear-gradient( 90deg, rgba(var(--c_accent-rgb),0) 0%, rgba(var(--c_accent-rgb), 1) 50%, rgba(var(--c_accent-rgb),0) 100%);
     border-style: solid;
     border-width: 1px 0 0;
   }
@@ -609,7 +609,7 @@
       border-bottom-width: 0; // override
 
       tbody tr:nth-child(odd) {
-        background-color: var(--c_grey80);
+        background-color: var(--c_shade20);
       }
 
     }
@@ -624,7 +624,7 @@
       td {
         border-width: 1px;
         border-style: solid;
-        border-color: var(--c_grey50);
+        border-color: var(--c_shade13);
         min-width: 100px;
         padding: 0.75rem;
         vertical-align: middle;
@@ -656,17 +656,17 @@
 
   // pre-formatted
   pre {
-    border: 1px solid var(--c_grey50);
+    border: 1px solid var(--c_shade13);
     font-weight: 200;
     margin-bottom: 1em;
     padding: 8px;
   }
 
   .spoiler-text {
-    background-color: $c_basetext;
+    background-color: var(--c_basetext);
 
     &::before {
-      background-color: $c_black;
+      background-color: var(--c_black);
       content: '[highlight this text to read spoilers] 👇';
       display: block;
       font-size: var(--font-min);
@@ -678,7 +678,7 @@
     b,
     em,
     i {
-      color: $c_basetext;
+      color: var(--c_basetext);
     }
 
   }
@@ -691,7 +691,7 @@
 
 .thanks-for-reading {
   align-items: center;
-  background-color: var(--c_grey40);
+  background-color: var(--c_shade10);
   display: flex;
   flex-direction: column;
   flex-wrap: wrap;
@@ -755,8 +755,8 @@
   }
 
   .comments-count {
-    background-color: color-mix(in lab, $c_accent-dark 100%, #000 50%);
-    border-color: $c_black;
+    background-color: color-mix(in lab, var(--c_accent-dark-oklch) 100%, #000 50%);
+    border-color: var(--c_black);
     border-radius: 0.5em;
     border-style: solid;
     border-width: 1px;
