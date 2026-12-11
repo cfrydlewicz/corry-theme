@@ -23,609 +23,603 @@
 
   }
 
-  // Main Article Content
-  .entry-content {
+  .entry-content > .inner-wrapper {
+    max-width: $bp_xl;
+  }
 
-    .inner-wrapper {
-      max-width: $bp_xl;
+  p a,
+  li a {
+    // Text Links
+    overflow-wrap: break-word;
+    text-decoration: underline;
+    word-break: break-word;
+    word-wrap: break-word;
+
+    &:visited:not(:hover):not(:active):not(:focus) {
+      color: $c_visited;
     }
 
-    p a,
-    li a {
-      // Text Links
-      overflow-wrap: break-word;
-      text-decoration: underline;
-      word-break: break-word;
-      word-wrap: break-word;
-
-      &:visited:not(:hover):not(:active):not(:focus) {
-        color: $c_visited;
-      }
-
-      &[href^="#"]::after {
-        // anchor links
-        content: '#';
-        display: inline-block;
-        font-size: 0.5em;
-        margin: 0 0.25em;
-        speak: none;
-        vertical-align: text-top;
-      }
-
+    &[href^="#"]::after {
+      // anchor links
+      content: '#';
+      display: inline-block;
+      font-size: 0.5em;
+      margin: 0 0.25em;
+      speak: none;
+      vertical-align: text-top;
     }
 
-    // lists
-    ul,
-    ol {
-      padding-left: 2em;
-      margin-bottom: 1.5em;
+  }
+
+  // lists
+  ul,
+  ol {
+    padding-left: 2em;
+    margin-bottom: 1.5em;
+
+    ul, ol {
+      border-color: $c_grey80;
+      border-style: solid;
+      border-width: 0;
+      margin: 0.25em 2em 1em 0;
+      padding-bottom: 0.25em;
+      padding-right: 0.25em;
+      padding-top: 0.25em;
 
       ul, ol {
-        border-color: $c_grey80;
-        border-style: solid;
-        border-width: 0;
-        margin: 0.25em 2em 1em 0;
-        padding-bottom: 0.25em;
-        padding-right: 0.25em;
-        padding-top: 0.25em;
+        border-color: $c_grey70;
 
         ul, ol {
-          border-color: $c_grey70;
-
-          ul, ol {
-            border-color: $c_grey60;
-          }
-
+          border-color: $c_grey60;
         }
 
       }
 
-      &.no-bullets {
-        list-style-type: none;
-        padding-left: 1em;
-      }
-
     }
+
+    &.no-bullets {
+      list-style-type: none;
+      padding-left: 1em;
+    }
+
+  }
+
+  ul {
+    list-style-type: disc;
 
     ul {
-      list-style-type: disc;
+      list-style-type: square;
 
       ul {
-        list-style-type: square;
-
-        ul {
-          list-style-type: circle;
-        }
-
-      }
-
-      &.flow-list {
-        align-items: center;
-        display: flex;
-        flex-direction: row;
-        flex-wrap: wrap;
-        gap: 0.5rem;
-        justify-content: center;
-
-        li {
-          margin: 0;
-          white-space: nowrap;
-
-          &:first-child {
-
-            &::marker {
-              content: none;
-            }
-
-          }
-
-          &:not(:first-child) {
-            margin-left: 1.25em;
-          }
-
-        }
-
+        list-style-type: circle;
       }
 
     }
 
-    ol {
-      list-style-type: decimal-leading-zero;
+    &.flow-list {
+      align-items: center;
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: center;
 
       li {
+        margin: 0;
+        white-space: nowrap;
 
-        &::marker {
-          font-size: 0.875em;
-        }
+        &:first-child {
 
-      }
-
-      ol {
-        list-style-type: upper-alpha;
-        ol {
-          list-style-type: lower-roman;
-          ol {
-            list-style-type: lower-alpha;
+          &::marker {
+            content: none;
           }
+
         }
+
+        &:not(:first-child) {
+          margin-left: 1.25em;
+        }
+
       }
+
     }
+
+  }
+
+  ol {
+    list-style-type: decimal-leading-zero;
 
     li {
 
       &::marker {
-        color: $c_light40;
+        font-size: 0.875em;
       }
 
     }
 
-    // Images
-    img {
-      margin: 0 auto;
-      max-width: 100%;
-    }
-
-    // inline emojis
-    p img {
-      display: inline;
-    }
-
-    .wp-block-image {
-      margin-bottom: 1.5em;
-
-      figure > a::after {
-        display: none !important; // don't add icons after linked images
+    ol {
+      list-style-type: upper-alpha;
+      ol {
+        list-style-type: lower-roman;
+        ol {
+          list-style-type: lower-alpha;
+        }
       }
+    }
+  }
 
+  li {
+
+    &::marker {
+      color: $c_light40;
     }
 
-    figure {
-      // center by default
-      margin-left: auto;
-      margin-right: auto;
+  }
 
-      figcaption {
-        margin: 8px 0 0;
-        min-width: 240px; // prevent missing or skinny images from making caption text unreadable
-        text-align: center;
-      }
+  // Images
+  img {
+    margin: 0 auto;
+    max-width: 100%;
+  }
+
+  // inline emojis
+  p img {
+    display: inline;
+  }
+
+  .wp-block-image {
+    margin-bottom: 1.5em;
+
+    figure > a::after {
+      display: none !important; // don't add icons after linked images
+    }
+
+  }
+
+  figure {
+    // center by default
+    margin-left: auto;
+    margin-right: auto;
+
+    figcaption {
+      margin: 8px 0 0;
+      min-width: 240px; // prevent missing or skinny images from making caption text unreadable
+      text-align: center;
+    }
+
+    &.alignleft {
+      margin-left: 0;
+      margin-right: 1.5em;
+    }
+
+    &.alignright {
+      margin-left: 1.5em;
+      margin-right: 0;
+    }
+
+    &.wp-block-embed {
 
       &.alignleft {
-        margin-left: 0;
-        margin-right: 1.5em;
+        float: left;
       }
 
       &.alignright {
-        margin-left: 1.5em;
-        margin-right: 0;
-      }
-
-      &.wp-block-embed {
-
-        &.alignleft {
-          float: left;
-        }
-
-        &.alignright {
-          float: right;
-        }
-
+        float: right;
       }
 
     }
 
-    table {
+  }
 
-      h5 {
-        margin-bottom: 0;
-        margin-top: 0;
-        text-transform: none;
-      }
+  table {
 
+    h5 {
+      margin-bottom: 0;
+      margin-top: 0;
+      text-transform: none;
     }
 
-    // Groups
-    .inner-wrapper > .wp-block-group,
-    section > .wp-block-group {
-      // subtle added spacing for grouped content
-      margin-bottom: 2.5rem;
-      padding-bottom: 0.5rem;
-      padding-top: 0.5rem;
+  }
+
+  // Groups
+  .inner-wrapper > .wp-block-group,
+  section > .wp-block-group {
+    // subtle added spacing for grouped content
+    margin-bottom: 2.5rem;
+    padding-bottom: 0.5rem;
+    padding-top: 0.5rem;
+  }
+
+  // Columns
+  .wp-block-columns {
+    clear: both; // in case any floats are nearby
+  }
+  .wp-block-column {
+
+    &.is-vertically-aligned-stretch {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
 
-    // Columns
-    .wp-block-columns {
-      clear: both; // in case any floats are nearby
-    }
-    .wp-block-column {
+  }
 
-      &.is-vertically-aligned-stretch {
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-      }
+  // Details
+  details {
+    margin-bottom: 2rem;
 
-    }
-
-    // Details
-    details {
-      margin-bottom: 2rem;
-
-      &::after {
-        border-style: solid;
-        border-width: 1px 0 0;
-        color: transparent;
-        display: block;
-        line-height: 0;
-        width: 1rem;
-      }
-
-      summary {
-        color: $c_link;
-        cursor: pointer;
-        font-size: 1.5rem;
-        font-weight: 600;
-        padding: 0.25rem 0;
-
-        * {
-          display: inline-block;
-
-          &:first-child {
-            margin-top: 0;
-          }
-
-        }
-
-        &:last-child {
-          margin-bottom: 0;
-        }
-
-      }
-
-      &:not([open]):hover {
-        border-color: $c_hover;
-
-        summary {
-          color: $c_hover;
-        }
-
-        &::after {
-          border-color: $c_hover;
-        }
-
-      }
-
-      &[open] {
-        border-color: $c_active;
-
-        summary {
-          color: $c_active;
-        }
-
-        &::after {
-          border-color: $c_active;
-          content: 'o';
-        }
-
-      }
-
-      > *:not(summary) {
-        border-color: $c_active;
-        border-style: dashed;
-        border-width: 0 0 0 1px;
-        margin-left: 0.5rem;
-        padding-left: 1.5rem;
-
-        &:last-child {
-          margin-bottom: 0;
-          padding-bottom: 1rem;
-        }
-
-        &.aligncenter {
-          margin-right: 0;
-
-          @media #{$mq_md2} {
-            padding-left: 4.5rem;
-          }
-
-          &.wp-block-embed {
-            box-sizing: content-box;
-          }
-
-        }
-
-        &[id*="embed-optimizer-"] {
-          min-height: 180px !important; // override weird plugin behavior
-        }
-
-      }
-
-      // Convert Margins to Padding to continue border line
-      > h2,
-      > h3,
-      > h4 {
-        margin-bottom: 0;
-        margin-top: 0;
-        padding-bottom: 0.5rem;
-        padding-top: 0.75rem;
-      }
-
-      > h2:not(:first-child) {
-        margin-top: 0; // override
-      }
-
-      > h3:not(:first-child) {
-        margin-top: 0;
-        padding-top: 1.75em;
-      }
-
-      > h4:not(:first-child) {
-        margin-top: 0;
-        padding-top: 1.625em;
-      }
-
-      > p,
-      > p:not(:last-child):not(.alert) {
-        margin-bottom: 0;
-        padding-bottom: 1.5rem;
-      }
-
-      > ul,
-      > ol {
-        margin-bottom: 0;
-        padding-bottom: 1.5rem;
-      }
-      > ul {
-        padding-left: 3rem; // increased padding for markers
-      }
-      > ol {
-        padding-left: 3.75rem; // increased padding for markers
-      }
-
-      > .wp-block-quote,
-      > .wp-block-pullquote {
-        margin: 0 0.5rem;
-      }
-
-      > .wp-block-quote {
-        padding-left: 2.5rem;
-
-        &::before {
-          left: 1rem;
-        }
-
-        + p {
-          padding-top: 1.5rem;
-        }
-
-      }
-
-      > .wp-block-pullquote {
-        padding: 2rem 1rem;
-      }
-
-      > .wp-block-image,
-      > :where(figure) {
-        margin-bottom: 0;
-        padding-bottom: 1.5rem;
-      }
-
-      > hr {
-        border-bottom-style: solid;
-        border-width: 0 0 1px 1px;
-        margin-bottom: 0;
-        margin-top: 0;
-        // padding apparently doesn't work here to get the left dashed border going?
-        width: 100%;
-      }
-
-      > .wp-block-buttons {
-        margin-bottom: 0;
-        padding-bottom: 2.5rem;
-      }
-
-    }
-
-    // Yoast FAQ Blocks
-    .schema-faq-section {
-      margin: calc( var(--gutter) * 2.5 ) auto;
-    }
-    .schema-faq-question {
-      display: block;
-      // simulate h2
-      font-size: 2rem;
-      line-height: 1.125;
-      font-weight: 400;
-      margin-bottom: 0.5em;
-
-      @media #{$mq_md} {
-        font-size: 1.625rem;
-      }
-
-    }
-
-    // WP Color Palette
-    .has-corry-primary-color {
-      color: $c_primary;
-    }
-    .has-corry-secondary-color {
-      color: $c_secondary;
-    }
-    .has-corry-accent-color {
-      color: $c_accent;
-    }
-    .has-corry-accent-2-color {
-      color: $c_accent2;
-    }
-    .has-corry-dark-base-color {
-      color: $c_dark-base;
-    }
-    .has-corry-light-base-color {
-      color: $c_light-base;
-    }
-
-    // Force center alignment on mobile
-    @media #{$mq_sm-only} {
-      .alignleft,
-      .alignright {
-        float: none;
-        margin-left: auto !important;
-        margin-right: auto !important;
-      }
-    }
-
-    // Embeds
-    .wp-block-embed {
-
-      iframe {
-        margin-left: auto;
-        margin-right: auto;
-      }
-
-      &.is-type-video {
-        max-width: 720px;
-
-        iframe {
-          max-height: 100vh;
-          min-height: 140px;  // google standard
-          min-width: 140px;  // google standard
-        }
-
-      }
-
-      // Standard horizontal videos
-      &.wp-embed-aspect-16-9 iframe,
-      &.wp-embed-aspect-4-3 iframe {
-        aspect-ratio: 16 / 9;
-        height: auto;
-        width: 100%;
-      }
-
-      // Vertical Videos
-      &.wp-embed-aspect-9-16 iframe {
-        // expanded header height = 72px, multiply by 2 for some buffer space for vertical scrolling to center
-        height: calc(100vh - 144px);
-        width: 100%; // allow side letterboxing
-      }
-
-      &.aligncenter .bluesky-embed {
-        margin-left: auto;
-        margin-right: auto;
-      }
-
-    }
-
-    // Galleries
-    .wp-block-gallery.has-nested-images {
-
-      figure.wp-block-image {
-
-        figcaption {
-          background: $c_black;
-          line-height: 1.25;
-          opacity: 0;
-          padding: 1rem;
-          transition: opacity 0.5s ease-in-out;
-        }
-
-        &:hover,
-        &:focus {
-
-          figcaption {
-            opacity: 1.0;
-          }
-
-        }
-
-      }
-
-    }
-
-
-    // Quotes
-    .wp-block-quote {
-      background: radial-gradient(ellipse at right top, rgba(0,0,0,0.125) 0%, rgba(0,0,0,0.25) 100%);
-      border-left: 8px solid $c_primary-dark;
-      margin-top: 2rem;
-      padding-bottom: 1.25rem;
-      padding-left: 2.375rem;
-      padding-right: 0.75rem;
-      padding-top :0.75rem;
-      position: relative;
-
-      &:not(:last-child) {
-        margin-bottom: 2rem;
-      }
-
-      &::before {
-        color: $c_light80;
-        content: '“';
-        font-family: Georgia, serif;
-        font-size: 3rem;
-        left: 8px;
-        position: absolute;
-        top: 8px;
-      }
-
-      h2,
-      h3,
-      h4 {
-
-        &:first-child {
-          margin-top: 0.25em;
-        }
-
-      }
-
-      p {
-        margin-top: 0.5em;
-      }
-
-    }
-
-    .wp-block-pullquote {
-      // Pull Quotes aren't always actual Quotes. They're more for emphasis.
-      margin: 2em auto;
-      padding: 0;
-
-      blockquote {
-        background: linear-gradient(90deg,rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.375) 50%, rgba(0, 0, 0, 0) 100%);
-        border-color: $c_light20;
-        border-style: solid;
-        border-width: 1px 0;
-        padding: 0.75em;
-        text-align: center;
-      }
-
-    }
-
-    // Horizontal Rules
-    hr {
-      margin: 2em auto;
-      width: 60%;
-      border-color: $c_accent;
-      border-image-slice: 1;
-      border-image-source: linear-gradient( 90deg, rgba($c_accent-hex,0) 0%, rgba($c_accent-hex, 1) 50%, rgba($c_accent-hex,0) 100%);
+    &::after {
       border-style: solid;
       border-width: 1px 0 0;
+      color: transparent;
+      display: block;
+      line-height: 0;
+      width: 1rem;
     }
 
-    // Tables
-    .wp-block-table {
-      // WP container element
-      margin-bottom: 3em;
+    summary {
+      color: $c_link;
+      cursor: pointer;
+      font-size: 1.5rem;
+      font-weight: 600;
+      padding: 0.25rem 0;
 
-      figcaption {
-        min-height: 2.375em;  // attempt to prevent unwanted scrollbars
-      }
+      * {
+        display: inline-block;
 
-      &.is-style-stripes {
-        border-bottom-width: 0; // override
-
-        tbody tr:nth-child(odd) {
-          background-color: $c_grey80;
+        &:first-child {
+          margin-top: 0;
         }
 
+      }
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+    }
+
+    &:not([open]):hover {
+      border-color: $c_hover;
+
+      summary {
+        color: $c_hover;
+      }
+
+      &::after {
+        border-color: $c_hover;
+      }
+
+    }
+
+    &[open] {
+      border-color: $c_active;
+
+      summary {
+        color: $c_active;
+      }
+
+      &::after {
+        border-color: $c_active;
+        content: 'o';
+      }
+
+    }
+
+    > *:not(summary) {
+      border-color: $c_active;
+      border-style: dashed;
+      border-width: 0 0 0 1px;
+      margin-left: 0.5rem;
+      padding-left: 1.5rem;
+
+      &:last-child {
+        margin-bottom: 0;
+        padding-bottom: 1rem;
+      }
+
+      &.aligncenter {
+        margin-right: 0;
+
+        @media #{$mq_md2} {
+          padding-left: 4.5rem;
+        }
+
+        &.wp-block-embed {
+          box-sizing: content-box;
+        }
+
+      }
+
+      &[id*="embed-optimizer-"] {
+        min-height: 180px !important; // override weird plugin behavior
+      }
+
+    }
+
+    // Convert Margins to Padding to continue border line
+    > h2,
+    > h3,
+    > h4 {
+      margin-bottom: 0;
+      margin-top: 0;
+      padding-bottom: 0.5rem;
+      padding-top: 0.75rem;
+    }
+
+    > h2:not(:first-child) {
+      margin-top: 0; // override
+    }
+
+    > h3:not(:first-child) {
+      margin-top: 0;
+      padding-top: 1.75em;
+    }
+
+    > h4:not(:first-child) {
+      margin-top: 0;
+      padding-top: 1.625em;
+    }
+
+    > p,
+    > p:not(:last-child):not(.alert) {
+      margin-bottom: 0;
+      padding-bottom: 1.5rem;
+    }
+
+    > ul,
+    > ol {
+      margin-bottom: 0;
+      padding-bottom: 1.5rem;
+    }
+    > ul {
+      padding-left: 3rem; // increased padding for markers
+    }
+    > ol {
+      padding-left: 3.75rem; // increased padding for markers
+    }
+
+    > .wp-block-quote,
+    > .wp-block-pullquote {
+      margin: 0 0.5rem;
+    }
+
+    > .wp-block-quote {
+      padding-left: 2.5rem;
+
+      &::before {
+        left: 1rem;
+      }
+
+      + p {
+        padding-top: 1.5rem;
+      }
+
+    }
+
+    > .wp-block-pullquote {
+      padding: 2rem 1rem;
+    }
+
+    > .wp-block-image,
+    > :where(figure) {
+      margin-bottom: 0;
+      padding-bottom: 1.5rem;
+    }
+
+    > hr {
+      border-bottom-style: solid;
+      border-width: 0 0 1px 1px;
+      margin-bottom: 0;
+      margin-top: 0;
+      // padding apparently doesn't work here to get the left dashed border going?
+      width: 100%;
+    }
+
+    > .wp-block-buttons {
+      margin-bottom: 0;
+      padding-bottom: 2.5rem;
+    }
+
+  }
+
+  // Yoast FAQ Blocks
+  .schema-faq-section {
+    margin: calc( var(--gutter) * 2.5 ) auto;
+  }
+  .schema-faq-question {
+    display: block;
+    // simulate h2
+    font-size: 2rem;
+    line-height: 1.125;
+    font-weight: 400;
+    margin-bottom: 0.5em;
+
+    @media #{$mq_md} {
+      font-size: 1.625rem;
+    }
+
+  }
+
+  // WP Color Palette
+  .has-corry-primary-color {
+    color: $c_primary;
+  }
+  .has-corry-secondary-color {
+    color: $c_secondary;
+  }
+  .has-corry-accent-color {
+    color: $c_accent;
+  }
+  .has-corry-accent-2-color {
+    color: $c_accent2;
+  }
+  .has-corry-dark-base-color {
+    color: $c_dark-base;
+  }
+  .has-corry-light-base-color {
+    color: $c_light-base;
+  }
+
+  // Force center alignment on mobile
+  @media #{$mq_sm-only} {
+    .alignleft,
+    .alignright {
+      float: none;
+      margin-left: auto !important;
+      margin-right: auto !important;
+    }
+  }
+
+  // Embeds
+  .wp-block-embed {
+
+    iframe {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    &.is-type-video {
+      max-width: 720px;
+
+      iframe {
+        max-height: 100vh;
+        min-height: 140px;  // google standard
+        min-width: 140px;  // google standard
+      }
+
+    }
+
+    // Standard horizontal videos
+    &.wp-embed-aspect-16-9 iframe,
+    &.wp-embed-aspect-4-3 iframe {
+      aspect-ratio: 16 / 9;
+      height: auto;
+      width: 100%;
+    }
+
+    // Vertical Videos
+    &.wp-embed-aspect-9-16 iframe {
+      // expanded header height = 72px, multiply by 2 for some buffer space for vertical scrolling to center
+      height: calc(100vh - 144px);
+      width: 100%; // allow side letterboxing
+    }
+
+    &.aligncenter .bluesky-embed {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+  }
+
+  // Galleries
+  .wp-block-gallery.has-nested-images {
+
+    figure.wp-block-image {
+
+      figcaption {
+        background: $c_black;
+        line-height: 1.25;
+        opacity: 0;
+        padding: 1rem;
+        transition: opacity 0.5s ease-in-out;
+      }
+
+      &:hover,
+      &:focus {
+
+        figcaption {
+          opacity: 1.0;
+        }
+
+      }
+
+    }
+
+  }
+
+  // Quotes
+  .wp-block-quote {
+    background: radial-gradient(ellipse at right top, rgba(0,0,0,0.125) 0%, rgba(0,0,0,0.25) 100%);
+    border-left: 8px solid $c_primary-dark;
+    margin-top: 2rem;
+    padding-bottom: 1.25rem;
+    padding-left: 2.375rem;
+    padding-right: 0.75rem;
+    padding-top :0.75rem;
+    position: relative;
+
+    &:not(:last-child) {
+      margin-bottom: 2rem;
+    }
+
+    &::before {
+      color: $c_light80;
+      content: '“';
+      font-family: Georgia, serif;
+      font-size: 3rem;
+      left: 8px;
+      position: absolute;
+      top: 8px;
+    }
+
+    h2,
+    h3,
+    h4 {
+
+      &:first-child {
+        margin-top: 0.25em;
+      }
+
+    }
+
+    p {
+      margin-top: 0.5em;
+    }
+
+  }
+
+  .wp-block-pullquote {
+    // Pull Quotes aren't always actual Quotes. They're more for emphasis.
+    margin: 2em auto;
+    padding: 0;
+
+    blockquote {
+      background: linear-gradient(90deg,rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.375) 50%, rgba(0, 0, 0, 0) 100%);
+      border-color: $c_light20;
+      border-style: solid;
+      border-width: 1px 0;
+      padding: 0.75em;
+      text-align: center;
+    }
+
+  }
+
+  // Horizontal Rules
+  hr {
+    margin: 2em auto;
+    width: 60%;
+    border-color: $c_accent;
+    border-image-slice: 1;
+    border-image-source: linear-gradient( 90deg, rgba($c_accent-hex,0) 0%, rgba($c_accent-hex, 1) 50%, rgba($c_accent-hex,0) 100%);
+    border-style: solid;
+    border-width: 1px 0 0;
+  }
+
+  // Tables
+  .wp-block-table {
+    // WP container element
+    margin-bottom: 3em;
+
+    figcaption {
+      min-height: 2.375em;  // attempt to prevent unwanted scrollbars
+    }
+
+    &.is-style-stripes {
+      border-bottom-width: 0; // override
+
+      tbody tr:nth-child(odd) {
+        background-color: $c_grey80;
       }
 
     }
@@ -660,39 +654,39 @@
 
     }
 
-    // pre-formatted
-    pre {
-      border: 1px solid $c_grey50;
-      font-weight: 200;
-      margin-bottom: 1em;
-      padding: 8px;
+  }
+
+  // pre-formatted
+  pre {
+    border: 1px solid $c_grey50;
+    font-weight: 200;
+    margin-bottom: 1em;
+    padding: 8px;
+  }
+
+  .spoiler-text {
+    background-color: $c_basetext;
+
+    &::before {
+      background-color: $c_black;
+      content: '[highlight this text to read spoilers] 👇';
+      display: block;
+      font-size: var(--font-min);
+      margin-bottom: 0.125rem;
     }
 
-    .spoiler-text {
-      background-color: $c_basetext;
-
-      &::before {
-        background-color: $c_black;
-        content: '[highlight this text to read spoilers] 👇';
-        display: block;
-        font-size: var(--font-min);
-        margin-bottom: 0.125rem;
-      }
-
-      a,
-      strong,
-      b,
-      em,
-      i {
-        color: $c_basetext;
-      }
-
-    }
-    span.spoiler-text::before {
-      content: '[highlight this text to read spoilers] 👉 ';
-      display: inline;
+    a,
+    strong,
+    b,
+    em,
+    i {
+      color: $c_basetext;
     }
 
+  }
+  span.spoiler-text::before {
+    content: '[highlight this text to read spoilers] 👉 ';
+    display: inline;
   }
 
 }
