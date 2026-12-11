@@ -8,35 +8,117 @@
 :root {
 
   // theme colors
-  --c_primary:         #{$c_primary};
-  --c_secondary:       #{$c_secondary};
-  --c_accent:          #{$c_accent};
-  --c_accent2:         #{$c_accent2};
-  --c_dark-base:       #{$c_dark-base};
-  --c_light-base:      #{$c_light-base};
+  --c_primary:                #3effe5;
+  //--c_primary-hsb:          172,76,100;
+  --c_primary-oklch:          oklch(90.78% 0.153 180.5);
+  --c_primary-rgb:            62,255,229;
+
+  --c_primary-dark:           #006c5c;
+  //--c_primary-dark-hsb:     171,100,42;
+  --c_primary-dark-oklch:     oklch(46.6% 0.111 180.5);
+  --c_primary-dark-rgb:       0,108,92;
+
+  --c_primary-darker:         #002b23;
+  //--c_primary-darker-hsb:   169,100,17;
+  --c_primary-darker-oklch:   oklch(25% 0.111 180.5);
+  --c_primary-darker-rgb:     0,43,35;
+
+  --c_primary-dim:            #00c6ad;
+  //--c_primary-dim-hsb:      172,100,78;
+  --c_primary-dim-oklch:      oklch(73.24% 0.15 180.5);
+  --c_primary-dim-rgb:        0,198,173;
+
+  --c_primary-light:          #adffef;
+  --c_primary-light-oklch:    oklch(94.4% 0.083 180.5);
+
+  --c_primary-lightest:       #e9fbf7;
+  --c_primary-lightest-oklch: oklch(97.3% 0.019 180.5);
+
+  --c_secondary:                #ff26e5; // magenta
+  --c_secondary-oklch:          oklch(71.2% 0.346 336.4);
+
+  --c_secondary-dark-oklch:     oklch(46.6% 0.111 336.4);
+
+  --c_secondary-dim-oklch:      oklch(73.24% 0.15 336.4);
+
+  --c_secondary-light-oklch:    oklch(94.4% 0.083 336.4);
+
+  --c_secondary-lightest-oklch: oklch(97.3% 0.019 336.4);
+
+  --c_accent:                #ff681e; // orange
+  --c_accent-oklch:          oklch(71.5% 0.234 40.6);
+
+  --c_accent-dark-oklch:     oklch(28.8% 0.089 47);
+
+  --c_accent-dim-oklch:      oklch(51.36% 0.169 43.84);
+
+  --c_accent-light-oklch:    oklch(89.56% 0.091 66.18);
+
+  --c_accent-lightest-oklch: oklch(93.2% 0.057 66.18);
+
+  --c_accent2:         #ccff00; // lime green
+  --c_accent2-oklch:   oklch(0.93 0.2442 122.83);
+  --c_accent2-rgb:     204,255,0;
+
+  --c_dark-base:       #2e3c41;
+  --c_dark-base-oklch: oklch(34.58% 0.0203 221.65);
+  --c_dark-base-rgb:   46,60,65;
 
   // theme shades
-  --c_dark-base:       #2e3c41;
-  --c_grey20:          #090c0d;
-  --c_grey20-rgb:      9,12,13;
-  --c_grey30:          #0e1214;
-  --c_grey40:          #12181a;
-  --c_grey50:          #171e21;
-  --c_grey50-rgb:      23,30,33;
-  --c_grey60:          #1c2427;
-  --c_grey70:          #202a2e;
-  --c_grey80:          #253034;
-  --c_grey80-rgb:      37,48,52;
+  --c_black:           #050708;
+  //--c_black-hsb:     200,37,3;
+  --c_black-rgb:       5,7,8;
+  --c_shade05:         #090c0d;
+  --c_shade05-rgb:     9,12,13;
+  --c_shade08:         #0e1214;
+  --c_shade08-rgb:     14,18,20;
+  --c_shade10:         #12181a;
+  --c_shade10-rgb:     18,24,26;
+  --c_shade13:         #171e21;
+  --c_shade13-rgb:     23,30,33;
+  --c_shade15:         #1c2427;
+  --c_shade15-rgb:     28,36,39;
+  --c_shade18:         #202a2e;
+  --c_shade18-rgb:     32,42,46;
+  --c_shade20:         #253034;
+  --c_shade20-rgb:     37,48,52;
+  --c_shade33:         #435054;
+  //--c_shade33-hsb:   194,20,33;
+  --c_shade33-rgb:     67,80,84;
+  --c_shade41:         #586367;
+  //--c_shade41-hsb:   196,15,40;
+  --c_shade41-rgb:     88,99,103;
+  --c_shade50:         #6f8082;
+  //--c_shade50-hsb:   187,15,51;
+  --c_shade50-rgb:     111,128,130;
+  --c_shade58:         #818f91;
+  //--c_shade58-hsb:   190,11,57;
+  --c_shade58-rgb:     129,143,145;
+  --c_shade63:         #979ea0;
+  //--c_shade63-hsb:   193,6,63;
+  --c_shade63-rgb:     151,158,160;
+  --c_shade71:         #abb1b3;
+  //--c_shade71-hsb:   195,4,70;
+  --c_shade71-rgb:     171,177,179;
+  --c_shade75:         #a6bfbf;
+  //--c_shade75-hsb:   181,13,75;
+  --c_shade75-rgb:     166,191,191;
+  --c_shade86:         #d5d8d9;
+  //--c_shade86-hsb:   195,2,85;
+  --c_shade86-rgb:     213,216,217;
+  --c_white:           #e0fffc;
+  //--c_white-hsb:     174,12,100;
+  --c_white-rgb:       224,255,252;
 
   // theme color uses
-  --c_basetext:        #{$c_basetext};
-  --c_link:            #{$c_link};
-  --c_link-dark:       #{$c_link-dark};
-  --c_hover:           #{$c_hover};
-  --c_hover-dark:      #{$c_hover-dark};
-  --c_active:          #{$c_active};
-  --c_active-dark:     #{$c_active-dark};
-  --c_visited:         #{$c_visited};
+  --c_basetext:        var(--c_white);
+  --c_link:            var(--c_primary-oklch);
+  --c_link-dark:       var(--c_primary-dim-oklch);
+  --c_hover:           var(--c_accent-oklch);
+  --c_hover-dark:      var(--c_accent-dim-oklch);
+  --c_active:          var(--c_secondary-oklch);
+  --c_active-dark:     var(--c_secondary-dim-oklch);
+  --c_visited:         var(--c_primary-dim);
 
   // typography
   --font-min:          12px;
@@ -249,11 +331,11 @@ body {
 
   &-primary,
   &-secondary {
-    background-color: $c_dark-base;  // fallback
+    background-color: var(--c_dark-base);  // fallback
   }
 
   &-primary {
-    background: radial-gradient(ellipse at right top, $c_dark-base 0%, var(--c_grey80) 100%);
+    background: radial-gradient(ellipse at right top, var(--c_dark-base) 0%, var(--c_shade20) 100%);
   }
 
   &-primary .inner-wrapper {
@@ -261,7 +343,7 @@ body {
   }
 
   &-secondary {
-    background: linear-gradient(180deg, rgba(var(--c_grey50-rgb),1), rgba(var(--c_grey50-rgb),0.75));
+    background: linear-gradient(180deg, rgba(var(--c_shade13-rgb),1), rgba(var(--c_shade13-rgb),0.75));
     display: none; // show with JS
 
     .inner-wrapper {
@@ -362,25 +444,25 @@ body {
   }
 
   > nav {
-    background-color: var(--c_grey80);
+    background-color: var(--c_shade20);
     padding: 4px 0;
     z-index: $z_nav;
 
     a {
-      border-color: $c_primary-dark;
-      border-left-color: $c_primary;
+      border-color: var(--c_primary-dark-oklch);
+      border-left-color: var(--c_primary-oklch);
       border-style: solid;
       border-width: 0 0 0 4px;
       padding: 8px 16px;
 
       &:not(:hover):not(:active):not(:focus) {
-        color: $c_white;
+        color: var(--c_white);
       }
 
       &:hover,
       &:focus {
-        border-left-color: $c_hover;
-        color: $c_hover;
+        border-left-color: var(--c_hover);
+        color: var(--c_hover);
       }
 
     }
@@ -419,7 +501,7 @@ body {
   &:hover {
     background-color: var(--c_hover);
     border-color: var(--c_hover-dark);
-    color: $c_truewhite;
+    color: #fff;
   }
 
 }
@@ -540,9 +622,9 @@ body {
   &[aria-expanded="true"] {
 
     > button:not(:hover):not(:active):not(:focus) {
-      background-color: $c_active;
-      border-color: $c_active-dark;
-      color: $c_truewhite;
+      background-color: var(--c_active);
+      border-color: var(--c_active-dark);
+      color: #fff;
     }
 
     > nav {
@@ -629,7 +711,7 @@ body {
 
     .sidebar-inner {
       background-color: rgba(0,0,0,0.25);
-      border-color: $c_primary-dark;
+      border-color: var(--c_primary-dark-oklch);
       border-style: solid;
       border-width: 1px;
       border-radius: 0.5em;
@@ -664,9 +746,9 @@ body {
 
     hr,
     section:not(:first-child) {
-      border-color: $c_accent;
+      border-color: var(--c_accent-oklch);
       border-image-slice: 1;
-      border-image-source: linear-gradient( 90deg, rgba($c_light10,0) 0%, rgba($c_light10, 1) 50%, rgba($c_light10,0) 100%);
+      border-image-source: linear-gradient( 90deg, rgba(var(--c_shade33-rgb),0) 0%, rgba(var(--c_shade33-rgb), 1) 50%, rgba(var(--c_shade33-rgb),0) 100%);
       border-style: solid;
       border-width: 1px 0 0;
       padding-top: 1rem;
@@ -798,7 +880,7 @@ body.shadow-on #shadow {
 
     span {
       font-size: var(--font-min);
-      color: $c_light50;
+      color: var(--c_shade63);
       display: block;
       font-family: monospace;
       margin-bottom: 0.125em;

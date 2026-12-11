@@ -1,76 +1,14 @@
 // Mixins and Variables
 
-
-// Theme Base Colors
-$c_primary:             oklch(90.78% 0.153 180.5); // cyan
-  $c_primary-hex:       #3effe5;
-$c_secondary:           oklch(71.2% 0.346 336.4); // magenta
-  $c_secondary-hex:     #ff26e5;
-$c_accent:              oklch(71.5% 0.234 40.6); // orange
-  $c_accent-hex:        #ff681e;
-$c_dark-base:           #2e3c41; // murky teal
-  $c_dark-base-oklch:   oklch(34.58% 0.0203 221.65);
-  $c_dark-base-hex:     #2e3c41;
-  $c_dark-base-rgb:     rgb(46, 60, 65);
-$c_light-base:          #d6f3f0; // pale teal
-
-// Variations
-$c_primary-darker:      oklch(25% 0.111 180.5);
-$c_primary-dark:        oklch(46.6% 0.111 180.5);
-  $c_primary-dark-hex:  #006c5c;
-  $c_primary-dark-rgb:  rgb(0, 108, 92);
-$c_primary-dim:         oklch(73.24% 0.15 180.5);
-  $c_primary-dim-hex:   #00c6ad;
-  $c_primary-dim-rgb:   rgb(0, 198, 173);
-$c_primary-light:       oklch(94.4% 0.083 180.5);
-$c_primary-lightest:    oklch(97.3% 0.019 180.5);
-
-$c_secondary-dark:      oklch(46.6% 0.111 336.4);
-$c_secondary-dim:       oklch(73.24% 0.15 336.4);
-$c_secondary-light:     oklch(94.4% 0.083 336.4);
-$c_secondary-lightest:  oklch(97.3% 0.019 336.4);
-
-$c_accent-dark:         oklch(28.8% 0.089 47);
-$c_accent-dim:          oklch(51.36% 0.169 43.84);
-$c_accent-light:        oklch(89.56% 0.091 66.18);
-$c_accent-lightest:     oklch(93.2% 0.057 66.18);
-
-$c_accent2:             oklch(0.93 0.2442 122.83); // "gross" lime green
-  $c_accent2-hex:       #ccff00;
-  $c_accent2-rgb:       rgb(204,255,0);
-
-// Shade Colors
-$c_trueblack: mix(black, $c_dark-base, 99%);
-$c_black:     mix(black, $c_dark-base, 90%);
-$c_grey20:    mix(black, $c_dark-base, 80%);
-$c_grey30:    mix(black, $c_dark-base, 70%); // #0e1214
-$c_grey40:    mix(black, $c_dark-base, 60%); // #12181a
-$c_grey50:    mix(black, $c_dark-base, 50%); // #171e21
-$c_grey60:    mix(black, $c_dark-base, 40%);
-$c_grey70:    mix(black, $c_dark-base, 30%); // #202a2e
-$c_grey80:    mix(black, $c_dark-base, 20%); // #253034 - rgb(37, 48, 52)
-$c_grey90:    mix(black, $c_dark-base, 10%);
-$c_light10:   mix(white, $c_dark-base, 10%); // #435054
-$c_light20:   mix(white, $c_dark-base, 20%); // #586367
-$c_light30:   mix(white, $c_dark-base, 30%); // #6d777a
-$c_light40:   mix(white, $c_dark-base, 40%);
-$c_light50:   mix(white, $c_dark-base, 50%); // #979ea0
-$c_light60:   mix(white, $c_dark-base, 60%); // #abb1b3
-$c_light70:   mix(white, $c_dark-base, 70%);
-$c_light80:   mix(white, $c_dark-base, 80%); // #d5d8d9
-$c_white:     mix(white, $c_dark-base, 90%);
-$c_truewhite: mix(white, $c_dark-base, 99%);
-
-
 // Functional Color Designations
-$c_basetext:     $c_white;
-$c_link:         $c_primary;
-$c_link-dark:    $c_primary-dim;
-$c_hover:        $c_accent;
-$c_hover-dark:   $c_accent-dim;
-$c_active:       $c_secondary;
-$c_active-dark:  $c_secondary-dim;
-$c_visited:      $c_primary-dim;
+$c_basetext:     var(--c_white);
+$c_link:         var(--c_primary-oklch);
+$c_link-dark:    var(--c_primary-dim);
+$c_hover:        var(--c_accent-oklch);
+$c_hover-dark:   var(--c_accent-dim-oklch);
+$c_active:       var(--c_secondary-oklch);
+$c_active-dark:  var(--c_secondary-dim-oklch);
+$c_visited:      var(--c_primary-dim);
 
 
 // Sizing and Spacing
@@ -164,12 +102,12 @@ $z_header: 5;
 
 // Buttons
 @mixin button($size:null) {
-  background-color: $c_link;
-  border-color: $c_link-dark;
+  background-color: var(--c_link);
+  border-color: var(--c_link-dark);
   border-radius: $border-radius;
   border-style: solid;
   border-width: 2px;
-  color: $c_trueblack;
+  color: #000;
   cursor: pointer;
   display: inline-block;
   font-weight: 600;
@@ -179,25 +117,25 @@ $z_header: 5;
   vertical-align: middle;
 
   &:visited:not(:hover):not(:active):not(:focus) {
-    color: $c_trueblack;
+    color: #000;
   }
 
   &:hover,
   &:focus {
-    background-color: $c_hover;
-    border-color: $c_hover-dark;
-    color: $c_truewhite;
+    background-color: var(--c_hover);
+    border-color: var(--c_hover-dark);
+    color: #fff;
   }
 
   &:focus {
-    outline: 2px dashed $c_primary;
+    outline: 2px dashed var(--c_primary-oklch);
     outline-offset: 4px;
   }
 
   &:active {
-    background-color: $c_active;
-    border-color: $c_accent-dim;
-    color: $c_truewhite;
+    background-color: var(--c_active);
+    border-color: var(--c_accent-dim-oklch);
+    color: #fff;
   }
 
   @if $size == 'big' {
