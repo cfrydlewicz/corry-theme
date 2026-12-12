@@ -214,9 +214,25 @@ input[type="checkbox"] {
       color: var(--c_accent-lightest-oklch);
     }
 
+    a {
+      // better contrast for links
+      color: var(--c_primary-lightest-oklch);
+
+      &:visited:not(:hover):not(:active):not(:focus) {
+        color: var(--c_primary-lightest-oklch);
+      }
+
+      &:hover,
+      &:active {
+        color: var(--c_accent-lightest-oklch);
+      }
+
+    }
+
   }
 
   &.aside {
+    border-style: dashed;
     font-size: var(--font-small);
     text-align: right;
 
@@ -267,7 +283,7 @@ input[type="checkbox"] {
     color: var(--c_primary-light-oklch);
 
     &:visited {
-      color: var(--c_primary-oklch);
+      color: var(--c_primary-lightest-oklch);
     }
 
     &:hover,
