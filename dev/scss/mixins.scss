@@ -1,7 +1,6 @@
 // Mixins and Variables
 
 // Sizing and Spacing
-$border-radius:             12px;
 $footer_height:             34px; // primary footer (lg breakpoint is only predictable height)
 $header_height:             40px; // primary fixed header
 $header_height--secondary:  30px; // secondary fixed header
@@ -64,7 +63,7 @@ $z_header: 5;
 @mixin button($size:null) {
   background-color: var(--c_link);
   border-color: var(--c_link-dark);
-  border-radius: $border-radius;
+  border-radius: var(--border-radius);
   border-style: solid;
   border-width: 2px;
   color: #000;

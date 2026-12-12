@@ -652,7 +652,7 @@ a.comment-edit-link {
           border-color: var(--c_white);
           border-style: solid;
           border-width: 2px;
-          border-radius: $border-radius/2;
+          border-radius: calc( var(--border-radius)/2 );
           content: '';
           height: 24px;
           position: absolute;
