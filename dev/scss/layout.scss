@@ -2,11 +2,6 @@
 
 // Specific Zones
 .footer-container {
-  --bottom-footer-height: 52px;
-
-  @media #{$mq_md} {
-    --bottom-footer-height: 32px;
-  }
 
   .site-footer_header {
     font-size: 1.25em;
@@ -38,7 +33,7 @@
 }
 
 .pre-footer {
-  padding-bottom: calc( var(--bottom-footer-height) + 1rem );
+  padding-bottom: calc( var(--site-footer-height) + 1rem );
 
   .campaign-container,
   .paid-for {
@@ -132,10 +127,6 @@
     position: absolute;
   }
 
-  @media #{$mq_md} {
-    font-size: 0.75rem;
-  }
-
   .inner-wrapper {
     align-items: stretch;
     display: flex;
@@ -174,6 +165,14 @@
   .copyright-footer .site-footer-text,
   .back-to-top a {
     white-space: nowrap;
+  }
+
+  .back-to-top {
+
+    @media #{$mq_md} {
+      justify-content: center;
+    }
+
   }
 
   .follow-container {

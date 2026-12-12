@@ -151,7 +151,12 @@
   --max-header-height: 72px; // total fixed header height + borders
   --min-header-height: 40px; // primary fixed header
   --nav-width:         320px;
+  --site-footer-height: 52px;
   --thumbnail-width:   1024px;
+
+  @media #{$mq_md} {
+    --site-footer-height: 32px;
+  }
 
   @media #{$mq_lg} {
     --gutter:            24px;
