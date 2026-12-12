@@ -11,7 +11,6 @@ $gutter_lg:                 24px;
 $nav_width:                 320px;
 $thumbnail_width:           1024px;
 
-
 // Breakpoints
 $bp_min:   360px; // Samsung S6+, Samsung Note, iPhone 12 Mini
 $bp_sm:    375px; // iPhone 6+
@@ -25,7 +24,6 @@ $bp_lg:    1024px; // Landscape Tablets, Laptops
 $bp_xl:    1024px + $gutter_lg*2; // Laptops, Desktops
 $bp_max:   1336px; // site width cap
 $bp_cols:  $bp_lg; // when sidebar appears
-
 
 // Media Query Shortcuts
 $mq_submin  : "only screen and (max-width: #{$bp_min - 1})";
@@ -44,7 +42,6 @@ $mq_max     : "only screen and (min-width: #{$bp_max})";
 $mq_touch   : "only screen and (pointer: coarse)";
 $mq_mouse   : "only screen and (pointer: fine)";
 
-
 // z-indexes
 $z_base:   0;
 $z_cta:    1;
@@ -52,31 +49,6 @@ $z_shadow: 2;
 $z_modal:  3;
 $z_nav:    4;
 $z_header: 5;
-
-
-// Font Sizes - use important tags to override without overly complex selectors
-@mixin f_smallest {
-  font-size: 12px !important;
-}
-@mixin f_smaller {
-  font-size: 0.75rem !important;
-}
-@mixin f_small {
-  font-size: 0.875rem !important;
-}
-@mixin f_medium {
-  font-size: 1.125rem !important;
-}
-@mixin f_large {
-  font-size: 1.125rem !important;
-}
-@mixin f_larger {
-  font-size: 1.25rem !important;
-}
-@mixin f_largest {
-  font-size: 1.5rem !important;
-}
-
 
 // Accessibility
 @mixin visually-hidden {
@@ -87,7 +59,6 @@ $z_header: 5;
   top: auto;
   width: 1px;
 }
-
 
 // Buttons
 @mixin button($size:null) {
