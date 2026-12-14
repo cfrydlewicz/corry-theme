@@ -26,6 +26,7 @@
 // Display Some Classes Differently Internally
 .u_visually-hidden,
 .u_hidden {
+  display: block !important;
   opacity: 0.6;
   outline: 1px dashed var(--c_shade15);
 }
