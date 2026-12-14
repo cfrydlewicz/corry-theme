@@ -585,17 +585,6 @@
 
   }
 
-  // Horizontal Rules
-  hr {
-    margin: 2em auto;
-    width: 60%;
-    border-color: var(--c_accent-oklch);
-    border-image-slice: 1;
-    border-image-source: linear-gradient( 90deg, rgba(var(--c_accent-rgb),0) 0%, rgba(var(--c_accent-rgb), 1) 50%, rgba(var(--c_accent-rgb),0) 100%);
-    border-style: solid;
-    border-width: 1px 0 0;
-  }
-
   // Tables
   .wp-block-table {
     // WP container element

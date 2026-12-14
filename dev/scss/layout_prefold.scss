@@ -34,6 +34,13 @@ body {
   background-size: 61.71px 288px, 288px 61.71px;
 }
 
+// Typography (specific to front-end)
+p,
+li,
+figcaption,
+cite {
+  max-width: 65ch; // accessibility recommendation is 80 max
+}
 figcaption,
 cite {
 
