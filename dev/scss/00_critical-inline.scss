@@ -608,13 +608,13 @@ body {
     max-width: 90vw;
     opacity: 0;
     position: absolute;
-    right: -1*$nav_width;
+    right: calc( var(--nav-width) * -1 );
     top: var(--max-header-height);
     transition-duration: 0.25s;
     transition-property: opacity, right, visibility;
     transition-timing-function: ease-in;
     visibility: hidden;
-    width: $nav_width;
+    width: var(--nav-width);
   }
 
   &[aria-expanded="true"] {
