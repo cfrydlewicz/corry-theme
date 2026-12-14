@@ -197,7 +197,7 @@
   margin-top: 2rem;
 
   @media #{$mq_lg} {
-    max-width: $thumbnail_width;
+    max-width: var(--thumbnail-width);
   }
 
   a {
