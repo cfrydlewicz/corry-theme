@@ -30,11 +30,11 @@ Concatenate the files in the following order.
 @import "article_animosity.scss";
 //@import "article_recipe.scss";
 
-// Templates
-@import "campaign.scss";
-
 // Wordpress Tweaks
 @import "wordpress.scss";
+
+// Templates
+@import "campaign.scss";
 
 // Print
 @import "print.scss";
