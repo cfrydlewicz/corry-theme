@@ -1,7 +1,6 @@
 // Mixins and Variables
 
 // Sizing and Spacing
-$footer_height:             34px; // primary footer (lg breakpoint is only predictable height)
 $header_height:             40px; // primary fixed header
 $header_height--secondary:  30px; // secondary fixed header
 $header_height--max:        $header_height + 2px + $header_height--secondary; // +2 for borders

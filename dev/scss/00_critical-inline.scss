@@ -825,7 +825,7 @@ body {
 
       .sidebar-inner {
         flex-wrap: nowrap;
-        max-height: calc(100vh - #{$header_height--max} - #{$footer_height});
+        max-height: calc( 100vh - var(--max-header-height) - var(--site-footer-height) );
         overflow-y: auto;
         position: sticky;
         top: 90px;
