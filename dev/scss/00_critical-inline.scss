@@ -306,7 +306,7 @@ body {
   position: relative;
 
   body.wp-singular & > footer {
-    min-height: calc(100vh - #{$header_height}); // ensure footer is fat (for secondary header scripts)
+    min-height: calc(100vh - var(--max-header-height) ); // ensure footer is fat (for secondary header scripts)
   }
 
 }
@@ -337,7 +337,7 @@ body {
   }
 
   &-primary .inner-wrapper {
-    height: $header_height;
+    height: var(--min-header-height);
   }
 
   &-secondary {
@@ -347,7 +347,7 @@ body {
     .inner-wrapper {
       font-size: var(--font-smaller);
       display: flex;
-      height: $header_height--secondary;
+      height: calc( var(--max-header-height) - var(--min-header-height) );
       justify-content: space-between;
     }
 
@@ -487,7 +487,7 @@ body {
   border-radius: 0;
   border-width: 2px;
   color: var(--c_link);
-  height: $header_height;
+  height: var(--max-header-height);
   padding: 0 12px;
 
   &:not(:hover):not(:active):not(:focus) {
@@ -510,7 +510,7 @@ body {
   ul {
     align-items: center;
     display: flex;
-    height: $header_height;
+    height: var(--max-header-height);
   }
 
   li {
@@ -609,7 +609,7 @@ body {
     opacity: 0;
     position: absolute;
     right: -1*$nav_width;
-    top: $header_height;
+    top: var(--max-header-height);
     transition-duration: 0.25s;
     transition-property: opacity, right, visibility;
     transition-timing-function: ease-in;

@@ -343,7 +343,7 @@ body.page-template-page_campaign-template {
       }
 
       button {
-        height: $header_height - 6px;
+        height: calc( var(--min-header-height) - 6px );
         text-transform: uppercase;
         white-space: nowrap;
 
