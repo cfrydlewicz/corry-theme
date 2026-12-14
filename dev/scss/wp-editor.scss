@@ -61,12 +61,20 @@ h4 strong {
   outline-offset: 0.25em;
 }
 
+a {
+  color: var(--c_primary-dark-oklch);
+}
+
+strong em,
+em strong {
+  color: var(--c_accent2-dim);
+}
+
 .wp-block {
 
   // custom classes
   &.alert {
-    border: 1px solid var(--c_primary-dim-oklch);
-    padding: 4px 8px;
+    color: var(--c_basetext);
   }
 
 }

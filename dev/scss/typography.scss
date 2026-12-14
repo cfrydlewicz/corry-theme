@@ -216,7 +216,8 @@ cite {
 }
 
 // Horizontal Rules
-hr {
+hr,
+hr.wp-block-separator {
   margin: 2em auto;
   width: 60%;
   border-color: var(--c_accent-oklch);
