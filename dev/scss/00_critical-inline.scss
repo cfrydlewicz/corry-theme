@@ -701,6 +701,7 @@ body {
 
   > aside {
     display: none;
+    font-size: var(--font-smaller);
     width: 25%;
 
     @media #{$mq_cols} {

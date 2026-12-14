@@ -41,21 +41,21 @@
             <?php if ( has_tag('old-post') ) : ?>
               <div class="disclaimer_old-posts alert warning">
                 <div>
-                  <p class="f_small"><strong>This post contains outdated information.</strong> I only remove <em>harmful</em> content and try to keep old posts visible, even if they're <em>embarrassing</em>. Thanks for considering this as you read.<br>
+                  <p><strong>This post contains outdated information.</strong> I only remove <em>harmful</em> content and try to keep old posts visible, even if they're <em>embarrassing</em>. Thanks for considering this as you read.<br>
                     (<a href="#a_respond" class="i_chat">comment</a> or <a href="mailto:cfrydlewicz@gmail.com" class="i_mail">contact me</a> to request an update about its subject matter)</p>
                 </div>
               </div>
             <?php elseif ( has_tag('unfinished') ) : ?>
               <div class="disclaimer_unfinished alert warning">
                 <div>
-                  <p class="f_small"><strong>This post is unfinished.</strong> I published it anyway because I believe it still has <em>some</em> value. On the bright side, it'll probably be short! 😇<br>
+                  <p><strong>This post is unfinished.</strong> I published it anyway because I believe it still has <em>some</em> value. On the bright side, it'll probably be short! 😇<br>
                     (<a href="#a_respond" class="i_chat">comment</a> or <a href="mailto:cfrydlewicz@gmail.com" class="i_mail">contact me</a> to request an update about its subject matter)</p>
                 </div>
               </div>
             <?php elseif ( has_tag('social-groups') ) : ?>
               <div class="alert info">
                 <div>
-                  <p class="f_small"><strong>Social Group Update</strong><br>
+                  <p><strong>Social Group Update</strong><br>
                     This is a casual update for friends in one of <a href="https://docs.google.com/spreadsheets/d/1J-UrZlLQ_k2HyFtOqvnBH0s38iCn1ganTReYEhj-QjI/edit?usp=sharing" target="_blank">my activity groups</a>. If you're interested in joining any of them, <a href="mailto:cfrydlewicz@gmail.com" class="i_mail">let me know</a>!</p>
                 </div>
               </div>
@@ -72,12 +72,12 @@
       <div class="sidebar-inner">
 
         <section class="post-meta">
-          <p class="f_small">
+          <p>
             <span class="word-count u_nowrap"><?php word_count(); ?> words</span><br>
             <span class="post-date u_nowrap"><?php the_date(); ?></span>
           </p>
-          <p class="post-categories f_small">Categories: <?php the_category(', '); ?></p>
-          <p class="tags f_small"><?php the_tags(); ?></p>
+          <p class="post-categories">Categories: <?php the_category(', '); ?></p>
+          <p class="tags"><?php the_tags(); ?></p>
         </section>
 
         <?php if ( !empty($thisPostShortDescUrl) ) : ?>
@@ -89,7 +89,7 @@
               <li><a class="i_facebook" href="https://www.facebook.com/sharer/sharer.php?u=<?php echo $thisPostShortDescUrl; ?>" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-widget','https://facebook.com']);">Facebook</a></li>
               <li><a class="i_twitter" href="https://twitter.com/intent/tweet?url=<?php echo $thisPostShortDescUrl; ?>" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-widget','https://x.com']);">Twitter</a></li>
               <li><a class="i_linkedin" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=<?php echo $thisPostShortDescUrl; ?>" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-widget','https://linkedin.com']);">LinkedIn</a></li>
-              <li class="f_small"><span class="u_visually-hidden">URL: </span><a href="<?php echo $thisPostShortDescUrl; ?>"><?php echo $thisPostShortPrettyUrl; ?></a></li>
+              <li class="short-url"><span class="u_visually-hidden">URL: </span><a href="<?php echo $thisPostShortDescUrl; ?>"><?php echo $thisPostShortPrettyUrl; ?></a></li>
             </ul>
           </section>
         <?php endif; ?>
@@ -140,11 +140,11 @@
               <span class="label">Share This Page:</span>
               <a class="i_mail" href="mailto:%20?subject=<?php echo $thisPostTitle; ?>&body=<?php echo $thisPostShortDescUrl; ?>" target="_blank" title="Share via Email"><span class="u_visually-hidden">Share via Email</span></a>
               <a class="i_bluesky" href="https://bsky.app/intent/compose?text=<?php echo $thisPostShortDescUrl; ?>" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-widget','https://bsky.app']);" title="Share on Bluesky"><span class="u_visually-hidden">Share on Bluesky</span></a><br>
-              <a class="f_small" href="<?php echo $thisPostShortDescUrl; ?>"><?php echo $thisPostShortPrettyUrl; ?></a>
+              <a class="short-url" href="<?php echo $thisPostShortDescUrl; ?>"><?php echo $thisPostShortPrettyUrl; ?></a>
             </div>
           <?php endif; ?>
         </div>
-        <div class="post-stats f_small">
+        <div class="post-stats">
           <p class="post-categories">Categories: <?php the_category(', '); ?></p>
           <p class="post-tags"><?php the_tags(); ?></p>
         </div>
