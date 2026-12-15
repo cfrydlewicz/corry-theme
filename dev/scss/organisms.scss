@@ -279,6 +279,10 @@ input[type="checkbox"] {
     top: calc( var(--alert-padding)/2 );
   }
 
+  .editor-styles-wrapper & {
+    max-width: Min(100%, 840px);
+  }
+
   // Right-aligned Alerts
   &.aside,
   &.disclaimer {
@@ -286,6 +290,10 @@ input[type="checkbox"] {
     margin-right: 0;
     max-width: 90%;
     width: fit-content;
+
+    .editor-styles-wrapper & {
+      max-width: Min(90%, 756px);
+    }
 
     &::before {
       color: var(--c_primary-dim-oklch);
