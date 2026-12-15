@@ -185,6 +185,7 @@ a.i_bluesky--after:active::after {
     }
 
     // Internal New Tab Links
+    &[href^="/"]::after,
     &[href*="corry.us"]::after,
     &[href*="corryfrydlewicz.com"]::after {
       content: "\f898";
