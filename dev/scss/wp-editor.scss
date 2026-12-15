@@ -48,6 +48,7 @@ img:not([alt]),
 img[alt=""],
 .aside:not(.alert), // deprecated without alert class
 .disclaimer:not(.alert), // deprecated without alert class
+a[href*="amazon.com"], // fuck Amazon
 a[href^="http://corry.us"], // internal links should be https://corry.us/
 a[href^="http://corryfrydlewicz.com"], // internal links should be https://corry.us/
 a[href^="https://corryfrydlewicz.com"], // internal links should be https://corry.us/
