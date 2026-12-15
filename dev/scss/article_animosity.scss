@@ -86,7 +86,7 @@
 
     background-color: var(--tech-bg);
     border-width: 0;
-    box-shadow: $tech-border, $tech-size 3*$tech-size var(--tech-shadow), 3*$tech-size $tech-size var(--tech-shadow), 2*$tech-size 2*$tech-size var(--tech-shadow); 
+    box-shadow: $tech-border, $tech-size 3*$tech-size var(--tech-shadow), 3*$tech-size $tech-size var(--tech-shadow), 2*$tech-size 2*$tech-size var(--tech-shadow);
     color: var(--tech-fg);
     display: flex;
     font-family: 'Press Start 2P', monospace;
@@ -132,19 +132,19 @@
     }
 
     &::after {
-      box-shadow: 
-        0 -1*$tech-size var(--tech-fg), 
-        0 -2*$tech-size var(--tech-fg), 
-        0 -3*$tech-size var(--tech-fg), 
-        0 -4*$tech-size var(--tech-fg), 
-        -1*$tech-size -3*$tech-size var(--tech-fg), 
-        -2*$tech-size -2*$tech-size var(--tech-fg), 
-        -3*$tech-size -1*$tech-size var(--tech-fg), 
-        -1*$tech-size -1*$tech-size var(--tech-bg), 
-        -2*$tech-size -1*$tech-size var(--tech-bg), 
-        -1*$tech-size -2*$tech-size var(--tech-bg), 
-        -1*$tech-size 0 var(--tech-bg), 
-        -2*$tech-size 0 var(--tech-bg), 
+      box-shadow:
+        0 -1*$tech-size var(--tech-fg),
+        0 -2*$tech-size var(--tech-fg),
+        0 -3*$tech-size var(--tech-fg),
+        0 -4*$tech-size var(--tech-fg),
+        -1*$tech-size -3*$tech-size var(--tech-fg),
+        -2*$tech-size -2*$tech-size var(--tech-fg),
+        -3*$tech-size -1*$tech-size var(--tech-fg),
+        -1*$tech-size -1*$tech-size var(--tech-bg),
+        -2*$tech-size -1*$tech-size var(--tech-bg),
+        -1*$tech-size -2*$tech-size var(--tech-bg),
+        -1*$tech-size 0 var(--tech-bg),
+        -2*$tech-size 0 var(--tech-bg),
         -3*$tech-size 0 var(--tech-bg);
       height: $tech-size;
       left: 8*$tech-size;
@@ -175,17 +175,17 @@
 
     &.has-text-align-left::after {
       background: var(--tech-bg);
-      box-shadow: 
+      box-shadow:
         -1*$tech-size -1*$tech-size var(--tech-bg),
         -1*$tech-size 0 var(--tech-bg),
         -2*$tech-size 0 var(--tech-bg),
         0 -2*$tech-size var(--tech-bg),
-        -1*$tech-size 1*$tech-size var(--tech-fg), 
-        -2*$tech-size 1*$tech-size var(--tech-fg), 
-        -3*$tech-size 1*$tech-size var(--tech-fg), 
+        -1*$tech-size 1*$tech-size var(--tech-fg),
+        -2*$tech-size 1*$tech-size var(--tech-fg),
+        -3*$tech-size 1*$tech-size var(--tech-fg),
         -4*$tech-size 1*$tech-size var(--tech-fg),
-        -3*$tech-size 0 var(--tech-fg), 
-        -2*$tech-size -1*$tech-size var(--tech-fg), 
+        -3*$tech-size 0 var(--tech-fg),
+        -2*$tech-size -1*$tech-size var(--tech-fg),
         -1*$tech-size -2*$tech-size var(--tech-fg),
         0 -1*$tech-size var(--tech-bg);
       height: $tech-size;
