@@ -171,17 +171,28 @@ a.i_bluesky--after:active::after {
 // Icons in Article Content
 .article-content .entry-content {
 
-  // Exit Links
-  a[target="_blank"]:not([href*="corry.us"])::after,
-  a[target="_blank"]:not([href*="corryfrydlewicz.com"])::after {
-    // External links without a specific icon
-    @include icomoon;
-    content: "\ed7b";
-    font-size: 0.5em;
-    margin: 0.5em 0 0 0.375em;
-    vertical-align: text-top;
-    @media #{$mq_md} {
-      font-size: 0.375em;
+  // New Tab Links
+  a[target="_blank"] {
+
+    &::after {
+      @include icomoon;
+      font-size: 0.5em;
+      margin: 0.5em 0 0 0.375em;
+      vertical-align: text-top;
+      @media #{$mq_md} {
+        font-size: 0.375em;
+      }
+    }
+
+    // Internal New Tab Links
+    &[href*="corry.us"]::after,
+    &[href*="corryfrydlewicz.com"]::after {
+      content: "\f898";
+    }
+
+    // External links without a specific icon (Exit icon)
+    &:not([href*="corry.us"]):not([href*="corryfrydlewicz.com"])::after {
+      content: "\ed7b";
     }
 
     // Email links
