@@ -13,29 +13,6 @@
   display: none !important;
 }
 
-// font sizes
-.f_smallest {
-  font-size: var(--font-min) !important;
-}
-.f_smaller {
-  font-size: var(--font-smaller) !important;
-}
-.f_small {
-  font-size: var(--font-small) !important;
-}
-.f_medium {
-  font-size: var(--font-medium) !important;
-}
-.f_large {
-  font-size: var(--font-large) !important;
-}
-.f_larger {
-  font-size: var(--font-larger) !important;
-}
-.f_largest {
-  font-size: var(--font-largest) !important;
-}
-
 // spacing
 .sp_0 {
   margin: 0 !important;
@@ -70,43 +47,13 @@
   padding-top: var(--gutter);
 }
 
-.u_nowrap {
-  white-space: nowrap;
-}
-.u_uppercase {
-  text-transform: uppercase;
-}
-
-// Font-face declarations
-@font-face {
-  font-display: swap;
-  font-family: 'icomoon';
-  font-style: normal;
-  font-weight: normal;
-  src: url('/wp-content/themes/corry/assets/fonts/icomoon/icomoon.ttf') format('truetype'),
-       url('/wp-content/themes/corry/assets/fonts/icomoon/icomoon.woff') format('woff'),
-       url('/wp-content/themes/corry/assets/fonts/icomoon/icomoon.svg') format('svg');
-}
-
-
 // Skeleton
 html {
-  font-size: 16px;  // establishes rem basis
   scroll-padding-top: calc( var(--admin-bar-height) + var(--max-header-height) + 20vh ); // so anchor links don't overlap fixed header (header height + padding)
-
-  @media #{$mq_lg} {
-    font-size: 18px;
-  }
-
 }
 
 body {
-  font-family: 'Montserrat', helvetica, sans-serif; // critical
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
   position: relative;
-  text-wrap: balance;  // prevent orphaned text (browser support fallback)
-  text-wrap: pretty; // prevent orphaned text
 }
 
 .inner-wrapper {
