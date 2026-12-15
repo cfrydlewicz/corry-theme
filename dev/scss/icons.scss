@@ -191,13 +191,15 @@ a.i_bluesky--after:active::after {
     }
 
     // URL Detection
-    &[href*="amazon.com"] {
+    &[href*="amazon.com"],
+    &[href*="powells.com"] {
       @extend .i_shopping--after;
     }
     &[href*="disneyplus.com"],
     &[href*="hbogo.com"],
     &[href*="hbomax.com"],
     &[href*="max.com"],
+    &[href*="nebula.tv"],
     &[href*="hbonow.com"],
     &[href*="hulu.com"],
     &[href*="netflix.com"] {
@@ -237,7 +239,8 @@ a.i_bluesky--after:active::after {
     &[href*="twitch.tv"] {
       @extend .i_twitch--after;
     }
-    &[href*="twitter.com"] {
+    &[href*="twitter.com"],
+    &[href*="//x.com"] {
       @extend .i_twitter--after;
     }
     &[href*="wikipedia.org"] {
