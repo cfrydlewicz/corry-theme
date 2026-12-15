@@ -44,6 +44,35 @@ body.admin-bar.logged-in {
         outline-offset: 0.5em;
       }
 
+      // Links that don't open in a new tab
+      a:not([href^="#"]):not([target]) {
+        outline: 1px dashed var(--c_accent-oklch);
+        outline-offset: 0.5em;
+
+        &,
+        &::after {
+          color: var(--c_accent-oklch) !important;
+        }
+
+        &::after {
+          @include icomoon;
+          content: "\ed54"; // Fallback
+        }
+
+        // Internal New Tab Links
+        &[href^="/"]::after,
+        &[href*="corry.us"]::after,
+        &[href*="corryfrydlewicz.com"]::after {
+          content: "\f898";
+        }
+
+        // External links without a specific icon (Exit icon)
+        &:not([href*="corry.us"]):not([href*="corryfrydlewicz.com"])::after {
+          content: "\ed7b";
+        }
+
+      }
+
     }
 
   }
