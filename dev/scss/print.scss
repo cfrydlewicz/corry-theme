@@ -1,5 +1,16 @@
 @media print {
 
+  :root {
+
+    // theme color uses
+    --c_basebg:          #fff;
+    --c_basetext:        var(--c_black);
+    --c_link:            var(--c_primary-dark-oklch);
+    --c_link-dark:       var(--c_primary-darker-oklch);
+    --c_visited:         var(--c_primary-dark-oklch);
+
+  }
+
   // Hide elements that are irrelevant in print
   .header-nav,
   .header-search,
@@ -19,13 +30,7 @@
   }
 
   body {
-    background-color: #fff;
-    color: #000;
-
-    a {
-      color: var(--c_primary-dark);
-    }
-
+    background: var(--c_basebg) !important; // Undo Gradient BG
   }
 
   .site-header {
@@ -94,9 +99,9 @@
 
     .entry-content {
 
-      a[href^="http"]:not([href*="corry.us"])::after {
+      a[href^="http"]:not([href*="corry.us"]):not([href*="corryfrydlewicz.com"])::after {
         // Append External Link URLs in print
-        color: #000;
+        color: var(--c_link);
         content: " [" attr(href) "]";
         display: inline;
         font-family: Consolas, sans-serif;
@@ -116,7 +121,7 @@
       b,
       em,
       strong {
-        color: #000;
+        color: #000 !important;
       }
 
     }

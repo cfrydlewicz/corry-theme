@@ -10,9 +10,9 @@ html {
 }
 
 body {
-  background-color: var(--c_dark-base-oklch);
+  background-color: var(--c_basebg);
   background: linear-gradient(180deg,
-    var(--c_dark-base-oklch) 0%,
+    var(--c_basebg) 0%,
     var(--c_shade20) 15%,
     var(--c_shade15) 50%,
     var(--c_shade15) 85%,
