@@ -566,21 +566,16 @@ body {
 
     }
 
-    .sidebar_read-more a {
-      //@extend .i_arrow-right--after;
-
-      &::after {
-        content: "\edbb";
-        display: inline-block;
-        font-family: icomoon;
-        font-style: normal;
-        font-variant: normal;
-        font-weight: 400;
-        margin-left: 0.375em;
-        text-transform: none;
-        speak: none;
-      }
-
+    .sidebar_read-more a::after {
+      content: "\edbb";
+      display: inline-block;
+      font-family: icomoon;
+      font-style: normal;
+      font-variant: normal;
+      font-weight: 400;
+      margin-left: 0.375em;
+      text-transform: none;
+      speak: none;
     }
 
     .more-link {

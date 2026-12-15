@@ -1,12 +1,11 @@
 // Icons - https://icomoon.io/app/
 @font-face {
-  font-display: swap;
+  font-display: block;
   font-family: 'icomoon';
   font-style: normal;
   font-weight: normal;
   src: url('assets/fonts/icomoon/icomoon.ttf?byte2f') format('truetype'),
-       url('assets/fonts/icomoon/icomoon.woff?byte2f') format('woff'),
-       url('assets/fonts/icomoon/icomoon.svg?byte2f#icomoon') format('svg');
+       url('assets/fonts/icomoon/icomoon.woff?byte2f') format('woff');
 }
 
 @mixin icomoon {
@@ -46,13 +45,13 @@ $icons: (
   instagram: eef1,
   linkedin: ef28,
   lol: ed3a,
-  magic: eb6e,
+  magic: f29f,
   mail: ea34,
   mastodon: eef5,
-  menu: ec6f,
   minus: ed5c,
   movie: e961,
   music: e94e,
+  newtab: f898,
   nophone: ea1e,
   pinterest: ef30,
   plus: ed5b,
@@ -87,11 +86,24 @@ $icons: (
 .i_ {
   @include icon-definitions;
 }
+*[class^="i_"] {
+  letter-spacing: 0;
+  -webkit-font-feature-settings: "liga";
+  -moz-font-feature-settings: "liga=1";
+  -moz-font-feature-settings: "liga";
+  -ms-font-feature-settings: "liga" 1;
+  font-feature-settings: "liga";
+  -webkit-font-variant-ligatures: discretionary-ligatures;
+  font-variant-ligatures: discretionary-ligatures;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-transform: none;
+}
 
 // inline text icons
 p,
 li {
-  a[class^="i_"]{
+  a[class^="i_"] {
     line-height: 1;
   }
 }
@@ -250,7 +262,10 @@ a.i_bluesky--after:active::after {
 }
 
 // Post Footer
-.discussion-container .post-footer_header {
+
+.discussion-container .post-footer_header,
+.comments-container .post-footer_header,
+.srpw-comment {
   @extend .i_chat;
 }
 .follow-container .post-footer_header {
@@ -258,9 +273,6 @@ a.i_bluesky--after:active::after {
 }
 .share-container .post-footer_header {
   @extend .i_share;
-}
-.comments-container .post-footer_header {
-  @extend .i_chat;
 }
 .srpw-more-link {
   @extend .i_arrow-right--after;
