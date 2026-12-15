@@ -14,14 +14,14 @@
 
 // Match Front-End
 .block-editor-iframe__html {
-  font-size: 16px;  // establishes rem basis
+  font-size: 16px !important;  // establishes rem basis
 
   @media #{$mq_md} {
-    font-size: 22px;
+    font-size: 22px !important;
   }
 
   @media #{$mq_lg} {
-    font-size: 24px;
+    font-size: 24px !important;
   }
 
 }
@@ -29,6 +29,7 @@
   font-family: 'Montserrat', helvetica, sans-serif; // critical
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  font-size: inherit !important;
   position: relative;
   text-wrap: balance;  // prevent orphaned text (browser support fallback)
   text-wrap: pretty; // prevent orphaned text
@@ -46,7 +47,11 @@
 img:not([alt]),
 img[alt=""],
 .aside:not(.alert), // deprecated without alert class
-.disclaimer:not(.alert) { // deprecated without alert class
+.disclaimer:not(.alert), // deprecated without alert class
+a[href^="http://corry.us"], // internal links should be https://corry.us/
+a[href^="http://corryfrydlewicz.com"], // internal links should be https://corry.us/
+a[href^="https://corryfrydlewicz.com"], // internal links should be https://corry.us/
+a:not([href^="#"]):not([href*="/wp-content/"]):not([href^="mailto:"]):not([target]) { // links should open in a new tab
   outline: 2px dashed var(--c_accent-oklch);
   outline-offset: 0.5em;
 }

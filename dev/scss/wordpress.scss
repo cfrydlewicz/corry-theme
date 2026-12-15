@@ -45,7 +45,7 @@ body.admin-bar.logged-in {
       }
 
       // Links that don't open in a new tab
-      a:not([href^="#"]):not([target]) {
+      a:not([href^="#"]):not([href*="/wp-content/"]):not([href^="mailto:"]):not([target]) {
         outline: 1px dashed var(--c_accent-oklch);
         outline-offset: 0.5em;
 
