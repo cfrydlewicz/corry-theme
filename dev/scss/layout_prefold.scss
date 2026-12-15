@@ -1,14 +1,3 @@
-// Above the fold layout
-html {
-  font-size: 16px;  // rem basis
-  @media #{$mq_md} {
-    font-size: 22px;
-  }
-  @media #{$mq_lg} {
-    font-size: 24px;
-  }
-}
-
 body {
   background-color: var(--c_basebg);
   background: linear-gradient(180deg,
@@ -35,28 +24,8 @@ body {
 }
 
 // Typography (specific to front-end)
-p,
-li,
-figcaption,
-cite {
-  max-width: 65ch; // accessibility recommendation is 80 max
-}
-figcaption,
-cite {
-
-  .aligncenter &,
-  .has-text-align-right & {
-    margin-left: auto;
-  }
-
-  .aligncenter & {
-    margin-right: auto;
-  }
-
-}
 cite {
   color: var(--c_shade86);
-  display: block;
 }
 
 // Emphasis

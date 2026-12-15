@@ -2,8 +2,12 @@
 html {
   font-size: 16px;  // establishes rem basis
 
+  @media #{$mq_md} {
+    font-size: 22px;
+  }
+
   @media #{$mq_lg} {
-    font-size: 18px;
+    font-size: 24px;
   }
 
 }
@@ -131,11 +135,13 @@ h5,
   }
 
 }
+
 p,
 li,
 figcaption,
 cite {
   font-weight: 400;
+  max-width: 65ch; // accessibility recommendation is 80 max
 
   @media #{$mq_md} {
     font-weight: 300;
