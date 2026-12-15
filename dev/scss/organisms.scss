@@ -111,6 +111,75 @@ input[type="checkbox"] {
   }
 }
 
+// Tables
+.wp-block-table {
+  // WP container element
+  margin-bottom: 3em;
+  overflow-x: auto;
+
+  figcaption {
+    min-height: 2.375em;  // attempt to prevent unwanted scrollbars
+  }
+
+  &.is-style-stripes {
+    border-bottom-width: 0; // override
+
+    tbody tr:nth-child(odd) {
+      background-color: var(--c_shade20);
+    }
+
+  }
+
+  table {
+    border-collapse: collapse;
+    font-size: 1rem;
+    line-height: 1.2;
+    max-width: none;
+  }
+
+  .has-fixed-layout {
+    min-width: 100%;
+    width: auto;
+  }
+
+  th,
+  td {
+    border-width: 1px;
+    border-style: solid;
+    border-color: var(--c_shade33);
+    font-size: var(--font-min);
+    min-width: 100px;
+    padding: 0.75rem;
+    vertical-align: middle;
+
+    @media #{$mq_md} {
+      min-width: 120px;
+    }
+
+    @media #{$mq_lg} {
+      min-width: 130px;
+    }
+
+  }
+
+  &.no-borders th,
+  &.no-borders td {
+    border-width: 0;
+  }
+
+  th,
+  td strong {
+    font-weight: 600;
+  }
+
+  h5 {
+    margin-bottom: 0;
+    margin-top: 0;
+    text-transform: none;
+  }
+
+}
+
 // Alert / Warning Boxes
 .alert {
   --alert-padding: 12px;
