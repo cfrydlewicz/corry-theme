@@ -1,14 +1,3 @@
-// Font-face declarations
-@font-face {
-  font-display: swap;
-  font-family: 'icomoon';
-  font-style: normal;
-  font-weight: normal;
-  src: url('/wp-content/themes/corry/assets/fonts/icomoon/icomoon.ttf') format('truetype'),
-       url('/wp-content/themes/corry/assets/fonts/icomoon/icomoon.woff') format('woff'),
-       url('/wp-content/themes/corry/assets/fonts/icomoon/icomoon.svg') format('svg');
-}
-
 // Base Text Settings
 html {
   font-size: 16px;  // establishes rem basis
@@ -313,8 +302,7 @@ a {
 
   figure {
 
-    a[target="_blank"]:not([href*="corry.us"])::after,
-    a[target="_blank"]:not([href*="corryfrydlewicz.com"])::after {
+    a[target="_blank"]:not([href*="corry.us"]):not([href*="corryfrydlewicz.com"])::after {
       // remove icons from linked media
       content: '';
       display: none;
