@@ -99,7 +99,7 @@
 
     .entry-content {
 
-      a[href^="http"]:not([href*="corry.us"]):not([href*="corryfrydlewicz.com"])::after {
+      a[href^="http"]:not([href*="//corry.us"]):not([href*="//corryfrydlewicz.com"])::after {
         // Append External Link URLs in print
         color: var(--c_link);
         content: " [" attr(href) "]";

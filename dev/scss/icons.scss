@@ -186,13 +186,13 @@ a.i_bluesky--after:active::after {
 
     // Internal New Tab Links
     &[href^="/"]::after,
-    &[href*="corry.us"]::after,
-    &[href*="corryfrydlewicz.com"]::after {
+    &[href*="//corry.us"]::after,
+    &[href*="//corryfrydlewicz.com"]::after {
       content: "\f898";
     }
 
     // External links without a specific icon (Exit icon)
-    &:not([href*="corry.us"]):not([href*="corryfrydlewicz.com"])::after {
+    &:not([href*="//corry.us"]):not([href*="//corryfrydlewicz.com"])::after {
       content: "\ed7b";
     }
 

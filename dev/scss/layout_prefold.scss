@@ -121,8 +121,7 @@ a {
 
   figure {
 
-    a[target="_blank"]:not([href*="corry.us"])::after,
-    a[target="_blank"]:not([href*="corryfrydlewicz.com"])::after {
+    a[target="_blank"]:not([href^="/"]):not([href*="//corry.us"]):not([href*="//corryfrydlewicz.com"])::after {
       // remove icons from linked media
       content: '';
       display: none;
