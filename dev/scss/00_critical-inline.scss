@@ -203,7 +203,7 @@ body {
   a {
     align-items: center;
     display: flex;
-    font-size: 0.875rem;
+    font-size: var(--font-min);
     font-weight: 500;
     padding-left: 8px;
     padding-right: 8px;
