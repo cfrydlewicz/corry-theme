@@ -44,6 +44,7 @@ $icons: (
   info: ed64,
   instagram: eef1,
   linkedin: ef28,
+  location: f4ed,
   lol: ed3a,
   magic: f29f,
   mail: ea34,
@@ -223,6 +224,10 @@ a.i_bluesky--after:active::after {
       &[href*="docs.google.com"],
       &[href*="drive.google.com"] {
         @extend .i_gdrive--after;
+      }
+      &[href*="maps.google.com"],
+      &[href*="maps.app.goo.gl"] {
+        @extend .i_location--after;
       }
       &[href*="github.com"],
       &[href*="github.io"] {
