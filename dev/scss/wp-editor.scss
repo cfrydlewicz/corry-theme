@@ -21,6 +21,15 @@
   position: relative;
   text-wrap: balance;  // prevent orphaned text (browser support fallback)
   text-wrap: pretty; // prevent orphaned text
+
+  @media #{$mq_md} {
+    font-size: 22px;
+  }
+
+  @media #{$mq_lg} {
+    font-size: 24px;
+  }
+
 }
 
 // Display Some Classes Differently Internally
