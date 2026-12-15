@@ -227,6 +227,20 @@ hr.wp-block-separator {
   border-width: 1px 0 0;
 }
 
+// Small Bullet spans between items
+.separator {
+  margin-left: 0.375em;
+  margin-right: 0.375em;
+  opacity: 0.5;
+
+  &:empty::before {
+    content: '•';
+    font-size: 1.125;
+    font-weight: 500;
+  }
+
+}
+
 // Emphasis
 strong,
 b,

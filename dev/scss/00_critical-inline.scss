@@ -76,19 +76,6 @@
   text-transform: uppercase;
 }
 
-.separator {
-  margin-left: 0.375em;
-  margin-right: 0.375em;
-  opacity: 0.5;
-
-  &:empty::before {
-    content: '•';
-    font-size: 1.125;
-    font-weight: 500;
-  }
-
-}
-
 // Font-face declarations
 @font-face {
   font-display: swap;
