@@ -83,7 +83,11 @@ a {
 }
 
 strong em,
-em strong {
+em strong,
+h2 em,
+h3 em,
+h4 em,
+h5 em {
   color: var(--c_accent2-dim);
 }
 

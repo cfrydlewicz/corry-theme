@@ -239,19 +239,15 @@ hr.wp-block-separator {
 // Emphasis
 strong,
 b,
-em {
+h2,
+h3,
+h4,
+h5 {
 
-  strong,
-  b,
   em {
     font-size: 1.05em; // tiny bump in emphasis
   }
 
-}
-h2 em,
-h3 em,
-h4 em {
-  font-size: 1.05em; // tiny bump in emphasis
 }
 strong,
 b {
@@ -264,6 +260,12 @@ b {
 }
 em {
   font-style: italic;
+
+  strong,
+  b {
+    font-size: 1.05em; // tiny bump in emphasis
+  }
+
 }
 
 // de-emphasis

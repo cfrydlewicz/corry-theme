@@ -41,10 +41,15 @@ em {
   }
 
 }
-h2 em,
-h3 em,
-h4 em {
-  color: var(--c_accent2-oklch);
+h2,
+h3,
+h4,
+h5 {
+
+  em {
+    color: var(--c_accent2-oklch);
+  }
+
 }
 
 // de-emphasis
