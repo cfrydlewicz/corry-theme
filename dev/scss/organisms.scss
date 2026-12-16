@@ -163,24 +163,40 @@ input[type="checkbox"] {
 
 }
 
-ul.flow-list {
-  align-items: center;
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  justify-content: center;
+ul, ol {
 
-  li {
-    margin: 0;
-    white-space: nowrap;
+  &.markerless {
+    list-style-type: none;
 
-    &:first-child::marker {
+    li::marker {
       content: none;
     }
 
-    &:not(:first-child) {
-      margin-left: 1.25em;
+  }
+
+  &.flow-list {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+
+    li {
+      margin: 0;
+      white-space: nowrap;
+    }
+
+    &:not(.markerless) {
+
+      li:first-child::marker {
+        content: none;
+      }
+
+      li:not(:first-child) {
+        margin-left: 1.25em;
+      }
+
     }
 
   }
