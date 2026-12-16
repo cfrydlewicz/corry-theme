@@ -541,16 +541,16 @@ body {
       margin-bottom: 0.5em;
     }
 
-    p {
+    p:not(:last-child) {
+      margin-bottom: 1em;
+    }
 
-      &.tags {
-        height: 5.5em;
-        max-height: max-content;
-        min-height: 2.5em;
-        overflow-y: auto;
-        resize: vertical;
-      }
-
+    p.tags {
+      height: 5.5em;
+      max-height: max-content;
+      min-height: 2.5em;
+      overflow-y: auto;
+      resize: vertical;
     }
 
     li {
