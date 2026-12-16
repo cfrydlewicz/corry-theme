@@ -272,6 +272,60 @@ ul, ol {
 
 }
 
+// Quotes
+.wp-block-quote {
+  border-style: solid;
+  border-width: 0 0 0 8px;
+  margin-top: 2rem;
+  padding-bottom: 1.25rem;
+  padding-left: 2.375rem;
+  padding-right: 0.75rem;
+  padding-top :0.75rem;
+  position: relative;
+
+  &:not(:last-child) {
+    margin-bottom: 2rem;
+  }
+
+  &::before {
+    content: '“';
+    font-family: Georgia, serif;
+    font-size: 3rem;
+    left: 8px;
+    position: absolute;
+    top: 8px;
+  }
+
+  h2,
+  h3,
+  h4 {
+
+    &:first-child {
+      margin-top: 0.25em;
+    }
+
+  }
+
+  p {
+    margin-top: 0.5em;
+  }
+
+}
+
+.wp-block-pullquote {
+  // Pull Quotes aren't always actual Quotes. They're more for emphasis.
+  margin: 2em auto;
+  padding: 0;
+
+  blockquote {
+    border-style: solid;
+    border-width: 1px 0;
+    padding: 0.75em;
+    text-align: center;
+  }
+
+}
+
 // Alert / Warning Boxes
 .alert {
   --alert-padding: 12px;

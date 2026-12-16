@@ -96,19 +96,16 @@ em strong {
 
 }
 
-blockquote.wp-block {
-  border-left: 8px solid var(--c_primary-dark-oklch);
-  padding-left: 1rem;
-  position: relative; // probably redundant, but necessary
+// Quotes
+.wp-block-quote {
+  background: radial-gradient(ellipse at right top, rgba(0,0,0,0.125) 0%, rgba(0,0,0,0.25) 100%);
+  border-color: var(--c_primary-dark-oklch);
 
   &::before {
     color: var(--c_primary-dark-oklch);
-    content: '“';
-    font-family: Georgia, serif;
-    font-size: 36px;
-    left: -30px;
-    position: absolute;
-    top: -8px;
   }
 
+}
+.wp-block-pullquote blockquote {
+  border-color: var(--c_shade60);
 }
