@@ -73,8 +73,8 @@
 
         <section class="post-meta">
           <p>
-            <span class="word-count u_nowrap"><?php word_count(); ?> words</span><br>
-            <span class="post-date u_nowrap"><?php the_date(); ?></span>
+            <span class="post-date u_nowrap"><?php the_date(); ?></span><br>
+            <span class="word-count u_nowrap"><?php word_count(); ?> words</span>
           </p>
           <p class="post-categories">Categories: <?php the_category(', '); ?></p>
           <p class="tags"><?php the_tags(); ?></p>
