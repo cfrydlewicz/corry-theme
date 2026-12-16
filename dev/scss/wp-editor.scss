@@ -51,7 +51,7 @@ img[alt=""],
 a[href*="amazon.com"], // fuck Amazon
 a[href^="http://corry.us"], // internal links should be https://corry.us/
 a[href^="http://corryfrydlewicz.com"], // internal links should be https://corry.us/
-a[href^="https://corryfrydlewicz.com"], // internal links should be https://corry.us/
+//a[href^="https://corryfrydlewicz.com"], // internal links should be https://corry.us/
 a:not([href^="#"]):not([href*="/wp-content/"]):not([href^="mailto:"]):not([target]) { // links should open in a new tab
   outline: 2px dashed var(--c_accent-oklch);
   outline-offset: 0.5em;
