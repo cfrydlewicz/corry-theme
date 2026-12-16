@@ -314,8 +314,12 @@ ul, ol {
 
 .wp-block-pullquote {
   // Pull Quotes aren't always actual Quotes. They're more for emphasis.
-  margin: 2em auto;
-  padding: 0;
+
+  &.wp-block-pullquote {
+    // override
+    margin: 2em auto;
+    padding: 0;
+  }
 
   blockquote {
     border-style: solid;

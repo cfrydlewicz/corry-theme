@@ -98,7 +98,7 @@ em strong {
 
 // Quotes
 .wp-block-quote {
-  background: radial-gradient(ellipse at right top, rgba(0,0,0,0.125) 0%, rgba(0,0,0,0.25) 100%);
+  background-color: var(--c_shade92);
   border-color: var(--c_primary-dark-oklch);
 
   &::before {
@@ -107,5 +107,5 @@ em strong {
 
 }
 .wp-block-pullquote blockquote {
-  border-color: var(--c_shade60);
+  border-color: var(--c_primary-dark-oklch);
 }
