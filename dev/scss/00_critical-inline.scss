@@ -595,10 +595,10 @@ body {
 
       .sidebar-inner {
         flex-wrap: nowrap;
-        max-height: calc( 100vh - var(--max-header-height) - var(--site-footer-height) );
+        max-height: calc( 100vh - var(--admin-bar-height) - var(--max-header-height) - var(--gutter)*2 );
         overflow-y: auto;
         position: sticky;
-        top: 90px;
+        top: calc( var(--admin-bar-height) + var(--max-header-height) + var(--gutter) );
       }
 
     }
