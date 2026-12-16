@@ -127,30 +127,6 @@ input[type="checkbox"] {
 
     }
 
-    &.flow-list {
-      align-items: center;
-      display: flex;
-      flex-direction: row;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      justify-content: center;
-
-      li {
-        margin: 0;
-        white-space: nowrap;
-
-        &:first-child::marker {
-          content: none;
-        }
-
-        &:not(:first-child) {
-          margin-left: 1.25em;
-        }
-
-      }
-
-    }
-
   }
 
   ol {
@@ -181,6 +157,30 @@ input[type="checkbox"] {
 
     &::marker {
       color: var(--c_shade58);
+    }
+
+  }
+
+}
+
+ul.flow-list {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+
+  li {
+    margin: 0;
+    white-space: nowrap;
+
+    &:first-child::marker {
+      content: none;
+    }
+
+    &:not(:first-child) {
+      margin-left: 1.25em;
     }
 
   }
