@@ -55,7 +55,7 @@
 
 // Skeleton
 html {
-  scroll-padding-top: calc( var(--admin-bar-height) + var(--max-header-height) + 20vh ); // so anchor links don't overlap fixed header (header height + padding)
+  scroll-padding-top: calc( var(--admin-bar-height) + var(--max-header-height) + 10vh ) !important; // so anchor links don't overlap fixed header (header height + padding)
 }
 
 body {
