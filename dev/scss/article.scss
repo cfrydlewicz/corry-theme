@@ -505,6 +505,22 @@
     display: inline;
   }
 
+  // Show Anchor Tags
+  .entry-content *[id]:not([id^="h-"]) {
+    position: relative;
+
+    &::before {
+      color: var(--c_shade86);
+      content: '#' attr(id);
+      font-size: var(--font-min);
+      left: -3em;
+      position: absolute;
+      top: 0;
+      transform: rotate(90deg);
+    }
+
+  }
+
 }
 
 .thanks-for-reading {
