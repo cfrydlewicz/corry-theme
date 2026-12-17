@@ -431,10 +431,7 @@ ul, ol {
     background-color: var(--c_accent-dark-oklch);
     border-color: var(--c_accent-oklch);
 
-    &::before {
-      color: var(--c_accent-oklch);
-    }
-
+    &::before,
     strong {
       color: var(--c_accent-lightest-oklch);
     }
@@ -483,24 +480,25 @@ ul, ol {
   }
 
   &.info::before {
-    content: 'ℹ️ info';
+    content: 'ℹ️ Info';
   }
 
   &.stop::before {
-    content: '🛑 stop';
+    content: '🛑 Stop';
   }
 
   &.update {
     border-style: dotted;
 
     &::before {
-      content: '⌛ update';
+      content: '⌛ Update';
     }
 
   }
 
   &.warning::before {
     content: '⚠️ warning';
+    text-transform: uppercase;
   }
 
   a {
