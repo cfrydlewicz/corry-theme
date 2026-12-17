@@ -506,17 +506,27 @@
   }
 
   // Show Anchor Tags
-  .entry-content *[id]:not([id^="h-"]) {
-    position: relative;
+  .entry-content {
 
-    &::before {
-      color: var(--c_shade75);
-      content: '#' attr(id);
-      font-size: var(--font-min);
-      left: -1.5em;
-      position: absolute;
+    *[id]:not([id^="h-"]) {
+      position: relative;
+
+      &::before {
+        color: var(--c_shade75);
+        content: '#' attr(id);
+        font-size: var(--font-min);
+        left: calc( ( var(--font-min) * -1 ) - 0.5rem);
+        position: absolute;
+        top: 0.375rem;
+        white-space: nowrap;
+        writing-mode: vertical-rl;
+      }
+
+    }
+
+    section[id]:not([id^="h-"])::before {
+      left: calc( ( var(--font-min) * -1 ) - 0.25rem);
       top: 0.75rem;
-      writing-mode: vertical-rl;
     }
 
   }
