@@ -38,6 +38,31 @@ body.admin-bar.logged-in {
         outline: none;
       }
 
+      // Show Anchor Tags on Hover
+      *[id]:not([id^="h-"]) {
+        position: relative;
+
+        &::before {
+          color: var(--c_secondary-light-oklch);
+          content: '#' attr(id);
+          font-size: var(--font-min);
+          left: -3em;
+          opacity: 0.5;
+          position: absolute;
+          top: 0;
+          transform: rotate(90deg);
+        }
+
+        &:hover {
+
+          &::before {
+            opacity: 1;
+          }
+
+        }
+
+      }
+
       .aside:not(.alert),  // deprecated without alert class
       .disclaimer:not(.alert) {  // deprecated without alert class
         outline: 2px solid var(--c_accent-oklch);
