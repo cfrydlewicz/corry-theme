@@ -510,13 +510,13 @@
     position: relative;
 
     &::before {
-      color: var(--c_shade86);
+      color: var(--c_shade75);
       content: '#' attr(id);
       font-size: var(--font-min);
-      left: -3em;
+      left: -1.5em;
       position: absolute;
       top: 0;
-      transform: rotate(90deg);
+      writing-mode: vertical-rl;
     }
 
   }
