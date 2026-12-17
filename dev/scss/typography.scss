@@ -101,7 +101,7 @@ h3,
 
   @media #{$mq_md} {
     font-size: 1.25rem;
-    font-weight: 600;
+    font-weight: 500;
   }
 
 }
@@ -127,11 +127,6 @@ h5,
 
   &:not(:first-child) {
     margin-top: 1.625rem;
-  }
-
-  @media #{$mq_md} {
-    font-size: 1rem;
-    font-weight: 500;
   }
 
 }
