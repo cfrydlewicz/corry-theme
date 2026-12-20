@@ -21,7 +21,7 @@
         <?php else : ?>
           <img alt="default thumbnail" src="/wp-content/themes/corry/assets/images/thumbnail-default.jpg" class="u_attn">
         <?php endif; ?>
-        <div id="a_skip-to-content" class="title-container">
+        <div id="skip-to-content" class="title-container">
           <h1 id="sticky-title" class="entry-title"><?php the_title(); ?></h1>
         </div>
       </header>
@@ -37,7 +37,7 @@
 
   <footer>
 
-    <div id="a_end-of-article" class="post-footer inner-wrapper">
+    <div id="end-of-article" class="post-footer inner-wrapper">
 
       <section class="thanks-for-reading">
         <div class="thanks-main">
@@ -45,7 +45,7 @@
           <div class="discuss">
             <span class="label">Discuss: </span>
             <?php if ( comments_open() ) : ?>
-              <a class="i_chat" href="#a_end-of-article" title="Leave a Comment"><span class="u_visually-hidden">Leave a Comment</span></a>
+              <a class="i_chat" href="#end-of-article" title="Leave a Comment"><span class="u_visually-hidden">Leave a Comment</span></a>
               <?php if ( $thisPostCommentNum > 0 ) : ?>
                 <span class="comments-count"><?php echo $thisPostCommentNum; ?><span class="u_visually-hidden"> Comments</span></span>
               <?php endif; ?>
@@ -64,7 +64,7 @@
       </section>
 
       <?php if ( comments_open() ) : ?>
-        <section id="a_comments_top" class="comments-container t_slides-up">
+        <section id="comments_top" class="comments-container t_slides-up">
           <?php if ( $thisPostCommentNum > 0 ) : ?>
             <div class="post-footer_header">Comments <span class="comments-count">(<?php echo $thisPostCommentNum; ?>)</span></div>
           <?php endif; ?>

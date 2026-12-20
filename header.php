@@ -80,14 +80,14 @@ $saveData = (isset($_SERVER["HTTP_SAVE_DATA"]) && stristr($_SERVER["HTTP_SAVE_DA
           <section class="screen-reader-nav u_visually-hidden">
             <nav>
               <ul>
-                <li><a href="#a_skip-to-content">Jump to content</a></li>
+                <li><a href="#skip-to-content">Jump to content</a></li>
                 <?php if ( is_singular() ) : ?>
-                  <li><a href="#a_end-of-article">Jump to the end of the article</a></li>
+                  <li><a href="#end-of-article">Jump to the end of the article</a></li>
                   <?php if ( comments_open() ) : ?>
-                    <li><a href="#a_comments_top">Jump to the comments</a></li>
+                    <li><a href="#comments_top">Jump to the comments</a></li>
                   <?php endif; ?>
                 <?php endif; ?>
-                <li><a href="#a_footer">Jump to footer</a></li>
+                <li><a href="#footer">Jump to footer</a></li>
               </ul>
             </nav>
           </section>
@@ -132,14 +132,14 @@ $saveData = (isset($_SERVER["HTTP_SAVE_DATA"]) && stristr($_SERVER["HTTP_SAVE_DA
           <section class="screen-reader-nav u_visually-hidden">
             <nav>
               <ul>
-                <li><a href="#a_skip-to-content">Jump to content</a></li>
+                <li><a href="#skip-to-content">Jump to content</a></li>
                 <?php if ( is_singular() ) : ?>
-                  <li><a href="#a_end-of-article">Jump to the end of the article</a></li>
+                  <li><a href="#end-of-article">Jump to the end of the article</a></li>
                   <?php if ( comments_open() ) : ?>
-                    <li><a href="#a_comments_top">Jump to the comments</a></li>
+                    <li><a href="#comments_top">Jump to the comments</a></li>
                   <?php endif; ?>
                 <?php endif; ?>
-                <li><a href="#a_footer">Jump to footer</a></li>
+                <li><a href="#footer">Jump to footer</a></li>
               </ul>
             <nav>
           </section>
@@ -168,19 +168,19 @@ $saveData = (isset($_SERVER["HTTP_SAVE_DATA"]) && stristr($_SERVER["HTTP_SAVE_DA
     <section id="site-header-secondary" class="site-header-secondary">
       <div class="inner-wrapper">
         <?php if ( is_singular() ) : ?>
-          <a title="Jump to the beginning of the page" href="#a_skip-to-content" class="title i_arrow-up"><?php the_title(); ?></a>
+          <a title="Jump to the beginning of the page" href="#skip-to-content" class="title i_arrow-up"><?php the_title(); ?></a>
           <?php if ( !empty(get_comments_number()) ) : ?>
-            <a id="jump-to-footer" title="Jump to the end of the content" class="i_chat i_arrow-down--after" href="#a_comments_top"><?php echo get_comments_number(); ?><span class="u_visually-hidden">&nbsp;Comments</span></a>
+            <a id="jump-to-footer" title="Jump to the end of the content" class="i_chat i_arrow-down--after" href="#comments_top"><?php echo get_comments_number(); ?><span class="u_visually-hidden">&nbsp;Comments</span></a>
           <?php else : ?>
-            <a id="jump-to-footer" title="Jump to the end of the content" class="i_arrow-down" href="#a_end-of-article"><span class="u_visually-hidden">End of Article</span></a>
+            <a id="jump-to-footer" title="Jump to the end of the content" class="i_arrow-down" href="#end-of-article"><span class="u_visually-hidden">End of Article</span></a>
           <?php endif; ?>
           <div id="article-progress-bar" class="article-progress-bar"></div>
         <?php elseif ( is_category() ) : ?>
-          <a title="Jump to the beginning of the page" href="#a_skip-to-content" class="title i_arrow-up"><span>Category:&nbsp;</span><strong><?php single_cat_title(); ?></strong></a>
+          <a title="Jump to the beginning of the page" href="#skip-to-content" class="title i_arrow-up"><span>Category:&nbsp;</span><strong><?php single_cat_title(); ?></strong></a>
         <?php elseif ( is_tag() ) : ?>
-          <a title="Jump to the beginning of the page" href="#a_skip-to-content" class="title i_arrow-up"><span>Tag:&nbsp;</span><strong><?php single_tag_title(); ?></strong></a>
+          <a title="Jump to the beginning of the page" href="#skip-to-content" class="title i_arrow-up"><span>Tag:&nbsp;</span><strong><?php single_tag_title(); ?></strong></a>
         <?php elseif ( is_search() ) : ?>
-          <a title="Jump to the beginning of the page" href="#a_skip-to-content" class="title i_arrow-up"><span>Search:&nbsp;</span><strong><?php echo esc_html($_GET['s']); ?></strong></a>
+          <a title="Jump to the beginning of the page" href="#skip-to-content" class="title i_arrow-up"><span>Search:&nbsp;</span><strong><?php echo esc_html($_GET['s']); ?></strong></a>
         <?php else : ?>
           <div class="page-title"><strong>Oops!</strong></div>
           <p>Sorry, I couldn't find what you were looking for. Try a search maybe?</p>

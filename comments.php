@@ -13,7 +13,7 @@
 
 <?php endif; ?>
 
-<div id="a_respond" class="respond-container">
+<div id="respond" class="respond-container">
   <?php comment_form(
     array(
       'logged_in_as'       => null,

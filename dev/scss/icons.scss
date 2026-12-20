@@ -275,7 +275,7 @@ a.i_bluesky--after:active::after {
   }
 
   // Comment Prompts
-  a[href="#a_respond"] {
+  a[href="#respond"] {
     @extend .i_chat;
 
     &::after {

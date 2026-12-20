@@ -6,7 +6,7 @@ $(document).ready( function() {
     $('body').addClass("shadow-on");
 
     $('#site-header-secondary').attr("inert","");
-    $('main#a_skip-to-content').attr("inert","");
+    $('main#skip-to-content').attr("inert","");
     $('aside.sidebar').attr("inert","");
     $('footer').attr("inert","");
     $('#wpadminbar').attr("inert","");
@@ -18,7 +18,7 @@ $(document).ready( function() {
     $('body').removeClass("shadow-on");
 
     $('#site-header-secondary').removeAttr("inert");
-    $('main#a_skip-to-content').removeAttr("inert");
+    $('main#skip-to-content').removeAttr("inert");
     $('aside.sidebar').removeAttr("inert");
     $('footer').removeAttr("inert");
     $('#wpadminbar').removeAttr("inert");
@@ -70,12 +70,12 @@ $(document).ready( function() {
   if ( $('body').hasClass('wp-singular') ) {
 
     // Detect article height
-    var postEndPosition = $('#a_end-of-article').offset().top;
+    var postEndPosition = $('#end-of-article').offset().top;
     var progressBarWidth;
 
     // Detect scrolling (up or down)
     $(window).on("scroll", function() {
-      postEndPosition = $('#a_end-of-article').offset().top;  // update article height for any late pop-in elements
+      postEndPosition = $('#end-of-article').offset().top;  // update article height for any late pop-in elements
 
       // Set Width of Progress Bar
       progressBarWidth = jQuery(window).scrollTop() / postEndPosition * 100;

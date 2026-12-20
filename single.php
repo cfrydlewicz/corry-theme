@@ -30,7 +30,7 @@
           <?php else : ?>
             <img alt="default thumbnail" src="/wp-content/themes/corry/assets/images/thumbnail-default.jpg" class="u_attn">
           <?php endif; ?>
-          <div id="a_skip-to-content" class="title-container">
+          <div id="skip-to-content" class="title-container">
             <h1 id="sticky-title" class="entry-title"><?php the_title(); ?></h1>
           </div>
         </header>
@@ -42,14 +42,14 @@
               <div class="disclaimer_old-posts alert warning">
                 <div>
                   <p><strong>This post contains outdated information.</strong> I only remove <em>harmful</em> content and try to keep old posts visible, even if they're <em>embarrassing</em>. Thanks for considering this as you read.<br>
-                    (<a href="#a_respond" class="i_chat">comment</a> or <a href="mailto:cfrydlewicz@gmail.com" class="i_mail">contact me</a> to request an update about its subject matter)</p>
+                    (<a href="#respond" class="i_chat">comment</a> or <a href="mailto:cfrydlewicz@gmail.com" class="i_mail">contact me</a> to request an update about its subject matter)</p>
                 </div>
               </div>
             <?php elseif ( has_tag('unfinished') ) : ?>
               <div class="disclaimer_unfinished alert warning">
                 <div>
                   <p><strong>This post is unfinished.</strong> I published it anyway because I believe it still has <em>some</em> value. On the bright side, it'll probably be short! 😇<br>
-                    (<a href="#a_respond" class="i_chat">comment</a> or <a href="mailto:cfrydlewicz@gmail.com" class="i_mail">contact me</a> to request an update about its subject matter)</p>
+                    (<a href="#respond" class="i_chat">comment</a> or <a href="mailto:cfrydlewicz@gmail.com" class="i_mail">contact me</a> to request an update about its subject matter)</p>
                 </div>
               </div>
             <?php elseif ( has_tag('social-groups') ) : ?>
@@ -126,7 +126,7 @@
 
   <footer>
 
-    <div id="a_end-of-article" class="post-footer inner-wrapper">
+    <div id="end-of-article" class="post-footer inner-wrapper">
 
       <section class="thanks-for-reading">
         <div class="thanks-main">
@@ -134,7 +134,7 @@
           <div class="discuss">
             <div class="label">Discuss:</div>
             <?php if ( comments_open() ) : ?>
-              <div><a class="i_chat" href="#a_end-of-article">
+              <div><a class="i_chat" href="#end-of-article">
                 <?php if ( $thisPostCommentNum > 0 ) : ?>
                   <span class="comments-count"><?php echo $thisPostCommentNum; ?></span><span> Comments</span>
                 <?php else : ?>
@@ -160,7 +160,7 @@
       </section>
 
       <?php if ( comments_open() ) : ?>
-        <section id="a_comments_top" class="comments-container t_slides-up">
+        <section id="comments_top" class="comments-container t_slides-up">
           <?php if ( $thisPostCommentNum > 0 ) : ?>
             <div class="post-footer_header">Comments <span class="comments-count">(<?php echo $thisPostCommentNum; ?>)</span></div>
           <?php endif; ?>

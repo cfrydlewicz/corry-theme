@@ -14,12 +14,12 @@
     $thisPostCommentNum = get_comments_number($thisPostId);
   ?>
 
-  <main id="a_skip-to-content">
+  <main id="skip-to-content">
     <article id="post-<?php the_ID(); ?>" <?php post_class('article-content'); ?>>
 
       <header class="entry-header">
         <div class="inner-wrapper">
-          <div id="a_skip-to-content" class="title-container">
+          <div id="skip-to-content" class="title-container">
             <h1 id="sticky-title" class="entry-title"><?php the_title(); ?></h1>
           </div>
           <a href="<?php the_post_thumbnail_url(); ?>">
@@ -39,7 +39,7 @@
 
   <footer>
 
-    <div id="a_end-of-article" class="post-footer inner-wrapper">
+    <div id="end-of-article" class="post-footer inner-wrapper">
 
       <section class="thanks-for-reading">
         <div class="thanks-main">
@@ -47,7 +47,7 @@
           <div class="discuss">
             <ul>
               <?php if ( comments_open() ) : ?>
-                <li><a class="i_chat" href="#a_end-of-article">Leave a Comment</a>
+                <li><a class="i_chat" href="#end-of-article">Leave a Comment</a>
                   <?php if ( $thisPostCommentNum > 0 ) : ?>
                     &nbsp;(<span class="comments-count"><?php echo $thisPostCommentNum; ?> Comments)</span>
                   <?php endif; ?>
@@ -60,7 +60,7 @@
       </section>
 
       <?php if ( comments_open() ) : ?>
-        <section id="a_comments_top" class="comments-container t_slides-up">
+        <section id="comments_top" class="comments-container t_slides-up">
           <?php if ( $thisPostCommentNum > 0 ) : ?>
             <div class="post-footer_header">Comments <span class="comments-count">(<?php echo $thisPostCommentNum; ?>)</span></div>
           <?php endif; ?>

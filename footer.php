@@ -1,4 +1,4 @@
-  <div id="a_footer" class="footer-container">
+  <div id="footer" class="footer-container">
 
     <div class="pre-footer">
       <div class="inner-wrapper">
