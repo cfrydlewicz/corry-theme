@@ -201,6 +201,7 @@ a.i_bluesky--after:active::after {
 
       // URL Detection
       &[href*="amazon.com"],
+      &[href*="barnesandnoble.com"],
       &[href*="powells.com"] {
         @extend .i_shopping--after;
       }
