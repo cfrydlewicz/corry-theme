@@ -2,10 +2,6 @@
 <p>I'm bringing back one of the first pages I ever created for my websites: <strong>The Top Ten Everything</strong> page.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"anchor":"h-jump-links"} -->
-<h2 id="h-jump-links" class="wp-block-heading">Jump Links</h2>
-<!-- /wp:heading -->
-
 <!-- wp:list {"className":"flow-list"} -->
 <ul class="wp-block-list flow-list"><!-- wp:list-item -->
 <li><a href="#movies">Movies</a></li>
@@ -40,36 +36,27 @@
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 
-<!-- wp:heading {"anchor":"h-ranking-stuff"} -->
-<h2 id="h-ranking-stuff" class="wp-block-heading">Ranking Stuff</h2>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Quick Note About Hierarchies</summary><!-- wp:paragraph -->
 <p>I'm anti-competitive by nature, so <strong>ranking things sometimes feels inauthentic</strong> to me, but tier lists and listicles are fun creative exercises that prompt discussion, so I still indulge once in a while.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"prompt comment"} -->
 <p class="prompt comment">Obviously, these are entirely based on my opinion and faulty memory. <strong>Let me know if you think I forgot something</strong> you expect to be in these lists!</p>
-<!-- /wp:paragraph -->
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
 
 <!-- wp:separator -->
 <hr class="wp-block-separator has-alpha-channel-opacity"/>
 <!-- /wp:separator -->
 
-<!-- wp:heading {"anchor":"movies"} -->
-<h2 id="movies" class="wp-block-heading">Movies</h2>
-<!-- /wp:heading -->
-
-<!-- wp:heading {"level":3,"anchor":"h-top-movies"} -->
-<h3 id="h-top-movies" class="wp-block-heading">Top Movies</h3>
+<!-- wp:group {"tagName":"section","metadata":{"name":"Movies"},"layout":{"type":"constrained"},"anchor":"movies"} -->
+<section id="movies" class="wp-block-group"><!-- wp:heading -->
+<h2 class="wp-block-heading">Movies</h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Overall ranking. This includes factors like: movies I love, watch repeatedly, and recommend others see. This is <em>not</em> a list of technical/artistic merit or some attempt at objectivity. </p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph {"className":"alert aside"} -->
-<p class="alert aside"><strong>Context:</strong> I majored in film for 2 semesters and didn't enjoy the type of technical-centered critical lens I was taught. I know why people who make things need to think that way, but I base my enjoyment on a different mindset. Technical execution is a factor, but not above all else.</p>
+<p><strong>Overall ranking.</strong> This includes factors like: movies I love, watch repeatedly, and recommend others see. This is <em>not</em> a list of technical/artistic merit or some attempt at objectivity.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:list {"ordered":true} -->
@@ -194,6 +181,10 @@
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
+<li>Teenage Sex and Death at Camp Miasma</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
 <li>Contact</li>
 <!-- /wp:list-item -->
 
@@ -203,6 +194,10 @@
 
 <!-- wp:list-item -->
 <li>Back to the Future (1 &gt; 2 &gt; 3)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>No Other Choice</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -231,476 +226,6 @@
 
 <!-- wp:list-item -->
 <li>True Lies</li>
-<!-- /wp:list-item --></ol>
-<!-- /wp:list -->
-
-<!-- wp:paragraph -->
-<p></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:heading {"level":3,"anchor":"h-top-directors"} -->
-<h3 id="h-top-directors" class="wp-block-heading">Top Directors</h3>
-<!-- /wp:heading -->
-
-<!-- wp:list {"ordered":true} -->
-<ol class="wp-block-list"><!-- wp:list-item -->
-<li><a href="#movies_edgar-wright">Edgar Wright</a></li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>The Coen Brothers</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li><a href="#movies_fincher">David Fincher</a> (<a href="https://youtu.be/84G8lNmJn68?si=dCeWjkCL9H0WCc0t" target="_blank" rel="noreferrer noopener">pre-AI</a> 🙄)</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li><a href="#movies_scorsese">Martin Scorsese</a></li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Jordan Peele</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li><a href="#movies_nolan">Christopher Nolan</a></li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Ryan Coogler</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li><a href="#movies_wachowskis">The Wachowskis</a></li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Stanley Kubrick 🪦</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Bong Joon Ho</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li><a href="#movies_tarantino">Quentin Tarantino</a></li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>David Lynch 🪦</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Sam Esmail</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Denis Villenueve</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Robert Rodriguez</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Alex Garland</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>John Woo</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Steven Spielberg</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Ridley Scott</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Mel Brooks</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Mike Judge</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Guillermo del Toro</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Tim Burton</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Boots Riley</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Terry Gilliam</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Rian Johnson</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Luc Besson</li>
-<!-- /wp:list-item --></ol>
-<!-- /wp:list -->
-
-<!-- wp:heading {"level":4,"anchor":"h-honorable-mention"} -->
-<h4 id="h-honorable-mention" class="wp-block-heading">Honorable Mention</h4>
-<!-- /wp:heading -->
-
-<!-- wp:list -->
-<ul class="wp-block-list"><!-- wp:list-item -->
-<li><strong>M. Night Shyamalan</strong> is very hit-or-miss, but might deserve a spot.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li><strong>Chris Cunningham</strong> for <a href="https://youtube.com/playlist?list=PL0QFDUXn1p9SFyVG_f2lg0GLaJV2GSALo&amp;si=dUkOmV3Wcn8JRURX" target="_blank" rel="noreferrer noopener">music videos</a>.</li>
-<!-- /wp:list-item --></ul>
-<!-- /wp:list -->
-
-<!-- wp:heading {"level":3,"anchor":"h-top-actors"} -->
-<h3 id="h-top-actors" class="wp-block-heading">Top Actors</h3>
-<!-- /wp:heading -->
-
-<!-- wp:list {"ordered":true} -->
-<ol class="wp-block-list"><!-- wp:list-item -->
-<li>Robin Williams 🪦</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Keanu Reeves</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Ryan Gosling</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Natalie Portman</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Charlize Theron</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Anthony Hopkins</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Samuel L. Jackson</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Julianne Moore</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Daniel Day-Lewis</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Denzel Washington</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Christian Bale</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Gary Oldman</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Emma Stone</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Clive Owen</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Nathan Lane</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Mahershala Ali</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Jodie Foster</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Benicio Del Toro</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Rami Malek</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Michael B. Jordan</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Olivia Wilde</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Tom Hardy</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Joaquin Phoenix</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Daniel Kaluuya</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>John Goodman</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Robert De Niro</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Leonardo DiCaprio</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Olivia Colman</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Bill Murray</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Tom Hanks</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Jim Carrey</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Laurence Fishburne</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Song Kang Ho</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Robert Downey Jr.</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Morgan Freeman</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Jake Gyllenhaal</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Frances McDormand</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Ralph Fiennes</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Brad Pitt</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Sigourney Weaver</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Robert Pattinson</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Catherine O'Hara</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Idris Elba</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Amy Adams</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Rachel Weisz</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Laura Linney</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Hugh Jackman</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Daniel Craig</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Viola Davis</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Paul Giamatti</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Willem Dafoe</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Philip Seymour Hoffman 🪦</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Meryl Streep</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Cate Blanchett</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Adam Driver</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Ed Harris</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Lupita Nyong’o</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Kate Winslet</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Mark Ruffalo</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Will Smith</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Edward Norton</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Ewan McGregor</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Matthew McConaughey</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Christopher Walken</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Tilda Swinton</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Jack Nicholson</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Sandra Bullock</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Julia Roberts</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Sean Connery 🪦</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Forest Whitaker</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Al Pacino</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Kathy Bates</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li><a href="https://www.imdb.com/name/nm2148911/" target="_blank" rel="noreferrer noopener">Wunmi Mosaku</a></li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Woody Harrelson</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Jamie Foxx</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Jesse Plemons</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Christoph Waltz</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Reese Witherspoon</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Glenn Close</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Catherine Keener</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Michael Douglas</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>John C. Reilly</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Delroy Lindo</li>
 <!-- /wp:list-item --></ol>
 <!-- /wp:list -->
 
@@ -1048,6 +573,10 @@
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
+<li>Teenage Sex and Death at Camp Miasma</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
 <li>Portrait of a Lady on Fire</li>
 <!-- /wp:list-item -->
 
@@ -1173,6 +702,14 @@
 
 <!-- wp:list-item -->
 <li>The Green Mile</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>No Other Choice</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Annihilation</li>
 <!-- /wp:list-item --></ol>
 <!-- /wp:list -->
 
@@ -1496,12 +1033,6 @@
 <!-- /wp:list-item --></ol>
 <!-- /wp:list -->
 
-<!-- wp:list -->
-<ul class="wp-block-list"><!-- wp:list-item -->
-<li></li>
-<!-- /wp:list-item --></ul>
-<!-- /wp:list -->
-
 <!-- wp:heading {"level":3,"anchor":"movies_star-wars"} -->
 <h3 id="movies_star-wars" class="wp-block-heading">Top Star Wars Movies</h3>
 <!-- /wp:heading -->
@@ -1673,6 +1204,36 @@
 
 <!-- wp:list-item -->
 <li><em>[optional]</em> A New Hope (again)</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":4,"anchor":"h-the-best-way-to-watch-only-the-best-parts-of-star-wars"} -->
+<h4 id="h-the-best-way-to-watch-only-the-best-parts-of-star-wars" class="wp-block-heading">The Best Way to Watch <em>Only the Best Parts</em> of Star Wars</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li>Episode 4 - A New Hope (1977)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Episode 5 - The Empire Strikes Back (1980)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Episode 6 - Return of the Jedi (1983)<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>----- (the good prequels!) -----</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Andor</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Rogue One</li>
 <!-- /wp:list-item --></ol>
 <!-- /wp:list -->
 
@@ -2102,109 +1663,200 @@
 <!-- /wp:list-item --></ol>
 <!-- /wp:list -->
 
-<!-- wp:heading {"level":3,"anchor":"h-top-keanu-reeves-movies"} -->
-<h3 id="h-top-keanu-reeves-movies" class="wp-block-heading">Top Keanu Reeves Movies</h3>
+<!-- wp:group {"metadata":{"name":"Seasonal"},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3,"anchor":"movies_halloween"} -->
+<h3 id="movies_halloween" class="wp-block-heading">Top Halloween Movies</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Best movies to watch during Halloween season.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"alert info"} -->
+<p class="alert info">Also see: <a href="#movies_horror">Horror Movies</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li>Nightmare Before Christmas</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>The Crow</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Garfield Halloween Special</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Charlie Brown Halloween Special</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>The Blackening</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Beetlejuice</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Scream</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Shaun of the Dead</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>The Craft</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Hocus Pocus</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3,"anchor":"movies_xmas"} -->
+<h3 id="movies_xmas" class="wp-block-heading">Top Christmas Movies</h3>
 <!-- /wp:heading -->
 
 <!-- wp:list {"ordered":true} -->
 <ol class="wp-block-list"><!-- wp:list-item -->
-<li>The Matrix (1 &gt; 2 &gt; 4 &gt; 3)</li>
+<li>The Muppet Christmas Carol</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>John Wick (1 &gt; 4 &gt; 2 &gt; 3)</li>
+<li>How The Grinch Stole Christmas</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>The Devil's Advocate</li>
+<li>Scrooged</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Bill &amp; Ted's Excellent Adventure (1 &gt; 2 &gt; 3)</li>
+<li>Jingle All The Way</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Speed</li>
+<li>Tokyo Godfathers</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Constantine</li>
+<li>A Charlie Brown Christmas</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Point Break</li>
+<li>Nightmare Before Christmas</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Always Be My Maybe</li>
+<li>Elf</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Dangerous Liaisons</li>
+<li>Die Hard</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>A Scanner Darkly</li>
+<li>Violent Night</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Johnny Mnemonic</li>
+<li>Batman Returns</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>47 Ronin</li>
+<li>Home Alone</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Man of Tai Chi</li>
+<li>Gremlins</li>
 <!-- /wp:list-item --></ol>
+<!-- /wp:list --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"metadata":{"name":"Comfort Movies"},"layout":{"type":"constrained"},"anchor":"movies_comfort"} -->
+<div id="movies_comfort" class="wp-block-group"><!-- wp:heading {"level":3,"anchor":"h-top-comfort-movies"} -->
+<h3 id="h-top-comfort-movies" class="wp-block-heading">Top Comfort Movies</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Movies I watch during hard times. (These aren't ranked, they just come in handy in the right moments)</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Blade Runner 2049</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Office Space</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>John Wick</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>The Animatrix</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Ghost in the Shell</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Gone Girl</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>True Lies</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Parasite</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>The Crow</li>
+<!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 
-<!-- wp:heading {"level":3,"anchor":"h-top-natalie-portman-movies"} -->
-<h3 id="h-top-natalie-portman-movies" class="wp-block-heading">Top Natalie Portman Movies</h3>
+<!-- wp:heading {"level":3,"anchor":"movies_nostalgia"} -->
+<h3 id="movies_nostalgia" class="wp-block-heading">Top Nostalgia Movies</h3>
 <!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Movies I watch <em>only</em> for nostalgia and aren't good enough to fit other lists here.</p>
+<!-- /wp:paragraph -->
 
 <!-- wp:list {"ordered":true} -->
 <ol class="wp-block-list"><!-- wp:list-item -->
-<li>Leon: The Professional</li>
+<li>Short Circuit (1 &gt; 2)</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Annihilation</li>
+<li>Gremlins 2</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>V for Vendetta</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Black Swan</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Heat</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Closer</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Mars Attacks!</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Thor (1 &gt; 3 &gt; 2)</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Star Wars III: Revenge of the Sith (3 &gt; 2 &gt; 1)</li>
+<li>The Quick and the Dead</li>
 <!-- /wp:list-item --></ol>
 <!-- /wp:list -->
 
-<!-- wp:heading {"level":3,"anchor":"h-top-ryan-gosling-movies"} -->
-<h3 id="h-top-ryan-gosling-movies" class="wp-block-heading">Top Ryan Gosling Movies</h3>
+<!-- wp:heading {"level":3,"anchor":"movies_vibes"} -->
+<h3 id="movies_vibes" class="wp-block-heading">Top "Vibes" Movies</h3>
 <!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>I just put these on in the background sometimes.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"id":10899,"sizeSlug":"full","linkDestination":"media","align":"center"} -->
+<figure class="wp-block-image aligncenter size-full"><a href="https://corryfrydlewicz.com/wp-content/uploads/marge-i-just-think-theyre-neat.gif"><img src="https://corryfrydlewicz.com/wp-content/uploads/marge-i-just-think-theyre-neat.gif" alt="Marge Simpson holds a potato and says I just think they're neat!" class="wp-image-10899"/></a></figure>
+<!-- /wp:image -->
 
 <!-- wp:list {"ordered":true} -->
 <ol class="wp-block-list"><!-- wp:list-item -->
@@ -2212,7 +1864,7 @@
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>The Big Short</li>
+<li>Vampire Hunter D: Bloodlust</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -2220,116 +1872,262 @@
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>The Fall Guy</li>
+<li>Scott Pilgrim vs. the World</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Barbie</li>
+<li>Inception</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Blue Valentine</li>
+<li>Nightcrawler</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Lars and the Real Girl</li>
+<li>Leon: The Professional</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>The Notebook</li>
+<li>Romeo + Juliet (1996)</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>The Nice Guys</li>
+<li>Constantine</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Project Hail Mary</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Only God Forgives</li>
+<li>Akira</li>
 <!-- /wp:list-item --></ol>
-<!-- /wp:list -->
+<!-- /wp:list --></div>
+<!-- /wp:group -->
 
-<!-- wp:heading {"level":3,"anchor":"h-top-meryl-streep-movies"} -->
-<h3 id="h-top-meryl-streep-movies" class="wp-block-heading">Top Meryl Streep Movies</h3>
+<!-- wp:heading {"level":3,"anchor":"movies_real-life"} -->
+<h3 id="movies_real-life" class="wp-block-heading">Top Movies Based on Real Life</h3>
 <!-- /wp:heading -->
 
 <!-- wp:list {"ordered":true} -->
 <ol class="wp-block-list"><!-- wp:list-item -->
-<li>Death Becomes Her</li>
+<li>The Social Network</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>The Devil Wears Prada</li>
+<li>Spotlight</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Julie &amp; Julia</li>
+<li>BlacKKKlansman</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Fantastic Mr. Fox</li>
+<li>12 Years a Slave</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Adaptation</li>
+<li>The Wolf of Wall Street</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Doubt</li>
+<li>Dunkirk</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>The Hours</li>
+<li>Hidden Figures</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>The Manchurian Candidate</li>
+<li>Schindler’s List</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Catch Me If You Can</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Hotel Rwanda</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Monster</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>A League of Their Own</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Glory</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>The Imitation Game</li>
 <!-- /wp:list-item --></ol>
 <!-- /wp:list -->
 
-<!-- wp:heading {"level":3,"anchor":"h-top-jim-carrey-movies"} -->
-<h3 id="h-top-jim-carrey-movies" class="wp-block-heading">Top Jim Carrey Movies</h3>
+<!-- wp:heading {"level":3,"anchor":"movies_trauma"} -->
+<h3 id="movies_trauma" class="wp-block-heading">Top Traumatizing Movies</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>These are the best flicks I show people after warning them that they'll be broken afterwards.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li>Visitor Q</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Grave of the Fireflies</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>I'm Still Here (2024)</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Schindler’s List</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Ichi The Killer</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Dunkirk</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>One Hour Photo</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:group {"metadata":{"name":"Directors"},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3,"anchor":"h-top-movie-directors"} -->
+<h3 id="h-top-movie-directors" class="wp-block-heading">Top Movie Directors</h3>
 <!-- /wp:heading -->
 
 <!-- wp:list {"ordered":true} -->
 <ol class="wp-block-list"><!-- wp:list-item -->
-<li>The Truman Show</li>
+<li><a href="#movies_edgar-wright">Edgar Wright</a></li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Eternal Sunshine of the Spotless Mind</li>
+<li>The Coen Brothers</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Liar Liar</li>
+<li><a href="#movies_fincher">David Fincher</a> (<a href="https://youtu.be/84G8lNmJn68?si=dCeWjkCL9H0WCc0t" target="_blank" rel="noreferrer noopener">pre-AI</a> 🙄)</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Me, Myself &amp; Irene</li>
+<li><a href="#movies_scorsese">Martin Scorsese</a></li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Ace Ventura 2: When Nature Calls</li>
+<li>Jordan Peele</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Man on the Moon</li>
+<li><a href="#movies_nolan">Christopher Nolan</a></li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Batman Forever</li>
+<li>Ryan Coogler</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Yes Man</li>
+<li><a href="#movies_wachowskis">The Wachowskis</a></li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>The Majestic</li>
+<li>Stanley Kubrick 🪦</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Bong Joon Ho</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="#movies_tarantino">Quentin Tarantino</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>David Lynch 🪦</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sam Esmail</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Denis Villenueve</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Robert Rodriguez</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Alex Garland</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>John Woo</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Steven Spielberg</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Ridley Scott</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Mel Brooks</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Mike Judge</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Guillermo del Toro</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Tim Burton</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Boots Riley</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Terry Gilliam</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Rian Johnson</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Luc Besson</li>
 <!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":4,"anchor":"h-honorable-mention"} -->
+<h4 id="h-honorable-mention" class="wp-block-heading">Honorable Mention</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><strong>M. Night Shyamalan</strong> is very hit-or-miss, but might deserve a spot.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Chris Cunningham</strong> for <a href="https://youtube.com/playlist?list=PL0QFDUXn1p9SFyVG_f2lg0GLaJV2GSALo&amp;si=dUkOmV3Wcn8JRURX" target="_blank" rel="noreferrer noopener">music videos</a>.</li>
+<!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 
 <!-- wp:heading {"level":3,"anchor":"movies_wachowskis"} -->
@@ -2584,181 +2382,384 @@
 <!-- wp:list-item -->
 <li>Edward Scissorhands</li>
 <!-- /wp:list-item --></ol>
-<!-- /wp:list -->
+<!-- /wp:list --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
 
-<!-- wp:heading {"level":3,"anchor":"movies_xmas"} -->
-<h3 id="movies_xmas" class="wp-block-heading">Top Xmas Movies</h3>
-<!-- /wp:heading -->
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
 
-<!-- wp:list {"ordered":true} -->
-<ol class="wp-block-list"><!-- wp:list-item -->
-<li>The Muppet Christmas Carol</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>How The Grinch Stole Christmas</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Scrooged</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Jingle All The Way</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Tokyo Godfathers</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>A Charlie Brown Christmas</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Nightmare Before Christmas</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Elf</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Die Hard</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Violent Night</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Batman Returns</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Home Alone</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Gremlins</li>
-<!-- /wp:list-item --></ol>
-<!-- /wp:list -->
-
-<!-- wp:heading {"level":3,"anchor":"movies_halloween"} -->
-<h3 id="movies_halloween" class="wp-block-heading">Top Halloween Movies</h3>
+<!-- wp:group {"metadata":{"name":"Actors"},"layout":{"type":"constrained"},"anchor":"actors"} -->
+<div id="actors" class="wp-block-group"><!-- wp:heading {"anchor":"h-top-actors"} -->
+<h2 id="h-top-actors" class="wp-block-heading">Top Actors</h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Best movies to watch during Halloween season.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph {"className":"alert info"} -->
-<p class="alert info">Also see: <a href="#movies_horror">Horror Movies</a></p>
+<p>Actors are in all kinds of media, so they get their own section between all the other stuff.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:list {"ordered":true} -->
 <ol class="wp-block-list"><!-- wp:list-item -->
-<li>Nightmare Before Christmas</li>
+<li>Robin Williams 🪦</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>The Crow</li>
+<li>Keanu Reeves</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Garfield Halloween Special</li>
+<li>Ryan Gosling</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Charlie Brown Halloween Special</li>
+<li>Natalie Portman</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>The Blackening</li>
+<li>Charlize Theron</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Beetlejuice</li>
+<li>Anthony Hopkins</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Scream</li>
+<li>Samuel L. Jackson</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Shaun of the Dead</li>
+<li>Julianne Moore</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>The Craft</li>
+<li>Daniel Day-Lewis</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Hocus Pocus</li>
+<li>Denzel Washington</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Christian Bale</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Gary Oldman</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Emma Stone</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Clive Owen</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Nathan Lane</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Mahershala Ali</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Jodie Foster</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Benicio Del Toro</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Rami Malek</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Michael B. Jordan</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Olivia Wilde</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Tom Hardy</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Joaquin Phoenix</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Daniel Kaluuya</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>John Goodman</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Robert De Niro</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Leonardo DiCaprio</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Olivia Colman</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Bill Murray</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Tom Hanks</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Jim Carrey</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Laurence Fishburne</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Song Kang Ho</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Robert Downey Jr.</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Morgan Freeman</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Jake Gyllenhaal</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Frances McDormand</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Ralph Fiennes</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Brad Pitt</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sigourney Weaver</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Robert Pattinson</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Catherine O'Hara</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Idris Elba</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Amy Adams</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Rachel Weisz</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Laura Linney</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Hugh Jackman</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Daniel Craig</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Viola Davis</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Paul Giamatti</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Willem Dafoe</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Philip Seymour Hoffman 🪦</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Meryl Streep</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Cate Blanchett</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Adam Driver</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Ed Harris</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Lupita Nyong’o</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Kate Winslet</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Mark Ruffalo</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Will Smith</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Edward Norton</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Ewan McGregor</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Matthew McConaughey</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Christopher Walken</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Tilda Swinton</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Jack Nicholson</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sandra Bullock</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Julia Roberts</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Sean Connery 🪦</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Forest Whitaker</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Al Pacino</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Kathy Bates</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="https://www.imdb.com/name/nm2148911/" target="_blank" rel="noreferrer noopener">Wunmi Mosaku</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Woody Harrelson</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Jamie Foxx</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Jesse Plemons</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Christoph Waltz</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Reese Witherspoon</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Glenn Close</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Catherine Keener</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Michael Douglas</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>David Harbour</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>John C. Reilly</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Delroy Lindo</li>
 <!-- /wp:list-item --></ol>
 <!-- /wp:list -->
 
-<!-- wp:heading {"level":3,"anchor":"movies_nostalgia"} -->
-<h3 id="movies_nostalgia" class="wp-block-heading">Top Nostalgia Movies</h3>
+<!-- wp:heading {"level":3,"anchor":"h-top-keanu-reeves-movies"} -->
+<h3 id="h-top-keanu-reeves-movies" class="wp-block-heading">Top Keanu Reeves Movies</h3>
 <!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>Movies I watch <em>only</em> for nostalgia and aren't good enough to fit other lists here.</p>
-<!-- /wp:paragraph -->
 
 <!-- wp:list {"ordered":true} -->
 <ol class="wp-block-list"><!-- wp:list-item -->
-<li>Short Circuit (1 &gt; 2)</li>
+<li>The Matrix (1 &gt; 2 &gt; 4 &gt; 3)</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Gremlins 2</li>
+<li>John Wick (1 &gt; 4 &gt; 2 &gt; 3)</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>The Quick and the Dead</li>
-<!-- /wp:list-item --></ol>
-<!-- /wp:list -->
-
-<!-- wp:heading {"level":3,"anchor":"movies_vibes"} -->
-<h3 id="movies_vibes" class="wp-block-heading">Top "Vibes" Movies</h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>I just put these on in the background sometimes.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:image {"id":10899,"sizeSlug":"full","linkDestination":"media","align":"center"} -->
-<figure class="wp-block-image aligncenter size-full"><a href="https://corryfrydlewicz.com/wp-content/uploads/marge-i-just-think-theyre-neat.gif"><img src="https://corryfrydlewicz.com/wp-content/uploads/marge-i-just-think-theyre-neat.gif" alt="Marge Simpson holds a potato and says I just think they're neat!" class="wp-image-10899"/></a></figure>
-<!-- /wp:image -->
-
-<!-- wp:list {"ordered":true} -->
-<ol class="wp-block-list"><!-- wp:list-item -->
-<li>Vampire Hunter D: Bloodlust</li>
+<li>The Devil's Advocate</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Drive</li>
+<li>Bill &amp; Ted's Excellent Adventure (1 &gt; 2 &gt; 3)</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Scott Pilgrim vs. the World</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Inception</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Nightcrawler</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Leon: The Professional</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Romeo + Juliet (1996)</li>
+<li>Speed</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -2766,120 +2767,214 @@
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Akira</li>
+<li>Point Break</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Lost Highway</li>
+<li>Always Be My Maybe</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Dangerous Liaisons</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>A Scanner Darkly</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Johnny Mnemonic</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>47 Ronin</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Man of Tai Chi</li>
 <!-- /wp:list-item --></ol>
 <!-- /wp:list -->
 
-<!-- wp:heading {"level":3,"anchor":"movies_real-life"} -->
-<h3 id="movies_real-life" class="wp-block-heading">Top Movies Based on Real Life</h3>
+<!-- wp:heading {"level":3,"anchor":"h-top-natalie-portman-movies"} -->
+<h3 id="h-top-natalie-portman-movies" class="wp-block-heading">Top Natalie Portman Movies</h3>
 <!-- /wp:heading -->
 
 <!-- wp:list {"ordered":true} -->
 <ol class="wp-block-list"><!-- wp:list-item -->
-<li>The Social Network</li>
+<li>Leon: The Professional</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Spotlight</li>
+<li>Annihilation</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>BlacKKKlansman</li>
+<li>V for Vendetta</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>12 Years a Slave</li>
+<li>Black Swan</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>The Wolf of Wall Street</li>
+<li>Heat</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Dunkirk</li>
+<li>Closer</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Hidden Figures</li>
+<li>Mars Attacks!</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Schindler’s List</li>
+<li>Thor (1 &gt; 3 &gt; 2)</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Catch Me If You Can</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Hotel Rwanda</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Monster</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>A League of Their Own</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>Glory</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li>The Imitation Game</li>
+<li>Star Wars III: Revenge of the Sith (3 &gt; 2 &gt; 1)</li>
 <!-- /wp:list-item --></ol>
 <!-- /wp:list -->
 
-<!-- wp:heading {"level":3,"anchor":"movies_trauma"} -->
-<h3 id="movies_trauma" class="wp-block-heading">Top Traumatizing Movies</h3>
+<!-- wp:heading {"level":3,"anchor":"h-top-ryan-gosling-movies"} -->
+<h3 id="h-top-ryan-gosling-movies" class="wp-block-heading">Top Ryan Gosling Movies</h3>
 <!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>These are the best flicks I show people after warning them that they'll be broken afterwards.</p>
-<!-- /wp:paragraph -->
 
 <!-- wp:list {"ordered":true} -->
 <ol class="wp-block-list"><!-- wp:list-item -->
-<li>Visitor Q</li>
+<li>Blade Runner 2049</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Grave of the Fireflies</li>
+<li>The Big Short</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>I'm Still Here (2024)</li>
+<li>Drive</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Schindler’s List</li>
+<li>The Fall Guy</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Ichi The Killer</li>
+<li>Barbie</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Dunkirk</li>
+<li>Blue Valentine</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>One Hour Photo</li>
+<li>Lars and the Real Girl</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>The Notebook</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>The Nice Guys</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Project Hail Mary</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Only God Forgives</li>
 <!-- /wp:list-item --></ol>
 <!-- /wp:list -->
+
+<!-- wp:heading {"level":3,"anchor":"h-top-meryl-streep-movies"} -->
+<h3 id="h-top-meryl-streep-movies" class="wp-block-heading">Top Meryl Streep Movies</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li>Death Becomes Her</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>The Devil Wears Prada</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Julie &amp; Julia</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Fantastic Mr. Fox</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Adaptation</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Doubt</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>The Hours</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>The Manchurian Candidate</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":3,"anchor":"h-top-jim-carrey-movies"} -->
+<h3 id="h-top-jim-carrey-movies" class="wp-block-heading">Top Jim Carrey Movies</h3>
+<!-- /wp:heading -->
+
+<!-- wp:list {"ordered":true} -->
+<ol class="wp-block-list"><!-- wp:list-item -->
+<li>The Truman Show</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Eternal Sunshine of the Spotless Mind</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Liar Liar</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Me, Myself &amp; Irene</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Ace Ventura 2: When Nature Calls</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Man on the Moon</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Batman Forever</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Yes Man</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>The Majestic</li>
+<!-- /wp:list-item --></ol>
+<!-- /wp:list --></div>
+<!-- /wp:group -->
 
 <!-- wp:separator -->
 <hr class="wp-block-separator has-alpha-channel-opacity"/>
 <!-- /wp:separator -->
 
-<!-- wp:heading {"anchor":"tv"} -->
-<h2 id="tv" class="wp-block-heading">TV Series</h2>
+<!-- wp:group {"metadata":{"name":"TV Shows"},"layout":{"type":"constrained"},"anchor":"tv"} -->
+<div id="tv" class="wp-block-group"><!-- wp:heading -->
+<h2 class="wp-block-heading">TV Series</h2>
 <!-- /wp:heading -->
 
 <!-- wp:heading {"level":3,"anchor":"h-top-ten-tv-series"} -->
@@ -2900,7 +2995,7 @@
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><a href="https://corryfrydlewicz.com/black-mirror/" data-type="post" data-id="10701">Black Mirror</a></li>
+<li><a href="https://corryfrydlewicz.com/black-mirror/" data-type="post" data-id="10701" target="_blank" rel="noreferrer noopener">Black Mirror</a></li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -3400,14 +3495,16 @@
 <!-- wp:list-item -->
 <li>Double Dare</li>
 <!-- /wp:list-item --></ol>
-<!-- /wp:list -->
+<!-- /wp:list --></div>
+<!-- /wp:group -->
 
 <!-- wp:separator -->
 <hr class="wp-block-separator has-alpha-channel-opacity"/>
 <!-- /wp:separator -->
 
-<!-- wp:heading {"anchor":"games"} -->
-<h2 id="games" class="wp-block-heading">Games</h2>
+<!-- wp:group {"metadata":{"name":"Games"},"layout":{"type":"constrained"},"anchor":"games"} -->
+<div id="games" class="wp-block-group"><!-- wp:heading -->
+<h2 class="wp-block-heading">Games</h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
@@ -3420,7 +3517,7 @@
 
 <!-- wp:list {"ordered":true} -->
 <ol class="wp-block-list"><!-- wp:list-item -->
-<li><a href="https://corryfrydlewicz.com/tag/magic-the-gathering/" data-type="post_tag" data-id="141">Magic: The Gathering</a> (Commander w/ proxies)</li>
+<li><a href="https://corryfrydlewicz.com/tag/magic-the-gathering/" data-type="post_tag" data-id="141" target="_blank" rel="noreferrer noopener">Magic: The Gathering</a> (Commander w/ proxies)</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -3478,7 +3575,7 @@
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Final Fantasy Tactics (<a href="http://dlgames.square-enix.com/fft/en/" target="_blank" rel="noreferrer noopener">The War of The Lions</a>)</li>
+<li>Final Fantasy Tactics (<a href="http://dlgames.square-enix.com/fft/en/" target="_blank" rel="noreferrer noopener">The Ivalice Chronicles</a>)</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -3586,7 +3683,7 @@
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>Final Fantasy Tactics (<a href="http://dlgames.square-enix.com/fft/en/" target="_blank" rel="noreferrer noopener">The War of The Lions</a>)</li>
+<li>Final Fantasy Tactics (<a href="http://dlgames.square-enix.com/fft/en/" target="_blank" rel="noreferrer noopener">The Ivalice Chronicles</a>)</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -3670,15 +3767,15 @@
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><a href="https://corryfrydlewicz.com/tag/sea-of-stars/" data-type="post_tag" data-id="879">Sea of Stars</a> (<a href="https://store.steampowered.com/app/1244090/Seof_Stars/" target="_blank" rel="noreferrer noopener">Steam</a>)</li>
+<li><a href="https://corryfrydlewicz.com/tag/sea-of-stars/" data-type="post_tag" data-id="879" target="_blank" rel="noreferrer noopener">Sea of Stars</a> (<a href="https://store.steampowered.com/app/1244090/Seof_Stars/" target="_blank" rel="noreferrer noopener">Steam</a>)</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><a href="https://corryfrydlewicz.com/dragon-quest-3-hd-2d-remake/" data-type="post" data-id="9353">Dragon Quest III</a> (<a href="https://store.steampowered.com/app/2701660/DRAGON_QUEST_III_HD2D_Remake/" target="_blank" rel="noreferrer noopener">HD-2D Remake</a>)</li>
+<li><a href="https://corryfrydlewicz.com/dragon-quest-3-hd-2d-remake/" data-type="post" data-id="9353" target="_blank" rel="noreferrer noopener">Dragon Quest III</a> (<a href="https://store.steampowered.com/app/2701660/DRAGON_QUEST_III_HD2D_Remake/" target="_blank" rel="noreferrer noopener">HD-2D Remake</a>)</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><a href="https://corryfrydlewicz.com/best-of-2023/" data-type="post" data-id="6404">Baldur's Gate 3</a> (<a href="https://store.steampowered.com/app/1086940/Baldurs_Gate_3/" target="_blank" rel="noreferrer noopener">Steam</a>)</li>
+<li><a href="https://corryfrydlewicz.com/best-of-2023/" data-type="post" data-id="6404" target="_blank" rel="noreferrer noopener">Baldur's Gate 3</a> (<a href="https://store.steampowered.com/app/1086940/Baldurs_Gate_3/" target="_blank" rel="noreferrer noopener">Steam</a>)</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -3952,11 +4049,15 @@
 
 <!-- wp:list {"ordered":true} -->
 <ol class="wp-block-list"><!-- wp:list-item -->
-<li><a href="https://store.steampowered.com/app/646570/Slay_the_Spire/" target="_blank" rel="noreferrer noopener">Slay The Spire</a></li>
+<li><a href="https://store.steampowered.com/app/646570/Slay_the_Spire/" target="_blank" rel="noreferrer noopener">Slay The Spire</a> (either)</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
 <li>Vampire Survivors</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Brotato</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -4168,13 +4269,15 @@
 <!-- wp:list-item -->
 <li>Riot Games</li>
 <!-- /wp:list-item --></ol>
-<!-- /wp:list -->
+<!-- /wp:list --></div>
+<!-- /wp:group -->
 
 <!-- wp:separator -->
 <hr class="wp-block-separator has-alpha-channel-opacity"/>
 <!-- /wp:separator -->
 
-<!-- wp:heading {"anchor":"music"} -->
+<!-- wp:group {"metadata":{"name":"Music"},"layout":{"type":"constrained"},"anchor":"music"} -->
+<div id="music" class="wp-block-group"><!-- wp:heading {"anchor":"music"} -->
 <h2 id="music" class="wp-block-heading">Music</h2>
 <!-- /wp:heading -->
 
@@ -4414,14 +4517,16 @@
 
 <!-- wp:paragraph -->
 <p></p>
-<!-- /wp:paragraph -->
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
 
 <!-- wp:separator -->
 <hr class="wp-block-separator has-alpha-channel-opacity"/>
 <!-- /wp:separator -->
 
-<!-- wp:heading {"anchor":"books"} -->
-<h2 id="books" class="wp-block-heading">Books</h2>
+<!-- wp:group {"tagName":"section","metadata":{"name":"Books"},"layout":{"type":"constrained"},"anchor":"books"} -->
+<section id="books" class="wp-block-group"><!-- wp:heading -->
+<h2 class="wp-block-heading">Books</h2>
 <!-- /wp:heading -->
 
 <!-- wp:heading {"level":3,"anchor":"h-top-fiction-books"} -->
@@ -4734,7 +4839,8 @@ https://youtu.be/T31HKuabyMA?si=qYTfsvZjuN5kv0-Q
 <!-- wp:list-item -->
 <li>Twelfth Night</li>
 <!-- /wp:list-item --></ol>
-<!-- /wp:list -->
+<!-- /wp:list --></section>
+<!-- /wp:group -->
 
 <!-- wp:separator -->
 <hr class="wp-block-separator has-alpha-channel-opacity"/>
