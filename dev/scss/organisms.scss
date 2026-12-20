@@ -31,9 +31,9 @@ p.btn.big > a {
     }
 
     &::after {
-      font-size: 1em;
-      margin-top: 0;
-      vertical-align: bottom;
+      font-size: 1em !important;
+      margin-top: 0 !important;
+      vertical-align: bottom !important;
     }
 
   }
