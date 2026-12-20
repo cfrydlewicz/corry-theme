@@ -249,6 +249,9 @@ a.i_bluesky--after:active::after {
       &[href*="pin.it"] {
         @extend .i_pinterest--after;
       }
+      &[href*="steampowered.com"] {
+        @extend .i_steam--after;
+      }
       &[href*="twitch.tv"] {
         @extend .i_twitch--after;
       }
