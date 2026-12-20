@@ -4,8 +4,40 @@ input[type="submit"],
 p.btn > a {
   @include button;
 }
+
 p.btn.big > a {
   @include button(big);
+}
+
+.wp-block-buttons {
+  margin-bottom: 2.5rem;
+}
+
+.wp-block-button {
+
+  a {
+    background-color: var(--c_primary-dark-oklch);
+    color: #fff !important;
+    font-weight: 500;
+    text-decoration: none;
+
+    &:hover {
+      background-color: var(--c_accent-dim-oklch);
+      color: #fff;
+    }
+
+    &:focus {
+      outline-width: 2px;
+    }
+
+    &::after {
+      font-size: 1em;
+      margin-top: 0;
+      vertical-align: bottom;
+    }
+
+  }
+
 }
 
 // Text Fields
