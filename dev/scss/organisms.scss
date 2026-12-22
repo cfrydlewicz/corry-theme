@@ -606,3 +606,11 @@ div.alert {
   }
 
 }
+
+// pre-formatted
+pre {
+  border: 1px solid var(--c_shade15);
+  font-weight: 200;
+  margin-bottom: 1em;
+  padding: 8px;
+}
