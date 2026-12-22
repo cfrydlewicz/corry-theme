@@ -113,3 +113,14 @@ h5 em {
 .wp-block-pullquote blockquote {
   border-color: var(--c_primary-dark-oklch);
 }
+
+// Spoilers
+.spoiler-text {
+  background-color: var(--c_shade86);
+  outline: 1px dashed var(--c_shade50);
+
+  &::before {
+    background-color: var(--c_shade86);
+  }
+
+}

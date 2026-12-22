@@ -477,10 +477,6 @@
 
     &::before {
       background-color: var(--c_black);
-      content: '[highlight this text to read spoilers] 👇';
-      display: block;
-      font-size: var(--font-min);
-      margin-bottom: 0.125rem;
     }
 
     a,
@@ -491,10 +487,6 @@
       color: var(--c_basetext);
     }
 
-  }
-  span.spoiler-text::before {
-    content: '[highlight this text to read spoilers] 👉 ';
-    display: inline;
   }
 
   // Show Anchor Tags

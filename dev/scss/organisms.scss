@@ -614,3 +614,19 @@ pre {
   margin-bottom: 1em;
   padding: 8px;
 }
+
+// Spoilers
+.spoiler-text {
+
+  &::before {
+    content: '[highlight this text to read spoilers] 👇';
+    display: block;
+    font-size: var(--font-min);
+    margin-bottom: 0.125rem;
+  }
+
+}
+span.spoiler-text::before {
+  content: '[highlight this text to read spoilers] 👉 ';
+  display: inline;
+}
