@@ -557,24 +557,6 @@ body {
       margin-bottom: 1em;
     }
 
-    .word-count,
-    p.post-categories,
-    p.tags,
-    .short-url {
-      font-size: var(--font-min);
-    }
-
-    p.tags {
-      max-height: 25vh;
-      min-height: 4em;
-      overflow-y: auto;
-      resize: vertical;
-    }
-
-    .comments-count {
-      font-weight: 600;
-    }
-
     li {
       list-style: none;
     }
@@ -710,4 +692,46 @@ body.error404 {
   flex-direction: column;
   position: relative;
   width: 100%;
+}
+
+// Common Custom Elements
+.word-count,
+p.post-categories,
+p.tags,
+.short-url {
+  font-size: var(--font-min);
+}
+
+p.tags {
+  max-height: 25vh;
+  min-height: 4em;
+  overflow-y: auto;
+  resize: vertical;
+}
+
+.comments-count {
+  background-color: color-mix(in lab, var(--c_accent-dark-oklch) 100%, #000 50%);
+  border-color: var(--c_black);
+  border-radius: 0.5em;
+  border-style: solid;
+  border-width: 1px;
+  display: inline-block;
+  font-size: 0.625rem;
+  left: -1.5em;
+  padding: 0.125em 0.5em 0 0.5em;
+  top: 0.2em;
+
+  &,
+  ~ span {
+    position: relative;
+  }
+
+  ~ span {
+    left: -1.125em;
+  }
+
+}
+
+.discuss .flow-list {
+  column-gap: 0;
 }
