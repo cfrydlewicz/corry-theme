@@ -80,6 +80,26 @@
           <p class="tags"><?php the_tags(); ?></p>
         </section>
 
+        <section class="discuss">
+          <div class="sidebar_header">Discuss</div>
+          <ul class="flow-list markerless">
+            <?php if ( comments_open() ) : ?>
+              <li><a class="i_chat" href="#end-of-article">
+                <?php if ( $thisPostCommentNum = 1 ) : ?>
+                  <span class="comments-count"><?php echo $thisPostCommentNum; ?></span><span> Comment</span>
+                <?php elseif ( $thisPostCommentNum != 0 ) : ?>
+                  <span class="comments-count"><?php echo $thisPostCommentNum; ?></span><span> Comments</span>
+                <?php else : ?>
+                  <span>Comment</span>
+                <?php endif; ?>
+              </a></li>
+            <?php endif; ?>
+            <li><a class="i_bluesky" href="https://bsky.app/intent/compose?text=@corry.us%0A<?php echo $thisPostShortDescUrl; ?>" target="_blank" rel="noreferrer" onclick="javascript:_gaq.push(['_trackEvent','outbound-widget','https://bsky.app']);">
+              <span>Discuss on Bluesky</span>
+            </a></li>
+          </ul>
+        </section>
+
         <?php if ( !empty($thisPostShortDescUrl) ) : ?>
           <section class="share-container">
             <div class="sidebar_header">Share</div>
