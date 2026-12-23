@@ -175,15 +175,27 @@ a.i_bluesky--after:active::after {
   // New Tab Links
   a[target="_blank"] {
 
+    &::before,
+    &::after {
+      @include icomoon;
+    }
+
+    &::before {
+      font-size: 0.75em;
+      margin-right: 0.25em;
+    }
+
+    &::after {
+      font-size: var(--font-min);
+      margin-left: 0.25em;
+      vertical-align: text-top;
+    }
+
     // Internal New Tab Links
     &[href^="/"]::after,
     &[href*="//corry.us"]::after,
     &[href*="//corryfrydlewicz.com"]::after {
-      @include icomoon;
       content: "\f898";
-      font-size: 0.5em;
-      margin: 0.5em 0 0 0.375em;
-      vertical-align: text-top;
     }
 
     // External links without a specific icon (Exit icon)
@@ -191,17 +203,6 @@ a.i_bluesky--after:active::after {
 
       &::after {
         content: "\ed7b"; // exit icon
-      }
-
-      &::before {
-        @include icomoon;
-        font-size: 0.75em;
-        vertical-align: middle;
-
-        @media #{$mq_md} {
-          font-size: 0.375em;
-        }
-
       }
 
       // URL Detection

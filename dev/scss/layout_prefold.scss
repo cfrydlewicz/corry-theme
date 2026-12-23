@@ -110,20 +110,6 @@ a {
     cursor: wait;
   }
 
-  &::after,
-  &::before {
-    // for links with icons
-    font-size: 0.75em;
-  }
-
-  &::after {
-    margin-left: 0.375em;
-  }
-
-  &::before {
-    margin-right: 0.375em;
-  }
-
   figure {
 
     a[target="_blank"]:not([href^="/"]):not([href*="//corry.us"]):not([href*="//corryfrydlewicz.com"])::after {
