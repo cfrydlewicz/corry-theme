@@ -550,7 +550,7 @@ body {
       line-height: 1.375;
       font-weight: 400;
       margin-top: 1.625em;
-      margin-bottom: 0.5em;
+      margin-bottom: 0.125em;
     }
 
     p:not(:last-child) {
@@ -569,6 +569,10 @@ body {
       min-height: 4em;
       overflow-y: auto;
       resize: vertical;
+    }
+
+    .comments-count {
+      font-weight: 600;
     }
 
     li {
