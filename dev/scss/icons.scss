@@ -205,14 +205,17 @@ a.i_bluesky--after:active::after {
       &[href*="powells.com"] {
         @extend .i_shopping--after;
       }
+      &[href*="tv.apple.com"],
+      &[href*="crunchyroll.com"],
       &[href*="disneyplus.com"],
       &[href*="hbogo.com"],
       &[href*="hbomax.com"],
-      &[href*="max.com"],
-      &[href*="nebula.tv"],
       &[href*="hbonow.com"],
       &[href*="hulu.com"],
-      &[href*="netflix.com"] {
+      &[href*="max.com"],
+      &[href*="nebula.tv"],
+      &[href*="netflix.com"],
+      &[href*="primevideo.com"] {
         @extend .i_movie--after;
       }
       &[href*="spotify.com"] {
