@@ -10,7 +10,11 @@ p.btn.big > a {
 }
 
 .wp-block-buttons {
-  margin-bottom: 2.5rem;
+
+  &:not(:last-child) {
+    margin-bottom: 2.5rem;
+  }
+
 }
 
 .wp-block-button {
