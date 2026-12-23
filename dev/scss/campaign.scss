@@ -793,7 +793,7 @@ body.page-template-page_campaign-template {
 
     &::before { // override texture
       background: none;
-      content: '';
+      content: none;
       display: none;
     }
 

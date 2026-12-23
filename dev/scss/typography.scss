@@ -307,7 +307,7 @@ a {
 
     a[target="_blank"]:not([href^="/"]):not([href*="//corry.us"]):not([href*="//corryfrydlewicz.com"])::after {
       // remove icons from linked media
-      content: '';
+      content: none;
       display: none;
     }
 
