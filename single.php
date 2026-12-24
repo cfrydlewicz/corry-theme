@@ -151,8 +151,9 @@
       <section class="thanks-for-reading">
         <div class="thanks-main">
           <div class="thanks-header">Thanks for reading!</div>
+
           <div class="discuss">
-            <div class="label">Discuss:</div>
+            <div class="label">Discuss</div>
             <ul class="flow-list markerless">
               <?php if ( comments_open() ) : ?>
                 <li><a class="i_chat" href="#end-of-article">
@@ -170,14 +171,26 @@
               </a></li>
             </ul>
           </div>
+
           <?php if ( !empty($thisPostShortDescUrl) ) : ?>
             <div class="share">
-              <span class="label">Share This Page:</span>
-              <a class="i_mail" href="mailto:%20?subject=<?php echo $thisPostTitle; ?>&body=<?php echo $thisPostShortDescUrl; ?>" target="_blank" title="Share via Email"><span class="u_visually-hidden">Share via Email</span></a>
-              <a class="i_bluesky" href="https://bsky.app/intent/compose?text=<?php echo $thisPostShortDescUrl; ?>" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-widget','https://bsky.app']);" title="Share on Bluesky"><span class="u_visually-hidden">Share on Bluesky</span></a><br>
-              <a class="short-url" href="<?php echo $thisPostShortDescUrl; ?>"><?php echo $thisPostShortPrettyUrl; ?></a>
+              <div class="label">Share</div>
+              <ul class="flow-list markerless">
+                <li><a class="i_mail" href="mailto:%20?subject=<?php echo $thisPostTitle; ?>&body=<?php echo $thisPostShortDescUrl; ?>" target="_blank">
+                  <span class="u_visually-hidden">Email</span></a></li>
+                <li><a class="i_bluesky" href="https://bsky.app/intent/compose?text=<?php echo $thisPostShortDescUrl; ?>" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-widget','https://bsky.app']);">
+                  <span class="u_visually-hidden">Bluesky</span></a></li>
+                <li><a class="i_facebook" href="https://www.facebook.com/sharer/sharer.php?u=<?php echo $thisPostShortDescUrl; ?>" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-widget','https://facebook.com']);">
+                  <span class="u_visually-hidden">Facebook</span></a></li>
+                <li><a class="i_twitter" href="https://twitter.com/intent/tweet?url=<?php echo $thisPostShortDescUrl; ?>" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-widget','https://x.com']);">
+                  <span class="u_visually-hidden">Twitter</span></a></li>
+                <li><a class="i_linkedin" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=<?php echo $thisPostShortDescUrl; ?>" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-widget','https://linkedin.com']);">
+                  <span class="u_visually-hidden">LinkedIn</span></a></li>
+              </ul>
+              <p class="short-url f_smallest"><span class="u_visually-hidden">URL: </span><a href="<?php echo $thisPostShortDescUrl; ?>"><?php echo $thisPostShortPrettyUrl; ?></a></p>
             </div>
           <?php endif; ?>
+
         </div>
         <div class="post-stats">
           <p class="categories">Categories: <?php the_category(', '); ?></p>
