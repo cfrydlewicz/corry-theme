@@ -76,7 +76,7 @@
             <span class="post-date u_nowrap"><?php the_date(); ?></span><br>
             <span class="word-count u_nowrap"><?php word_count(); ?> words</span>
           </p>
-          <p class="post-categories">Categories: <?php the_category(', '); ?></p>
+          <p class="categories">Categories: <?php the_category(', '); ?></p>
           <p class="tags"><?php the_tags(); ?></p>
         </section>
 
@@ -180,8 +180,8 @@
           <?php endif; ?>
         </div>
         <div class="post-stats">
-          <p class="post-categories">Categories: <?php the_category(', '); ?></p>
-          <p class="post-tags"><?php the_tags(); ?></p>
+          <p class="categories">Categories: <?php the_category(', '); ?></p>
+          <p class="tags"><?php the_tags(); ?></p>
         </div>
       </section>
 

@@ -26,7 +26,7 @@ body.category-microblog {
     .entry-header {
       min-height: 146px;
 
-      .post-categories {
+      .categories {
 
         // hide obvious Microblog category from Microblog listing page
         a[href*="/category/microblog/"],

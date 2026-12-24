@@ -29,7 +29,7 @@
           <article id="post-<?php the_ID(); ?>" <?php post_class('article-card'); ?>>
             <header class="entry-header">
               <a href="<?php the_permalink(); ?>" tabindex="-1"><?php post_thumbnail(); ?></a>
-              <div class="post-categories"><span class="u_visually-hidden">Categories:&nbsp;</span><?php the_category('<span class="separator"></span>'); ?></div>
+              <div class="categories"><span class="u_visually-hidden">Categories:&nbsp;</span><?php the_category('<span class="separator"></span>'); ?></div>
             </header>
             <div class="entry-content sp_horizontal-padding">
               <div id="skip-to-content" class="title-container">
@@ -69,7 +69,7 @@
               <img src="<?php bloginfo('template_url');?>/assets/images/404_512x512.jpg" alt="Mega Man enters a boss stage only to find a 404 Boss Not found instead">
             </picture>
           </a>
-          <div class="post-categories"><span class="u_visually-hidden">Categories:&nbsp;</span>404 Page</div>
+          <div class="categories"><span class="u_visually-hidden">Categories:&nbsp;</span>404 Page</div>
         </header>
         <div class="entry-content sp_horizontal-padding">
           <div class="title-container">
@@ -120,7 +120,7 @@
                 <article id="post-<?php the_ID(); ?>" <?php post_class('article-card'); ?>>
                   <header class="entry-header">
                     <a href="<?php the_permalink(); ?>" tabindex="-1"><?php post_thumbnail(); ?></a>
-                    <div class="post-categories"><span class="u_visually-hidden">Categories:&nbsp;</span><?php the_category('<span class="separator"></span>'); ?></div>
+                    <div class="categories"><span class="u_visually-hidden">Categories:&nbsp;</span><?php the_category('<span class="separator"></span>'); ?></div>
                   </header>
                   <div class="entry-content">
                     <div class="title-container">
@@ -161,7 +161,7 @@
                 <article id="post-<?php the_ID(); ?>" <?php post_class('article-card'); ?>>
                   <header class="entry-header">
                     <a href="<?php the_permalink(); ?>" tabindex="-1"><?php post_thumbnail(); ?></a>
-                    <div class="post-categories"><span class="u_visually-hidden">Categories:&nbsp;</span><?php the_category('<span class="separator"></span>'); ?></div>
+                    <div class="categories"><span class="u_visually-hidden">Categories:&nbsp;</span><?php the_category('<span class="separator"></span>'); ?></div>
                   </header>
                   <div class="entry-content">
                     <div class="title-container">
