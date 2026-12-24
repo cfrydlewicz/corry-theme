@@ -171,6 +171,11 @@ function word_count() {
   $word_count = str_word_count( strip_tags( $content ) );
   return $word_count;
 }
+
+function reading_time() {
+  $word_count = word_count();
+  $minutes    = ceil( $word_count / 250 );
+  return $minutes . ' min read';
 }
 
 function list_categories_tags() {

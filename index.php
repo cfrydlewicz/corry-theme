@@ -49,7 +49,7 @@
               </div>
             </div>
             <footer class="entry-footer sp_horizontal-padding">
-              <div class="post-stats"><span class="post-date"><?php the_date(); ?></span> <span class="separator"></span> <span class="word-count"><?php echo word_count(); ?> words</span></div>
+              <div class="post-stats"><span class="post-date"><?php the_date(); ?></span> <span class="separator"></span> <span class="word-count"><?php echo word_count(); ?> words</span><span class="separator"></span><span class="reading-time"><?php echo reading_time(); ?></span></div>
             </footer>
           </article>
 
@@ -89,7 +89,7 @@
           </div>
         </div>
         <footer class="entry-footer sp_horizontal-padding">
-          <div class="post-stats"><span class="post-date">20XX</span> <span class="separator"></span> <span class="word-count">0 words</span></div>
+          <div class="post-stats"><span class="post-date">20XX</span> <span class="separator"></span> <span class="word-count">0 bosses found</span></div>
         </footer>
       </article>
 
@@ -132,7 +132,7 @@
                     </div>
                   </div>
                   <footer class="entry-footer">
-                    <div class="post-stats"><span class="post-date"><?php the_date(); ?></span> <span class="separator"></span> <span class="word-count"><?php echo word_count(); ?> words</span></div>
+                    <div class="post-stats"><span class="post-date"><?php the_date(); ?></span> <span class="separator"></span> <span class="word-count"><?php echo word_count(); ?> words</span><span class="separator"></span><span class="reading-time"><?php echo reading_time(); ?></span></div>
                   </footer>
                 </article>
               <?php endwhile; wp_reset_postdata(); ?>
@@ -173,7 +173,7 @@
                     </div>
                   </div>
                   <footer class="entry-footer">
-                    <div class="post-stats"><span class="post-date"><?php the_date(); ?></span> <span class="separator"></span> <span class="word-count"><?php echo word_count(); ?> words</span></div>
+                    <div class="post-stats"><span class="post-date"><?php the_date(); ?></span> <span class="separator"></span> <span class="word-count"><?php echo word_count(); ?> words</span><span class="separator"></span><span class="reading-time"><?php echo reading_time(); ?></span></div>
                   </footer>
                 </article>
               <?php endwhile; wp_reset_postdata(); ?>
