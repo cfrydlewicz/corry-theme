@@ -167,13 +167,10 @@ function get_post_thumbnail_url() { // requires $post to be initialized
 }
 
 function word_count() {
-  $post_id = get_queried_object_id();
-  $content = get_post_field( 'post_content', $post_id );
-  $decode_content = html_entity_decode( $content );
-  $filter_shortcode = do_shortcode( $decode_content );
-  $strip_tags = wp_strip_all_tags( $filter_shortcode, true );
-  $count = str_word_count( $strip_tags );
-  echo $count;
+  $content    = get_post_field( 'post_content', get_the_ID() );
+  $word_count = str_word_count( strip_tags( $content ) );
+  return $word_count;
+}
 }
 
 function list_categories_tags() {
