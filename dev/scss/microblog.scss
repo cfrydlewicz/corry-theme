@@ -61,3 +61,17 @@ body.category-microblog {
   }
 
 }
+
+// Microblog Sidebar Listing
+body:not(.category-microblog) .latest-articles {
+
+  .article-card {
+
+    .categories a[href*="/category/microblog/"],
+    .categories a[href*="/category/microblog/"] ~ .separator {
+      display: none;
+    }
+
+  }
+
+}
