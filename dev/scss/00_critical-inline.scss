@@ -502,6 +502,12 @@ body {
 
       .single & {
 
+        h3,
+        .sidebar_header,
+        .short-url {
+          text-align: center;
+        }
+
         @media #{$mq_mouse} {
           background-color: rgba(0,0,0,0.5);
           opacity: 0.5;
@@ -536,12 +542,6 @@ body {
 
     hr {
       margin-top: 3rem;
-    }
-
-    h3,
-    .sidebar_header,
-    .short-url {
-      text-align: center;
     }
 
     h3,
