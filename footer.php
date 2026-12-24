@@ -38,7 +38,7 @@
           <section class="follow-container">
             <h3 class="u_visually-hidden">Follow Me:</h3>
             <ul>
-              <li><a class="i_mail"          title="Email Newsletter"               href="/emailsubscribe?utm_source=site-footer" target="_blank"></a></li>
+              <li><a class="i_mail"          title="Email Newsletter"               href="/emailsubscribe" target="_blank"></a></li>
               <li><a class="i_rss"           title="My RSS Feed"                    href="/subscribe-to-corrys-blog-with-rss/"></a></li>
               <li><a class="i_bluesky"       title="cfrydlewicz on Bluesky"         href="/bluesky"                                                                       rel="noreferrer" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-widget','https://bsky.app']);"></a></li>
            <!--li><a class="i_instagram"     title="My Instagram Profile"           href="https://www.instagram.com/cfrydlewicz/"                                         rel="noreferrer" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-widget','https://www.instagram.com']);"></a></li-->
