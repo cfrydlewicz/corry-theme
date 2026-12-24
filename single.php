@@ -85,7 +85,7 @@
           <ul class="flow-list markerless">
             <?php if ( comments_open() ) : ?>
               <li><a class="i_chat" href="#end-of-article">
-                <?php if ( $thisPostCommentNum = 1 ) : ?>
+                <?php if ( $thisPostCommentNum == 1 ) : ?>
                   <span class="comments-count"><?php echo $thisPostCommentNum; ?></span><span class="u_visually-hidden"> Comment</span>
                 <?php elseif ( $thisPostCommentNum != 0 ) : ?>
                   <span class="comments-count"><?php echo $thisPostCommentNum; ?></span><span class="u_visually-hidden"> Comments</span>
@@ -155,7 +155,7 @@
             <ul class="flow-list markerless">
               <?php if ( comments_open() ) : ?>
                 <li><a class="i_chat" href="#end-of-article">
-                  <?php if ( $thisPostCommentNum = 1 ) : ?>
+                  <?php if ( $thisPostCommentNum == 1 ) : ?>
                     <span class="comments-count"><?php echo $thisPostCommentNum; ?></span><span class="u_visually-hidden"> Comment</span>
                   <?php elseif ( $thisPostCommentNum != 0 ) : ?>
                     <span class="comments-count"><?php echo $thisPostCommentNum; ?></span><span class="u_visually-hidden"> Comments</span>
