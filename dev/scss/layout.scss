@@ -431,8 +431,9 @@
 
   &::before {
     font-size: 0.625em;
-    margin-right: 0.5em;
+    margin-right: 0.25em;
   }
+
   @media #{$mq_md} {
     font-size: 1.625em;
     font-weight: 500;
@@ -468,17 +469,24 @@ body.single {
 }
 
 // Comments
-@media #{$mq_md} {
-  .comments-container {
+.comments-container {
+
+  @media #{$mq_md} {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
 
     .post-footer_header {
       width: 100%;
+
+      &::before {
+        margin: 0;
+      }
+
     }
 
   }
+
 }
 
 .comment-list {
