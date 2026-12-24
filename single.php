@@ -128,8 +128,6 @@
               <span class="u_visually-hidden">RSS</span></a></li>
             <li><a class="i_bluesky" href="/bluesky" rel="noreferrer" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-widget','https://bsky.app']);">
               <span class="u_visually-hidden">Bluesky</span></a></li>
-            <li><a class="i_youtube u_nowrap" href="https://www.youtube.com/@cfrydlewicz" target="_blank" onclick="javascript:_gaq.push(['_trackEvent','outbound-widget','https://youtube.com']);">
-              <span class="u_visually-hidden">YouTube</span></a></li>
           </ul>
         </section>
 
